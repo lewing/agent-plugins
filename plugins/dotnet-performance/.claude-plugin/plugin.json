@@ -11,7 +11,9 @@
     "dotnet",
     "performance",
     "benchmark",
-    "profiling"
+    "profiling",
+    "wasm",
+    "regression"
   ],
   "skills": [
     "./skills/perf-autofiler-triage",

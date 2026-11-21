@@ -99,7 +99,7 @@ Performance benchmarking and micro-benchmark skills for .NET
 
 | Skill | References |
 |-------|------------|
-| [perf-autofiler-triage](plugins/dotnet-performance/skills/perf-autofiler-triage/SKILL.md) |  |
+| [perf-autofiler-triage](plugins/dotnet-performance/skills/perf-autofiler-triage/SKILL.md) | [case-studies](plugins/dotnet-performance/skills/perf-autofiler-triage/references/case-studies.md), [kql-templates](plugins/dotnet-performance/skills/perf-autofiler-triage/references/kql-templates.md), [legacy-mono-wasm](plugins/dotnet-performance/skills/perf-autofiler-triage/references/legacy-mono-wasm.md) |
 | [wasm-binary-analysis](plugins/dotnet-performance/skills/wasm-binary-analysis/SKILL.md) |  |
 
 **Agents:** [WasmPerfInvestigator.agent](plugins/dotnet-performance/agents/WasmPerfInvestigator.agent.md)

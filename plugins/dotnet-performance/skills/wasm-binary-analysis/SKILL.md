@@ -1,6 +1,6 @@
 ---
 name: wasm-binary-analysis
-description: Analyze WebAssembly binaries from .NET WASM builds using wasm-objdump and related tools. USE FOR comparing dotnet.native.wasm across runtime pack versions, verifying SIMD instruction presence, diagnosing execution mode changes, file size forensics. DO NOT USE FOR building WASM apps from scratch or running benchmarks.
+description: Analyze WebAssembly binaries from .NET WASM builds with wasm-objdump, wasm-tools and a normalized function-level diff. USE FOR comparing dotnet.native.wasm across runtime pack versions, verifying SIMD instruction presence, diagnosing execution mode changes, file size forensics, checking whether CoreCLR R2R / R2R-composite wasm codegen changed between two builds (wat-diff), and spotting BenchmarkDotNet harness codegen changes. DO NOT USE FOR building WASM apps from scratch or running benchmarks.
 ---
 
 # WASM Binary Analysis
@@ -12,6 +12,7 @@ Analyze WebAssembly binaries produced by .NET WASM builds to verify SIMD support
 | Requirement | Details |
 |---|---|
 | `wabt` | WebAssembly Binary Toolkit — install via `npm install -g wabt` or `apt install wabt` |
+| `wasm-tools` | Optional, preferred printer for `scripts/wat-diff.py` (`cargo install wasm-tools`) |
 | .NET SDK | With `wasm-tools` workload installed (`dotnet workload install wasm-tools`) |
 | Runtime packs | Downloaded from NuGet or present in SDK `packs/` directory |
 
@@ -271,6 +272,39 @@ done
 | >7% | Unreliable — check for background processes, try larger machine |
 
 If baseline and comparison results overlap across 5 interleaved rounds → **no runtime regression** (the auto-filed issue is an infrastructure artifact).
+
+## CoreCLR R2R wasm: is the generated code actually different?
+
+For CoreCLR browser-wasm, crossgen2 emits wasm for R2R code: one image per assembly (`R2RType=r2r`) or one composite for the whole app (`r2r_composite`). When a perf step lines up with a JIT/crossgen2 change, answer "did the hot code change?" before theorizing.
+
+### Size and function counts
+
+```bash
+wasm-objdump -h A.wasm | grep -E ' (Code|Function|Data) '    # section sizes and counts
+wasm-objdump -h B.wasm | grep -E ' (Code|Function|Data) '
+```
+
+A large jump in Code size or function count (more dependencies rooted, bigger composite) can change engine behavior even when the hot functions are identical. #82538 was a V8 bug triggered by a larger composite.
+
+### Normalized function-level diff
+
+`scripts/wat-diff.py` (under `<skill-dir>`, the directory containing this SKILL.md) prints both modules (`wasm-tools print`, falling back to `wasm2wat`), normalizes index and offset noise (function/type/global indices, `offset=`, and `i32/i64.const` unless `--keep-consts` is passed), and compares function bodies by name:
+
+```bash
+python3 <skill-dir>/scripts/wat-diff.py A.wasm B.wasm --list 20          # counts + names that differ / were added / removed
+python3 <skill-dir>/scripts/wat-diff.py A.wasm B.wasm --filter 'ILogB|Perf_Reader'
+python3 <skill-dir>/scripts/wat-diff.py A.wasm B.wasm --show 'Runnable_0__Overhead$'   # unified diff
+```
+
+How to read the result:
+- **Hot benchmark functions identical** → codegen didn't change them. Look at the engine, harness, size thresholds or lab machines instead.
+- **Only BenchmarkDotNet harness functions differ** (`Runnable_N__Overhead`, `OverheadActionUnroll`, `WorkloadActionUnroll`) → suspect a BDN overhead artifact. Confirm with `perf-autofiler-triage`'s `bdn-overhead-check.py`. In #82841, `Runnable_0__Overhead` lost its virtual-IP prolog store (`i32.store offset=4`) and the overhead loop got about 3 ns/op cheaper.
+- **Many functions differ by one repeated pattern** (a prolog/epilog store, a helper call) → a cross-cutting JIT change. Its cost is per call, so it shows up as a constant shift on tiny benchmarks.
+- Unnamed functions are matched by index (`#N`), which is only meaningful for near-identical modules. Keep the name section (don't strip it) when building for comparison.
+
+### R2R code that silently falls back to the interpreter
+
+A >10× cliff on a subset of tests in an R2R lane often means R2R code was rejected or the call went through `WasmR2RToInterpreterThunk` (wrong generic instantiation, missing dependency). Check the R2R image for the method (`--filter` with its mangled name). If it's missing or never called, trace the calls live with a CDP-capable wasm debugger by breaking on the thunk functions.
 
 ## Quick Reference
 

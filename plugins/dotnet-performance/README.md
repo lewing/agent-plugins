@@ -45,14 +45,19 @@ Then use `/plugins` in Copilot Chat to browse and install.
 
 ### [perf-autofiler-triage](skills/perf-autofiler-triage/SKILL.md)
 
-Parse and triage performance regression issues auto-filed by the dotnet/performance pipeline. USE FOR categorizing regressions by severity, detecting infrastructure artifacts vs real regressions, identifying data gaps, correlating with dotnet/performance repo changes. DO NOT USE FOR running benchmarks (use runtime-performance) or binary analysis (use wasm-binary-analysis).
+Triage performance regression issues auto-filed in dotnet/perf-autofiling-issues on any lab lane - native CoreCLR (x64/arm64/x86, Windows/Linux/macOS, tiered, runtimeasync, r2r_interpreter), wasm CoreCLR R2R/composite/interpreter and Mono. USE FOR "investigate perf-autofiling issue", "is this regression real", finding the exact lab step and commit, classifying a regression's shape (constant shift vs proportional vs per-partition plateau vs layout flip), pulling lab data from the dotnetperf Kusto cluster for the issue's exact lane, comparing sibling lanes (arch, OS, config), checking confounders (perf-repo hash, machines, PGO data, V8 for wasm), separating BenchmarkDotNet overhead artifacts from real workload regressions per benchmark, ranking suspect commits, and drafting the analysis comment. DO NOT USE FOR running benchmarks locally (use runtime-performance or wasm-r2r-local-repro), wasm binary diffs (use wasm-binary-analysis), or CI test failures (use ci-analysis).
+
+**References:**
+- [case-studies.md](skills/perf-autofiler-triage/references/case-studies.md)
+- [kql-templates.md](skills/perf-autofiler-triage/references/kql-templates.md)
+- [legacy-mono-wasm.md](skills/perf-autofiler-triage/references/legacy-mono-wasm.md)
 
 ### [wasm-binary-analysis](skills/wasm-binary-analysis/SKILL.md)
 
-Analyze WebAssembly binaries from .NET WASM builds using wasm-objdump and related tools. USE FOR comparing dotnet.native.wasm across runtime pack versions, verifying SIMD instruction presence, diagnosing execution mode changes, file size forensics. DO NOT USE FOR building WASM apps from scratch or running benchmarks.
+Analyze WebAssembly binaries from .NET WASM builds with wasm-objdump, wasm-tools and a normalized function-level diff. USE FOR comparing dotnet.native.wasm across runtime pack versions, verifying SIMD instruction presence, diagnosing execution mode changes, file size forensics, checking whether CoreCLR R2R / R2R-composite wasm codegen changed between two builds (wat-diff), and spotting BenchmarkDotNet harness codegen changes. DO NOT USE FOR building WASM apps from scratch or running benchmarks.
 
 ## Agents
 
 ### [WasmPerfInvestigator](./agents/WasmPerfInvestigator.agent.md)
 
-Investigate WASM microbenchmark performance regressions reported by the dotnet/performance auto-filer. USE FOR: triaging perf-autofiling-issues, correlating regressions to runtime or infrastructure changes, bisecting runtime pack versions, reproducing regressions in codespaces, differentiating real regressions from measurement artifacts. DO NOT USE FOR: general .NET performance work (use runtime-performance skill), non-WASM regressions, writing benchmarks from scratch.
+Investigate WASM microbenchmark performance regressions reported by the dotnet/performance auto-filer, for both CoreCLR R2R / R2R-composite and Mono wasm lanes. USE FOR: triaging perf-autofiling-issues, correlating regressions to runtime, engine or infrastructure changes, A/B-testing JIT/crossgen2 suspects, bisecting runtime pack versions, differentiating real regressions from measurement artifacts (BenchmarkDotNet overhead, harness, lab state). DO NOT USE FOR: general .NET performance work (use runtime-performance skill), autofiled regressions on native CoreCLR/Mono lanes (use the perf-autofiler-triage skill directly; it is lane-neutral), writing benchmarks from scratch.
