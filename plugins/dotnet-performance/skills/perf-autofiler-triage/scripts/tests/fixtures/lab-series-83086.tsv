@@ -1,0 +1,1296 @@
+Lane	TestName	BuildTimeStamp	BuildName	Commit	V
+arm64 mac CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-10-14T05:56:30Z	20261013.7	56ba1c0be2	6.17e+07
+arm64 mac CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-10-14T09:41:52Z	20261014.2	d645c50dc8	6.07e+07
+arm64 mac CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-10-14T14:02:22Z	20261014.3	0232cf718c	6.295e+07
+arm64 mac CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-10-14T17:45:16Z	20261014.4	691418a894	6.156e+07
+arm64 mac CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-10-14T22:31:09Z	20261014.7	f48dc513da	6.077e+07
+arm64 mac CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-10-15T05:41:22Z	20261014.9	64804b2df3	6.169e+07
+arm64 mac CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-10-15T08:50:56Z	20261015.1	2ef0256337	6.049e+07
+arm64 mac CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-10-15T22:49:54Z	20261015.11	b9d34d6c07	6.072e+07
+arm64 mac CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-10-16T07:33:08Z	20261016.1	24543ddd2e	6.196e+07
+arm64 mac CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-10-16T17:15:14Z	20261016.2	2ec49fefa7	6.149e+07
+arm64 mac CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-10-17T03:11:27Z	20261016.3	6fe708a43e	6.231e+07
+arm64 mac CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-10-17T05:53:21Z	20261017.1	d80abfc4b0	5.987e+07
+arm64 mac CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-10-17T19:02:05Z	20261017.2	ae0079755f	6.2e+07
+arm64 mac CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-10-18T06:07:59Z	20261017.3	8fc62c36de	6.238e+07
+arm64 mac CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-10-18T07:38:31Z	20261018.1	ec0059c08c	6.235e+07
+arm64 mac CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-10-19T00:02:17Z	20261018.3	e0e99227ad	5.926e+07
+arm64 mac CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-10-19T09:14:46Z	20261019.1	bff193bb79	6.11e+07
+arm64 mac CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-10-19T17:50:06Z	20261019.3	5f674df99b	6.274e+07
+arm64 mac CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-10-20T02:29:19Z	20261019.7	046f365b90	6.143e+07
+arm64 mac CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-10-20T11:39:39Z	20261020.2	032b849d22	6.072e+07
+arm64 mac CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-10-20T20:36:22Z	20261020.3	299ea1675c	6.107e+07
+arm64 mac CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-10-21T04:49:01Z	20261020.4	ba82a213c4	6.111e+07
+arm64 mac CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-10-21T08:53:53Z	20261021.1	ed49b6f4b4	6.081e+07
+arm64 mac CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-10-28T18:17:04Z	20261028.5	ee61e035dc	6.243e+07
+arm64 mac CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-10-28T23:33:02Z	20261028.9	d72352a932	6.167e+07
+arm64 mac CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-10-29T02:30:44Z	20261028.14	f294600441	6.166e+07
+arm64 mac CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-10-29T11:48:30Z	20261029.4	96d80f5bff	6.148e+07
+arm64 mac CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-10-29T16:30:37Z	20261029.5	39f9ccdead	6.142e+07
+arm64 mac CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-04T21:08:03Z	20261104.5	38f5cfdad0	5.783e+07
+arm64 mac CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-04T23:56:04Z	20261104.8	7496f5e385	5.754e+07
+arm64 mac CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-05T04:13:18Z	20261104.10	51bd84c275	5.727e+07
+arm64 mac CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-05T07:30:54Z	20261105.1	4f4cbe49cc	5.763e+07
+arm64 mac CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-05T09:19:48Z	20261105.4	b0643c8d83	5.711e+07
+arm64 mac CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-05T14:03:40Z	20261105.5	adc17aeac2	5.718e+07
+arm64 mac CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-05T18:32:12Z	20261105.8	e1d7f344ef	5.817e+07
+arm64 mac CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-05T21:58:34Z	20261105.11	f43900c8a9	5.73e+07
+arm64 mac CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-05T23:39:41Z	20261105.12	9789d45f9a	5.684e+07
+arm64 mac CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-06T02:17:22Z	20261105.13	533113befd	5.761e+07
+arm64 mac CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-06T07:23:58Z	20261105.14	a71484cc27	5.855e+07
+arm64 mac CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-06T11:22:18Z	20261106.2	6cf1b61860	5.787e+07
+arm64 mac CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-06T15:27:32Z	20261106.3	b0f7865f7a	5.786e+07
+arm64 mac CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-06T17:54:34Z	20261106.4	f3a4618654	5.798e+07
+arm64 mac CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-06T21:44:15Z	20261106.5	a666c3ad12	5.683e+07
+arm64 mac CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-07T01:47:28Z	20261106.6	17768b729c	5.805e+07
+arm64 mac CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-07T04:36:26Z	20261106.7	bcd92107b5	5.703e+07
+arm64 mac CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-07T05:57:42Z	20261106.8	5ccf61b704	5.79e+07
+arm64 mac CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-07T08:00:03Z	20261107.1	59e1f8f3a9	5.761e+07
+arm64 mac CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-07T11:49:31Z	20261107.2	fac2af588d	5.708e+07
+arm64 mac CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-07T13:05:54Z	20261107.3	6cd3d866be	5.814e+07
+arm64 mac CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-07T16:14:00Z	20261107.4	7fb876f102	5.684e+07
+arm64 mac CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-07T21:01:32Z	20261107.5	fa5277b025	5.734e+07
+arm64 mac CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-08T01:26:41Z	20261107.6	55e879c46f	5.76e+07
+arm64 mac CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-08T02:25:15Z	20261107.7	4f33a47ae4	5.809e+07
+arm64 mac CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-08T06:53:35Z	20261108.1	614e7dafc0	5.806e+07
+arm64 mac CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-08T15:40:40Z	20261108.2	4b73d784df	5.71e+07
+arm64 mac CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-08T19:36:37Z	20261108.3	8721d5e50f	5.678e+07
+arm64 mac CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-08T23:48:48Z	20261108.4	0ca316ae27	5.72e+07
+arm64 mac CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-09T05:12:35Z	20261108.6	4caab1c519	5.684e+07
+arm64 mac CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-09T05:35:20Z	20261109.2	6acf6b07ab	5.786e+07
+arm64 mac CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-09T09:22:37Z	20261109.4	796e892b9f	5.73e+07
+arm64 mac CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-09T13:51:22Z	20261109.5	dd80a6dc5e	5.795e+07
+arm64 mac CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-09T15:25:11Z	20261109.6	8c89317783	5.72e+07
+arm64 mac CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-09T19:39:52Z	20261109.7	e2add8b9a7	5.731e+07
+arm64 mac CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-10T00:37:13Z	20261109.8	6a8c4edad7	5.693e+07
+arm64 mac CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-10T04:32:20Z	20261109.9	848b6c444a	5.673e+07
+arm64 mac CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-10T07:13:24Z	20261109.10	c04df89137	5.646e+07
+arm64 mac CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-10T10:50:46Z	20261110.1	52236d5d2b	5.728e+07
+arm64 mac CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-10T23:43:25Z	20261110.16	e5e56bd509	5.678e+07
+arm64 mac CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-11T01:29:59Z	20261110.18	09e99bccc5	5.631e+07
+arm64 mac CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-11T03:56:16Z	20261110.19	6ff88f961f	5.587e+07
+arm64 mac CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-11T07:22:29Z	20261111.1	b44a866c6e	5.588e+07
+arm64 mac CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-11T10:59:37Z	20261111.2	a71af254a5	5.606e+07
+arm64 mac CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-11T15:39:21Z	20261111.8	e78a6e55b1	5.658e+07
+arm64 mac CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-11T22:09:47Z	20261111.14	505fda7ba6	5.697e+07
+arm64 mac CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-12T01:18:44Z	20261111.20	491df16a21	5.61e+07
+arm64 mac CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-12T09:52:01Z	20261112.1	e0bc8a0abf	5.728e+07
+arm64 mac CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-12T13:15:21Z	20261112.2	23729a1b2c	5.679e+07
+arm64 mac CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-12T17:13:11Z	20261112.6	0566dda87a	5.564e+07
+arm64 mac CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-12T21:09:29Z	20261112.10	ed24314753	5.668e+07
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-10-14T05:56:30Z	20261013.7	56ba1c0be2	1579
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-10-14T09:41:52Z	20261014.2	d645c50dc8	1600
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-10-14T14:02:22Z	20261014.3	0232cf718c	1621
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-10-14T17:45:16Z	20261014.4	691418a894	1589
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-10-14T22:31:09Z	20261014.7	f48dc513da	1653
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-10-15T05:41:22Z	20261014.9	64804b2df3	1588
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-10-15T08:50:56Z	20261015.1	2ef0256337	1673
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-10-15T22:49:54Z	20261015.11	b9d34d6c07	1613
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-10-16T07:33:08Z	20261016.1	24543ddd2e	1592
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-10-16T17:15:14Z	20261016.2	2ec49fefa7	1606
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-10-17T03:11:27Z	20261016.3	6fe708a43e	1590
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-10-17T05:53:21Z	20261017.1	d80abfc4b0	1603
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-10-17T19:02:05Z	20261017.2	ae0079755f	1587
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-10-18T06:07:59Z	20261017.3	8fc62c36de	1573
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-10-18T07:38:31Z	20261018.1	ec0059c08c	1597
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-10-19T00:02:17Z	20261018.3	e0e99227ad	1611
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-10-19T09:14:46Z	20261019.1	bff193bb79	1612
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-10-19T17:50:06Z	20261019.3	5f674df99b	1610
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-10-20T02:29:19Z	20261019.7	046f365b90	1696
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-10-20T11:39:39Z	20261020.2	032b849d22	1710
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-10-20T20:36:22Z	20261020.3	299ea1675c	1700
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-10-21T04:49:01Z	20261020.4	ba82a213c4	1719
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-10-21T08:53:53Z	20261021.1	ed49b6f4b4	1723
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-10-28T18:17:04Z	20261028.5	ee61e035dc	1625
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-10-28T23:33:02Z	20261028.9	d72352a932	1596
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-10-29T02:30:44Z	20261028.14	f294600441	1620
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-10-29T11:48:30Z	20261029.4	96d80f5bff	1670
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-10-29T16:30:37Z	20261029.5	39f9ccdead	1606
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-04T21:08:03Z	20261104.5	38f5cfdad0	1371
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-04T23:56:04Z	20261104.8	7496f5e385	1377
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-05T04:13:18Z	20261104.10	51bd84c275	1709
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-05T07:30:54Z	20261105.1	4f4cbe49cc	1353
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-05T09:19:48Z	20261105.4	b0643c8d83	1398
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-05T14:03:40Z	20261105.5	adc17aeac2	1354
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-05T18:32:12Z	20261105.8	e1d7f344ef	1378
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-05T21:58:34Z	20261105.11	f43900c8a9	1355
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-05T23:39:41Z	20261105.12	9789d45f9a	1373
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-06T02:17:22Z	20261105.13	533113befd	1442
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-06T07:23:58Z	20261105.14	a71484cc27	1385
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-06T11:22:18Z	20261106.2	6cf1b61860	1385
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-06T15:27:32Z	20261106.3	b0f7865f7a	1357
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-06T17:54:34Z	20261106.4	f3a4618654	1373
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-06T21:44:15Z	20261106.5	a666c3ad12	1384
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-07T01:47:28Z	20261106.6	17768b729c	1376
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-07T04:36:26Z	20261106.7	bcd92107b5	1379
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-07T05:57:42Z	20261106.8	5ccf61b704	1383
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-07T08:00:03Z	20261107.1	59e1f8f3a9	1375
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-07T11:49:31Z	20261107.2	fac2af588d	1359
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-07T13:05:54Z	20261107.3	6cd3d866be	1357
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-07T16:14:00Z	20261107.4	7fb876f102	1378
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-07T21:01:32Z	20261107.5	fa5277b025	1375
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-08T01:26:41Z	20261107.6	55e879c46f	1371
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-08T02:25:15Z	20261107.7	4f33a47ae4	1356
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-08T06:53:35Z	20261108.1	614e7dafc0	1385
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-08T15:40:40Z	20261108.2	4b73d784df	1390
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-08T19:36:37Z	20261108.3	8721d5e50f	1385
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-08T23:48:48Z	20261108.4	0ca316ae27	1376
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-09T05:12:35Z	20261108.6	4caab1c519	1364
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-09T05:35:20Z	20261109.2	6acf6b07ab	1354
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-09T09:22:37Z	20261109.4	796e892b9f	1382
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-09T13:51:22Z	20261109.5	dd80a6dc5e	1385
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-09T15:25:11Z	20261109.6	8c89317783	1386
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-09T19:39:52Z	20261109.7	e2add8b9a7	1373
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-10T00:37:13Z	20261109.8	6a8c4edad7	1389
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-10T04:32:20Z	20261109.9	848b6c444a	1386
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-10T07:13:24Z	20261109.10	c04df89137	1348
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-10T10:50:46Z	20261110.1	52236d5d2b	1379
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-10T23:43:25Z	20261110.16	e5e56bd509	1368
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-11T01:29:59Z	20261110.18	09e99bccc5	1362
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-11T03:56:16Z	20261110.19	6ff88f961f	1348
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-11T07:22:29Z	20261111.1	b44a866c6e	1374
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-11T10:59:37Z	20261111.2	a71af254a5	1366
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-11T15:39:21Z	20261111.8	e78a6e55b1	1378
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-11T22:09:47Z	20261111.14	505fda7ba6	1364
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-12T01:18:44Z	20261111.20	491df16a21	1376
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-12T09:52:01Z	20261112.1	e0bc8a0abf	1370
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-12T13:15:21Z	20261112.2	23729a1b2c	1352
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-12T17:13:11Z	20261112.6	0566dda87a	1363
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-12T21:09:29Z	20261112.10	ed24314753	1378
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-10-14T05:56:30Z	20261013.7	56ba1c0be2	5.508
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-10-14T09:41:52Z	20261014.2	d645c50dc8	5.648
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-10-14T14:02:22Z	20261014.3	0232cf718c	5.19
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-10-14T17:45:16Z	20261014.4	691418a894	5.108
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-10-14T22:31:09Z	20261014.7	f48dc513da	5.144
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-10-15T05:41:22Z	20261014.9	64804b2df3	5.096
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-10-15T08:50:56Z	20261015.1	2ef0256337	5.104
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-10-15T22:49:54Z	20261015.11	b9d34d6c07	5.426
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-10-16T07:33:08Z	20261016.1	24543ddd2e	5.164
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-10-16T17:15:14Z	20261016.2	2ec49fefa7	5.414
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-10-17T03:11:27Z	20261016.3	6fe708a43e	5.188
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-10-17T05:53:21Z	20261017.1	d80abfc4b0	5.417
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-10-17T19:02:05Z	20261017.2	ae0079755f	5.473
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-10-18T06:07:59Z	20261017.3	8fc62c36de	5.433
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-10-18T07:38:31Z	20261018.1	ec0059c08c	5.388
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-10-19T00:02:17Z	20261018.3	e0e99227ad	5.192
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-10-19T09:14:46Z	20261019.1	bff193bb79	5.375
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-10-19T17:50:06Z	20261019.3	5f674df99b	5.544
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-10-20T02:29:19Z	20261019.7	046f365b90	4.938
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-10-20T11:39:39Z	20261020.2	032b849d22	4.732
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-10-20T20:36:22Z	20261020.3	299ea1675c	4.929
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-10-21T04:49:01Z	20261020.4	ba82a213c4	5.053
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-10-21T08:53:53Z	20261021.1	ed49b6f4b4	4.622
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-10-28T18:17:04Z	20261028.5	ee61e035dc	5.093
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-10-28T23:33:02Z	20261028.9	d72352a932	5.6
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-10-29T02:30:44Z	20261028.14	f294600441	5.24
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-10-29T11:48:30Z	20261029.4	96d80f5bff	5.363
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-10-29T16:30:37Z	20261029.5	39f9ccdead	5.276
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-04T21:08:03Z	20261104.5	38f5cfdad0	3.772
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-04T23:56:04Z	20261104.8	7496f5e385	3.981
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-05T04:13:18Z	20261104.10	51bd84c275	3.84
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-05T07:30:54Z	20261105.1	4f4cbe49cc	3.822
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-05T09:19:48Z	20261105.4	b0643c8d83	3.779
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-05T14:03:40Z	20261105.5	adc17aeac2	3.837
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-05T18:32:12Z	20261105.8	e1d7f344ef	3.799
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-05T21:58:34Z	20261105.11	f43900c8a9	3.759
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-05T23:39:41Z	20261105.12	9789d45f9a	3.809
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-06T02:17:22Z	20261105.13	533113befd	3.844
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-06T07:23:58Z	20261105.14	a71484cc27	3.737
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-06T11:22:18Z	20261106.2	6cf1b61860	3.999
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-06T15:27:32Z	20261106.3	b0f7865f7a	3.754
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-06T17:54:34Z	20261106.4	f3a4618654	3.736
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-06T21:44:15Z	20261106.5	a666c3ad12	3.79
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-07T01:47:28Z	20261106.6	17768b729c	3.986
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-07T04:36:26Z	20261106.7	bcd92107b5	3.779
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-07T05:57:42Z	20261106.8	5ccf61b704	4.001
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-07T08:00:03Z	20261107.1	59e1f8f3a9	4.027
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-07T11:49:31Z	20261107.2	fac2af588d	4.025
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-07T13:05:54Z	20261107.3	6cd3d866be	3.788
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-07T16:14:00Z	20261107.4	7fb876f102	3.733
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-07T21:01:32Z	20261107.5	fa5277b025	3.799
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-08T01:26:41Z	20261107.6	55e879c46f	3.835
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-08T02:25:15Z	20261107.7	4f33a47ae4	3.828
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-08T06:53:35Z	20261108.1	614e7dafc0	3.769
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-08T15:40:40Z	20261108.2	4b73d784df	3.863
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-08T19:36:37Z	20261108.3	8721d5e50f	3.899
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-08T23:48:48Z	20261108.4	0ca316ae27	3.983
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-09T05:12:35Z	20261108.6	4caab1c519	3.785
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-09T05:35:20Z	20261109.2	6acf6b07ab	3.771
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-09T09:22:37Z	20261109.4	796e892b9f	3.8
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-09T13:51:22Z	20261109.5	dd80a6dc5e	3.8
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-09T15:25:11Z	20261109.6	8c89317783	3.781
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-09T19:39:52Z	20261109.7	e2add8b9a7	4.001
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-10T00:37:13Z	20261109.8	6a8c4edad7	3.816
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-10T04:32:20Z	20261109.9	848b6c444a	4.014
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-10T07:13:24Z	20261109.10	c04df89137	3.743
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-10T10:50:46Z	20261110.1	52236d5d2b	3.778
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-10T23:43:25Z	20261110.16	e5e56bd509	3.804
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-11T01:29:59Z	20261110.18	09e99bccc5	3.974
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-11T03:56:16Z	20261110.19	6ff88f961f	3.978
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-11T07:22:29Z	20261111.1	b44a866c6e	3.802
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-11T10:59:37Z	20261111.2	a71af254a5	3.825
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-11T15:39:21Z	20261111.8	e78a6e55b1	3.731
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-11T22:09:47Z	20261111.14	505fda7ba6	3.881
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-12T01:18:44Z	20261111.20	491df16a21	3.81
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-12T09:52:01Z	20261112.1	e0bc8a0abf	3.734
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-12T13:15:21Z	20261112.2	23729a1b2c	3.832
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-12T17:13:11Z	20261112.6	0566dda87a	3.785
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-12T21:09:29Z	20261112.10	ed24314753	3.821
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-10-14T05:56:30Z	20261013.7	56ba1c0be2	32.09
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-10-14T09:41:52Z	20261014.2	d645c50dc8	31.53
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-10-14T14:02:22Z	20261014.3	0232cf718c	32.17
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-10-14T17:45:16Z	20261014.4	691418a894	31.16
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-10-14T22:31:09Z	20261014.7	f48dc513da	32.22
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-10-15T05:41:22Z	20261014.9	64804b2df3	30.95
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-10-15T08:50:56Z	20261015.1	2ef0256337	30.98
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-10-15T22:49:54Z	20261015.11	b9d34d6c07	33.6
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-10-16T07:33:08Z	20261016.1	24543ddd2e	31.43
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-10-16T17:15:14Z	20261016.2	2ec49fefa7	31.73
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-10-17T03:11:27Z	20261016.3	6fe708a43e	31.2
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-10-17T05:53:21Z	20261017.1	d80abfc4b0	31.52
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-10-17T19:02:05Z	20261017.2	ae0079755f	32.07
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-10-18T06:07:59Z	20261017.3	8fc62c36de	30.98
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-10-18T07:38:31Z	20261018.1	ec0059c08c	32.09
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-10-19T00:02:17Z	20261018.3	e0e99227ad	31.75
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-10-19T09:14:46Z	20261019.1	bff193bb79	32.2
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-10-19T17:50:06Z	20261019.3	5f674df99b	31.63
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-10-20T02:29:19Z	20261019.7	046f365b90	31.86
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-10-20T11:39:39Z	20261020.2	032b849d22	31.68
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-10-20T20:36:22Z	20261020.3	299ea1675c	31.6
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-10-21T04:49:01Z	20261020.4	ba82a213c4	31.32
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-10-21T08:53:53Z	20261021.1	ed49b6f4b4	31.96
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-10-28T18:17:04Z	20261028.5	ee61e035dc	31.43
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-10-28T23:33:02Z	20261028.9	d72352a932	31.21
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-10-29T02:30:44Z	20261028.14	f294600441	32.04
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-10-29T11:48:30Z	20261029.4	96d80f5bff	31.61
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-10-29T16:30:37Z	20261029.5	39f9ccdead	33.37
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-04T21:08:03Z	20261104.5	38f5cfdad0	24.79
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-04T23:56:04Z	20261104.8	7496f5e385	24.91
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-05T04:13:18Z	20261104.10	51bd84c275	25.27
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-05T07:30:54Z	20261105.1	4f4cbe49cc	25.15
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-05T09:19:48Z	20261105.4	b0643c8d83	25.39
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-05T14:03:40Z	20261105.5	adc17aeac2	24.84
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-05T18:32:12Z	20261105.8	e1d7f344ef	24.85
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-05T21:58:34Z	20261105.11	f43900c8a9	24.89
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-05T23:39:41Z	20261105.12	9789d45f9a	24.83
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-06T02:17:22Z	20261105.13	533113befd	24.82
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-06T07:23:58Z	20261105.14	a71484cc27	25.31
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-06T11:22:18Z	20261106.2	6cf1b61860	25.27
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-06T15:27:32Z	20261106.3	b0f7865f7a	24.86
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-06T17:54:34Z	20261106.4	f3a4618654	24.79
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-06T21:44:15Z	20261106.5	a666c3ad12	24.95
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-07T01:47:28Z	20261106.6	17768b729c	24.83
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-07T04:36:26Z	20261106.7	bcd92107b5	24.8
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-07T05:57:42Z	20261106.8	5ccf61b704	24.8
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-07T08:00:03Z	20261107.1	59e1f8f3a9	24.85
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-07T11:49:31Z	20261107.2	fac2af588d	24.79
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-07T13:05:54Z	20261107.3	6cd3d866be	24.9
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-07T16:14:00Z	20261107.4	7fb876f102	24.94
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-07T21:01:32Z	20261107.5	fa5277b025	24.79
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-08T01:26:41Z	20261107.6	55e879c46f	26.19
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-08T02:25:15Z	20261107.7	4f33a47ae4	24.92
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-08T06:53:35Z	20261108.1	614e7dafc0	25.25
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-08T15:40:40Z	20261108.2	4b73d784df	24.82
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-08T19:36:37Z	20261108.3	8721d5e50f	24.85
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-08T23:48:48Z	20261108.4	0ca316ae27	24.79
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-09T05:12:35Z	20261108.6	4caab1c519	25.53
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-09T05:35:20Z	20261109.2	6acf6b07ab	24.99
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-09T09:22:37Z	20261109.4	796e892b9f	25.23
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-09T13:51:22Z	20261109.5	dd80a6dc5e	24.82
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-09T15:25:11Z	20261109.6	8c89317783	25.28
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-09T19:39:52Z	20261109.7	e2add8b9a7	24.82
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-10T00:37:13Z	20261109.8	6a8c4edad7	24.79
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-10T04:32:20Z	20261109.9	848b6c444a	24.79
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-10T07:13:24Z	20261109.10	c04df89137	25.24
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-10T10:50:46Z	20261110.1	52236d5d2b	24.8
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-10T23:43:25Z	20261110.16	e5e56bd509	24.89
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-11T01:29:59Z	20261110.18	09e99bccc5	24.79
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-11T03:56:16Z	20261110.19	6ff88f961f	24.8
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-11T07:22:29Z	20261111.1	b44a866c6e	24.82
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-11T10:59:37Z	20261111.2	a71af254a5	25.26
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-11T15:39:21Z	20261111.8	e78a6e55b1	25.03
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-11T22:09:47Z	20261111.14	505fda7ba6	24.82
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-12T01:18:44Z	20261111.20	491df16a21	25.57
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-12T09:52:01Z	20261112.1	e0bc8a0abf	24.8
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-12T13:15:21Z	20261112.2	23729a1b2c	24.8
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-12T17:13:11Z	20261112.6	0566dda87a	24.87
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-12T21:09:29Z	20261112.10	ed24314753	24.93
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-10-14T05:56:30Z	20261013.7	56ba1c0be2	3.063e+04
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-10-14T09:41:52Z	20261014.2	d645c50dc8	3.022e+04
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-10-14T14:02:22Z	20261014.3	0232cf718c	3.02e+04
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-10-14T17:45:16Z	20261014.4	691418a894	2.99e+04
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-10-14T22:31:09Z	20261014.7	f48dc513da	2.983e+04
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-10-15T05:41:22Z	20261014.9	64804b2df3	3.015e+04
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-10-15T08:50:56Z	20261015.1	2ef0256337	2.992e+04
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-10-15T22:49:54Z	20261015.11	b9d34d6c07	3.044e+04
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-10-16T07:33:08Z	20261016.1	24543ddd2e	3.041e+04
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-10-16T17:15:14Z	20261016.2	2ec49fefa7	3.027e+04
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-10-17T03:11:27Z	20261016.3	6fe708a43e	2.969e+04
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-10-17T05:53:21Z	20261017.1	d80abfc4b0	2.977e+04
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-10-17T19:02:05Z	20261017.2	ae0079755f	3.001e+04
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-10-18T06:07:59Z	20261017.3	8fc62c36de	3.047e+04
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-10-18T07:38:31Z	20261018.1	ec0059c08c	2.953e+04
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-10-19T00:02:17Z	20261018.3	e0e99227ad	2.966e+04
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-10-19T09:14:46Z	20261019.1	bff193bb79	2.99e+04
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-10-19T17:50:06Z	20261019.3	5f674df99b	3.069e+04
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-10-20T02:29:19Z	20261019.7	046f365b90	2.95e+04
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-10-20T11:39:39Z	20261020.2	032b849d22	3.041e+04
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-10-20T20:36:22Z	20261020.3	299ea1675c	3.04e+04
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-10-21T04:49:01Z	20261020.4	ba82a213c4	2.993e+04
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-10-21T08:53:53Z	20261021.1	ed49b6f4b4	2.974e+04
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-10-28T18:17:04Z	20261028.5	ee61e035dc	2.983e+04
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-10-28T23:33:02Z	20261028.9	d72352a932	3.026e+04
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-10-29T02:30:44Z	20261028.14	f294600441	2.945e+04
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-10-29T11:48:30Z	20261029.4	96d80f5bff	3.086e+04
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-10-29T16:30:37Z	20261029.5	39f9ccdead	3.003e+04
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-04T21:08:03Z	20261104.5	38f5cfdad0	2.266e+04
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-04T23:56:04Z	20261104.8	7496f5e385	2.359e+04
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-05T04:13:18Z	20261104.10	51bd84c275	2.328e+04
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-05T07:30:54Z	20261105.1	4f4cbe49cc	2.314e+04
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-05T09:19:48Z	20261105.4	b0643c8d83	2.313e+04
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-05T14:03:40Z	20261105.5	adc17aeac2	2.324e+04
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-05T18:32:12Z	20261105.8	e1d7f344ef	2.297e+04
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-05T21:58:34Z	20261105.11	f43900c8a9	2.321e+04
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-05T23:39:41Z	20261105.12	9789d45f9a	2.308e+04
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-06T02:17:22Z	20261105.13	533113befd	2.313e+04
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-06T07:23:58Z	20261105.14	a71484cc27	2.279e+04
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-06T11:22:18Z	20261106.2	6cf1b61860	2.293e+04
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-06T15:27:32Z	20261106.3	b0f7865f7a	2.329e+04
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-06T17:54:34Z	20261106.4	f3a4618654	2.333e+04
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-06T21:44:15Z	20261106.5	a666c3ad12	2.32e+04
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-07T01:47:28Z	20261106.6	17768b729c	2.328e+04
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-07T04:36:26Z	20261106.7	bcd92107b5	2.253e+04
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-07T05:57:42Z	20261106.8	5ccf61b704	2.331e+04
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-07T08:00:03Z	20261107.1	59e1f8f3a9	2.272e+04
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-07T11:49:31Z	20261107.2	fac2af588d	2.315e+04
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-07T13:05:54Z	20261107.3	6cd3d866be	2.323e+04
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-07T16:14:00Z	20261107.4	7fb876f102	2.317e+04
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-07T21:01:32Z	20261107.5	fa5277b025	2.325e+04
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-08T01:26:41Z	20261107.6	55e879c46f	2.306e+04
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-08T02:25:15Z	20261107.7	4f33a47ae4	2.28e+04
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-08T06:53:35Z	20261108.1	614e7dafc0	2.357e+04
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-08T15:40:40Z	20261108.2	4b73d784df	2.291e+04
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-08T19:36:37Z	20261108.3	8721d5e50f	2.323e+04
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-08T23:48:48Z	20261108.4	0ca316ae27	2.301e+04
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-09T05:12:35Z	20261108.6	4caab1c519	2.291e+04
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-09T05:35:20Z	20261109.2	6acf6b07ab	2.291e+04
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-09T09:22:37Z	20261109.4	796e892b9f	2.341e+04
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-09T13:51:22Z	20261109.5	dd80a6dc5e	2.342e+04
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-09T15:25:11Z	20261109.6	8c89317783	2.303e+04
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-09T19:39:52Z	20261109.7	e2add8b9a7	2.329e+04
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-10T00:37:13Z	20261109.8	6a8c4edad7	2.314e+04
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-10T04:32:20Z	20261109.9	848b6c444a	2.275e+04
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-10T07:13:24Z	20261109.10	c04df89137	2.365e+04
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-10T10:50:46Z	20261110.1	52236d5d2b	2.288e+04
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-10T23:43:25Z	20261110.16	e5e56bd509	2.34e+04
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-11T01:29:59Z	20261110.18	09e99bccc5	2.25e+04
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-11T03:56:16Z	20261110.19	6ff88f961f	2.294e+04
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-11T07:22:29Z	20261111.1	b44a866c6e	2.271e+04
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-11T10:59:37Z	20261111.2	a71af254a5	2.358e+04
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-11T15:39:21Z	20261111.8	e78a6e55b1	2.36e+04
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-11T22:09:47Z	20261111.14	505fda7ba6	2.307e+04
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-12T01:18:44Z	20261111.20	491df16a21	2.376e+04
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-12T09:52:01Z	20261112.1	e0bc8a0abf	2.291e+04
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-12T13:15:21Z	20261112.2	23729a1b2c	2.28e+04
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-12T17:13:11Z	20261112.6	0566dda87a	2.361e+04
+arm64 mac CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-12T21:09:29Z	20261112.10	ed24314753	2.349e+04
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-10-14T05:56:30Z	20261014.1	56ba1c0be2	7.176e+07
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-10-14T14:02:22Z	20261014.2	0232cf718c	7.23e+07
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-10-14T21:15:03Z	20261014.3	b6a58f9aba	7.604e+07
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-10-15T03:43:52Z	20261014.4	bb9c5c8d4a	7.021e+07
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-10-15T20:24:39Z	20261015.7	1d7bc42efc	7.329e+07
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-10-16T01:59:48Z	20261015.11	b452b42ada	7.013e+07
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-10-16T08:54:22Z	20261016.1	1fdca915f0	7.418e+07
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-10-16T14:13:19Z	20261016.2	bc110ba939	7.221e+07
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-10-16T22:25:40Z	20261016.3	1730f8161b	7.391e+07
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-10-16T22:58:45Z	20261016.4	0546c2fd6c	7.543e+07
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-10-16T23:53:22Z	20261016.5	8af938ae7e	7.627e+07
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-10-17T05:53:21Z	20261017.1	d80abfc4b0	7.367e+07
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-10-17T19:02:05Z	20261017.2	ae0079755f	7.343e+07
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-10-18T01:43:35Z	20261017.3	42118298a2	7.259e+07
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-10-18T07:38:31Z	20261018.1	ec0059c08c	7.137e+07
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-10-18T18:47:29Z	20261018.2	9b1b0e9c69	7.227e+07
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-10-19T00:17:37Z	20261018.3	66368e9db0	7.07e+07
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-10-19T08:11:08Z	20261019.1	fe8853e151	7.382e+07
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-10-19T11:43:32Z	20261019.2	699100ec72	7.275e+07
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-10-19T21:10:18Z	20261019.3	5562cecc46	7.308e+07
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-10-20T03:46:40Z	20261019.4	677ab53860	7.224e+07
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-10-20T09:45:46Z	20261020.1	2422bb8fc1	7.185e+07
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-10-20T17:46:49Z	20261020.2	d5329ae596	7.122e+07
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-10-20T23:36:17Z	20261020.3	14c6c99198	7.444e+07
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-10-21T07:47:50Z	20261021.1	5a518c3fcb	7.424e+07
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-10-28T17:52:21Z	20261028.6	baaee815eb	7.227e+07
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-10-28T23:33:02Z	20261028.11	d72352a932	7.019e+07
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-10-29T04:25:50Z	20261029.1	8ccc1569f5	7.286e+07
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-04T20:02:58Z	20261104.11	8a1c05df90	7.078e+07
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-05T04:13:18Z	20261104.12	51bd84c275	7.81e+07
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-05T09:19:48Z	20261105.1	b0643c8d83	7.132e+07
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-05T17:31:23Z	20261105.2	0894f48862	7.285e+07
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-05T23:39:41Z	20261105.3	9789d45f9a	7.287e+07
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-06T02:17:22Z	20261105.4	533113befd	7.234e+07
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-06T11:22:18Z	20261106.1	6cf1b61860	7.24e+07
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-06T18:45:16Z	20261106.2	bb6c354068	7.171e+07
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-07T01:16:54Z	20261106.3	7066044546	6.984e+07
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-07T08:00:03Z	20261107.1	59e1f8f3a9	6.995e+07
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-07T13:05:54Z	20261107.2	6cd3d866be	7.202e+07
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-07T19:47:01Z	20261107.3	c91a966241	6.971e+07
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-08T02:25:15Z	20261107.4	4f33a47ae4	7.345e+07
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-08T06:53:35Z	20261108.1	614e7dafc0	7.345e+07
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-08T15:40:40Z	20261108.2	4b73d784df	7.167e+07
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-08T21:03:28Z	20261108.3	a8caf1f88c	6.761e+07
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-09T05:35:20Z	20261108.4	6acf6b07ab	6.855e+07
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-09T09:22:37Z	20261109.1	796e892b9f	6.787e+07
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-09T18:27:03Z	20261109.2	a86dc48cef	7.051e+07
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-10T01:28:43Z	20261109.3	6c64c0b7e1	6.536e+07
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-10T07:13:24Z	20261110.1	c04df89137	6.735e+07
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-10T14:04:39Z	20261110.2	a6ecc0e80a	6.916e+07
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-10T23:43:25Z	20261110.5	e5e56bd509	6.413e+07
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-11T04:42:01Z	20261110.6	719ca2546b	6.878e+07
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-11T10:59:37Z	20261111.1	a71af254a5	6.648e+07
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-11T18:16:40Z	20261111.2	4487f7ee4f	6.554e+07
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-12T01:18:44Z	20261111.3	491df16a21	6.82e+07
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-12T09:52:01Z	20261112.1	e0bc8a0abf	6.972e+07
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-12T16:18:10Z	20261112.2	4ab4fb694b	6.592e+07
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-12T22:33:49Z	20261112.3	4c18349899	6.931e+07
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-13T06:59:27Z	20261112.4	a5ea4c63c5	6.855e+07
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-13T12:01:18Z	20261113.1	8ac60f59b9	6.55e+07
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-13T21:34:43Z	20261113.2	0670977ac1	6.515e+07
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-14T03:18:47Z	20261113.3	08cafcbea8	6.751e+07
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-14T11:10:55Z	20261114.1	57052d553f	6.983e+07
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-14T18:02:44Z	20261114.2	b48cbf5646	6.723e+07
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-14T21:05:20Z	20261114.3	b34b563be9	6.678e+07
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-15T02:57:19Z	20261115.1	2b5ea9af29	6.511e+07
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-15T18:19:47Z	20261115.2	cfb1959b7b	6.862e+07
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-16T00:58:54Z	20261115.3	a33eebbe8e	6.825e+07
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-16T11:43:12Z	20261116.1	2965bc0519	6.885e+07
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-16T18:34:35Z	20261116.2	ab38c2d373	6.925e+07
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-17T01:51:31Z	20261116.9	f6b310ff98	6.539e+07
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-17T10:17:17Z	20261117.1	00236714c2	6.523e+07
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-17T18:33:51Z	20261117.2	014646c4ce	6.772e+07
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-18T00:43:10Z	20261117.3	30d28af1a4	6.896e+07
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-18T10:01:10Z	20261118.1	8634f2a501	6.754e+07
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-18T16:19:24Z	20261118.2	1628791e81	6.689e+07
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-18T23:43:13Z	20261118.3	1da9846aeb	6.535e+07
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-19T03:52:04Z	20261119.1	db341b0b46	6.66e+07
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-19T15:39:16Z	20261119.2	c54062f2a7	6.58e+07
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-19T22:42:45Z	20261119.3	2a6e21d2e8	6.739e+07
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-20T05:17:09Z	20261119.4	8867da578c	6.74e+07
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-20T13:57:10Z	20261120.1	b8c2333bf4	6.837e+07
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-20T20:18:20Z	20261120.2	e56caa382c	6.782e+07
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-21T02:28:40Z	20261120.3	a42ac8daf4	6.882e+07
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-21T08:26:46Z	20261121.1	257af3fd24	6.716e+07
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-21T15:32:40Z	20261121.2	d7a6547f2a	7.114e+07
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-22T16:57:57Z	20261122.1	4db00fdb1b	6.547e+07
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-22T22:00:22Z	20261122.2	bdd9b750b7	6.387e+07
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-23T09:14:13Z	20261123.1	eea42a50eb	6.534e+07
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-23T15:39:10Z	20261123.2	18c5ff146a	6.595e+07
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-10-14T05:56:30Z	20261014.1	56ba1c0be2	4485
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-10-14T14:02:22Z	20261014.2	0232cf718c	4467
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-10-14T21:15:03Z	20261014.3	b6a58f9aba	5524
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-10-15T03:43:52Z	20261014.4	bb9c5c8d4a	4488
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-10-15T20:24:39Z	20261015.7	1d7bc42efc	5567
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-10-16T01:59:48Z	20261015.11	b452b42ada	5036
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-10-16T08:54:22Z	20261016.1	1fdca915f0	4567
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-10-16T14:13:19Z	20261016.2	bc110ba939	4498
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-10-16T22:25:40Z	20261016.3	1730f8161b	3753
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-10-16T22:58:45Z	20261016.4	0546c2fd6c	4486
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-10-16T23:53:22Z	20261016.5	8af938ae7e	3752
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-10-17T05:53:21Z	20261017.1	d80abfc4b0	5070
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-10-17T19:02:05Z	20261017.2	ae0079755f	5071
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-10-18T01:43:35Z	20261017.3	42118298a2	4543
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-10-18T07:38:31Z	20261018.1	ec0059c08c	5021
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-10-18T18:47:29Z	20261018.2	9b1b0e9c69	5531
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-10-19T00:17:37Z	20261018.3	66368e9db0	4494
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-10-19T08:11:08Z	20261019.1	fe8853e151	3770
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-10-19T11:43:32Z	20261019.2	699100ec72	5077
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-10-19T21:10:18Z	20261019.3	5562cecc46	3778
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-10-20T03:46:40Z	20261019.4	677ab53860	3779
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-10-20T09:45:46Z	20261020.1	2422bb8fc1	3767
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-10-20T17:46:49Z	20261020.2	d5329ae596	4541
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-10-20T23:36:17Z	20261020.3	14c6c99198	3774
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-10-21T07:47:50Z	20261021.1	5a518c3fcb	4510
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-10-28T17:52:21Z	20261028.6	baaee815eb	4472
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-10-28T23:33:02Z	20261028.11	d72352a932	4533
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-10-29T04:25:50Z	20261029.1	8ccc1569f5	3771
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-04T20:02:58Z	20261104.11	8a1c05df90	3648
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-05T04:13:18Z	20261104.12	51bd84c275	5606
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-05T09:19:48Z	20261105.1	b0643c8d83	3625
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-05T17:31:23Z	20261105.2	0894f48862	5054
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-05T23:39:41Z	20261105.3	9789d45f9a	5600
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-06T02:17:22Z	20261105.4	533113befd	3606
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-06T11:22:18Z	20261106.1	6cf1b61860	3620
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-06T18:45:16Z	20261106.2	bb6c354068	5047
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-07T01:16:54Z	20261106.3	7066044546	4521
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-07T08:00:03Z	20261107.1	59e1f8f3a9	5685
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-07T13:05:54Z	20261107.2	6cd3d866be	4527
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-07T19:47:01Z	20261107.3	c91a966241	4564
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-08T02:25:15Z	20261107.4	4f33a47ae4	5586
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-08T06:53:35Z	20261108.1	614e7dafc0	3646
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-08T15:40:40Z	20261108.2	4b73d784df	3587
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-08T21:03:28Z	20261108.3	a8caf1f88c	3613
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-09T05:35:20Z	20261108.4	6acf6b07ab	3604
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-09T09:22:37Z	20261109.1	796e892b9f	4496
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-09T18:27:03Z	20261109.2	a86dc48cef	3579
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-10T01:28:43Z	20261109.3	6c64c0b7e1	5597
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-10T07:13:24Z	20261110.1	c04df89137	4538
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-10T14:04:39Z	20261110.2	a6ecc0e80a	3600
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-10T23:43:25Z	20261110.5	e5e56bd509	4491
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-11T04:42:01Z	20261110.6	719ca2546b	4493
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-11T10:59:37Z	20261111.1	a71af254a5	5077
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-11T18:16:40Z	20261111.2	4487f7ee4f	4523
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-12T01:18:44Z	20261111.3	491df16a21	5047
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-12T09:52:01Z	20261112.1	e0bc8a0abf	4503
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-12T16:18:10Z	20261112.2	4ab4fb694b	4491
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-12T22:33:49Z	20261112.3	4c18349899	4531
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-13T06:59:27Z	20261112.4	a5ea4c63c5	4518
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-13T12:01:18Z	20261113.1	8ac60f59b9	3618
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-13T21:34:43Z	20261113.2	0670977ac1	3589
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-14T03:18:47Z	20261113.3	08cafcbea8	4522
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-14T11:10:55Z	20261114.1	57052d553f	4499
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-14T18:02:44Z	20261114.2	b48cbf5646	3599
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-14T21:05:20Z	20261114.3	b34b563be9	3624
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-15T02:57:19Z	20261115.1	2b5ea9af29	3603
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-15T18:19:47Z	20261115.2	cfb1959b7b	4528
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-16T00:58:54Z	20261115.3	a33eebbe8e	3608
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-16T11:43:12Z	20261116.1	2965bc0519	5087
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-16T18:34:35Z	20261116.2	ab38c2d373	4490
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-17T01:51:31Z	20261116.9	f6b310ff98	3611
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-17T10:17:17Z	20261117.1	00236714c2	3630
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-17T18:33:51Z	20261117.2	014646c4ce	3597
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-18T00:43:10Z	20261117.3	30d28af1a4	5069
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-18T10:01:10Z	20261118.1	8634f2a501	4509
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-18T16:19:24Z	20261118.2	1628791e81	3600
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-18T23:43:13Z	20261118.3	1da9846aeb	3628
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-19T03:52:04Z	20261119.1	db341b0b46	5632
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-19T15:39:16Z	20261119.2	c54062f2a7	3600
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-19T22:42:45Z	20261119.3	2a6e21d2e8	3585
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-20T05:17:09Z	20261119.4	8867da578c	5598
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-20T13:57:10Z	20261120.1	b8c2333bf4	4511
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-20T20:18:20Z	20261120.2	e56caa382c	3640
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-21T02:28:40Z	20261120.3	a42ac8daf4	3612
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-21T08:26:46Z	20261121.1	257af3fd24	3611
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-21T15:32:40Z	20261121.2	d7a6547f2a	5599
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-22T16:57:57Z	20261122.1	4db00fdb1b	5574
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-22T22:00:22Z	20261122.2	bdd9b750b7	3572
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-23T09:14:13Z	20261123.1	eea42a50eb	5594
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-23T15:39:10Z	20261123.2	18c5ff146a	3588
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-10-14T05:56:30Z	20261014.1	56ba1c0be2	16.62
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-10-14T14:02:22Z	20261014.2	0232cf718c	16.55
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-10-14T21:15:03Z	20261014.3	b6a58f9aba	9.76
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-10-15T03:43:52Z	20261014.4	bb9c5c8d4a	11.91
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-10-15T20:24:39Z	20261015.7	1d7bc42efc	9.936
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-10-16T01:59:48Z	20261015.11	b452b42ada	11.75
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-10-16T08:54:22Z	20261016.1	1fdca915f0	9.853
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-10-16T14:13:19Z	20261016.2	bc110ba939	9.908
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-10-16T22:25:40Z	20261016.3	1730f8161b	16.72
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-10-16T22:58:45Z	20261016.4	0546c2fd6c	10.3
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-10-16T23:53:22Z	20261016.5	8af938ae7e	12
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-10-17T05:53:21Z	20261017.1	d80abfc4b0	11.7
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-10-17T19:02:05Z	20261017.2	ae0079755f	11.9
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-10-18T01:43:35Z	20261017.3	42118298a2	11.6
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-10-18T07:38:31Z	20261018.1	ec0059c08c	16.9
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-10-18T18:47:29Z	20261018.2	9b1b0e9c69	12.46
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-10-19T00:17:37Z	20261018.3	66368e9db0	11.64
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-10-19T08:11:08Z	20261019.1	fe8853e151	16.61
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-10-19T11:43:32Z	20261019.2	699100ec72	16.57
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-10-19T21:10:18Z	20261019.3	5562cecc46	10.16
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-10-20T03:46:40Z	20261019.4	677ab53860	10.11
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-10-20T09:45:46Z	20261020.1	2422bb8fc1	9.9
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-10-20T17:46:49Z	20261020.2	d5329ae596	11.65
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-10-20T23:36:17Z	20261020.3	14c6c99198	9.81
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-10-21T07:47:50Z	20261021.1	5a518c3fcb	10.03
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-10-28T17:52:21Z	20261028.6	baaee815eb	16.9
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-10-28T23:33:02Z	20261028.11	d72352a932	16.52
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-10-29T04:25:50Z	20261029.1	8ccc1569f5	11.7
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-04T20:02:58Z	20261104.11	8a1c05df90	10.17
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-05T04:13:18Z	20261104.12	51bd84c275	11.78
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-05T09:19:48Z	20261105.1	b0643c8d83	10.02
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-05T17:31:23Z	20261105.2	0894f48862	9.981
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-05T23:39:41Z	20261105.3	9789d45f9a	11.66
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-06T02:17:22Z	20261105.4	533113befd	16.59
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-06T11:22:18Z	20261106.1	6cf1b61860	12.48
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-06T18:45:16Z	20261106.2	bb6c354068	11.73
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-07T01:16:54Z	20261106.3	7066044546	11.62
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-07T08:00:03Z	20261107.1	59e1f8f3a9	9.921
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-07T13:05:54Z	20261107.2	6cd3d866be	9.931
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-07T19:47:01Z	20261107.3	c91a966241	11.97
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-08T02:25:15Z	20261107.4	4f33a47ae4	11.96
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-08T06:53:35Z	20261108.1	614e7dafc0	11.78
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-08T15:40:40Z	20261108.2	4b73d784df	11.93
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-08T21:03:28Z	20261108.3	a8caf1f88c	11.64
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-09T05:35:20Z	20261108.4	6acf6b07ab	11.58
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-09T09:22:37Z	20261109.1	796e892b9f	11.94
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-09T18:27:03Z	20261109.2	a86dc48cef	9.977
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-10T01:28:43Z	20261109.3	6c64c0b7e1	11.86
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-10T07:13:24Z	20261110.1	c04df89137	9.895
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-10T14:04:39Z	20261110.2	a6ecc0e80a	11.98
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-10T23:43:25Z	20261110.5	e5e56bd509	11.64
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-11T04:42:01Z	20261110.6	719ca2546b	9.916
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-11T10:59:37Z	20261111.1	a71af254a5	11.91
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-11T18:16:40Z	20261111.2	4487f7ee4f	11.79
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-12T01:18:44Z	20261111.3	491df16a21	16.56
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-12T09:52:01Z	20261112.1	e0bc8a0abf	12.12
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-12T16:18:10Z	20261112.2	4ab4fb694b	11.89
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-12T22:33:49Z	20261112.3	4c18349899	9.822
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-13T06:59:27Z	20261112.4	a5ea4c63c5	16.38
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-13T12:01:18Z	20261113.1	8ac60f59b9	9.983
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-13T21:34:43Z	20261113.2	0670977ac1	11.92
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-14T03:18:47Z	20261113.3	08cafcbea8	12.09
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-14T11:10:55Z	20261114.1	57052d553f	11.89
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-14T18:02:44Z	20261114.2	b48cbf5646	11.99
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-14T21:05:20Z	20261114.3	b34b563be9	9.934
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-15T02:57:19Z	20261115.1	2b5ea9af29	11.86
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-15T18:19:47Z	20261115.2	cfb1959b7b	10.04
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-16T00:58:54Z	20261115.3	a33eebbe8e	11.77
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-16T11:43:12Z	20261116.1	2965bc0519	11.71
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-16T18:34:35Z	20261116.2	ab38c2d373	9.995
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-17T01:51:31Z	20261116.9	f6b310ff98	11.57
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-17T10:17:17Z	20261117.1	00236714c2	11.8
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-17T18:33:51Z	20261117.2	014646c4ce	10.14
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-18T00:43:10Z	20261117.3	30d28af1a4	16.88
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-18T10:01:10Z	20261118.1	8634f2a501	16.95
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-18T16:19:24Z	20261118.2	1628791e81	10.13
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-18T23:43:13Z	20261118.3	1da9846aeb	12.47
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-19T03:52:04Z	20261119.1	db341b0b46	11.7
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-19T15:39:16Z	20261119.2	c54062f2a7	11.91
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-19T22:42:45Z	20261119.3	2a6e21d2e8	16.44
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-20T05:17:09Z	20261119.4	8867da578c	11.55
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-20T13:57:10Z	20261120.1	b8c2333bf4	9.99
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-20T20:18:20Z	20261120.2	e56caa382c	11.9
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-21T02:28:40Z	20261120.3	a42ac8daf4	11.93
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-21T08:26:46Z	20261121.1	257af3fd24	9.97
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-21T15:32:40Z	20261121.2	d7a6547f2a	12.15
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-22T16:57:57Z	20261122.1	4db00fdb1b	11.74
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-22T22:00:22Z	20261122.2	bdd9b750b7	10.01
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-23T09:14:13Z	20261123.1	eea42a50eb	11.89
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-23T15:39:10Z	20261123.2	18c5ff146a	11.8
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-10-14T05:56:30Z	20261014.1	56ba1c0be2	88.42
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-10-14T14:02:22Z	20261014.2	0232cf718c	89.97
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-10-14T21:15:03Z	20261014.3	b6a58f9aba	93.78
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-10-15T03:43:52Z	20261014.4	bb9c5c8d4a	88.93
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-10-15T20:24:39Z	20261015.7	1d7bc42efc	88.67
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-10-16T01:59:48Z	20261015.11	b452b42ada	90.15
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-10-16T08:54:22Z	20261016.1	1fdca915f0	89.36
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-10-16T14:13:19Z	20261016.2	bc110ba939	89.1
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-10-16T22:25:40Z	20261016.3	1730f8161b	93.5
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-10-16T22:58:45Z	20261016.4	0546c2fd6c	92.05
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-10-16T23:53:22Z	20261016.5	8af938ae7e	88.63
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-10-17T05:53:21Z	20261017.1	d80abfc4b0	88.66
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-10-17T19:02:05Z	20261017.2	ae0079755f	90.08
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-10-18T01:43:35Z	20261017.3	42118298a2	89.25
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-10-18T07:38:31Z	20261018.1	ec0059c08c	89.24
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-10-18T18:47:29Z	20261018.2	9b1b0e9c69	89.91
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-10-19T00:17:37Z	20261018.3	66368e9db0	88.69
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-10-19T08:11:08Z	20261019.1	fe8853e151	93.18
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-10-19T11:43:32Z	20261019.2	699100ec72	88.65
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-10-19T21:10:18Z	20261019.3	5562cecc46	88.65
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-10-20T03:46:40Z	20261019.4	677ab53860	88.61
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-10-20T09:45:46Z	20261020.1	2422bb8fc1	88.46
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-10-20T17:46:49Z	20261020.2	d5329ae596	88.67
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-10-20T23:36:17Z	20261020.3	14c6c99198	92.08
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-10-21T07:47:50Z	20261021.1	5a518c3fcb	90.33
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-10-28T17:52:21Z	20261028.6	baaee815eb	88.08
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-10-28T23:33:02Z	20261028.11	d72352a932	88.78
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-10-29T04:25:50Z	20261029.1	8ccc1569f5	89
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-04T20:02:58Z	20261104.11	8a1c05df90	65.65
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-05T04:13:18Z	20261104.12	51bd84c275	65.59
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-05T09:19:48Z	20261105.1	b0643c8d83	66.05
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-05T17:31:23Z	20261105.2	0894f48862	65.72
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-05T23:39:41Z	20261105.3	9789d45f9a	65.91
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-06T02:17:22Z	20261105.4	533113befd	65.92
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-06T11:22:18Z	20261106.1	6cf1b61860	65.41
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-06T18:45:16Z	20261106.2	bb6c354068	65.41
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-07T01:16:54Z	20261106.3	7066044546	65.61
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-07T08:00:03Z	20261107.1	59e1f8f3a9	66.04
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-07T13:05:54Z	20261107.2	6cd3d866be	65.41
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-07T19:47:01Z	20261107.3	c91a966241	65.53
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-08T02:25:15Z	20261107.4	4f33a47ae4	65.65
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-08T06:53:35Z	20261108.1	614e7dafc0	65.97
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-08T15:40:40Z	20261108.2	4b73d784df	65.94
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-08T21:03:28Z	20261108.3	a8caf1f88c	65.44
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-09T05:35:20Z	20261108.4	6acf6b07ab	65.76
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-09T09:22:37Z	20261109.1	796e892b9f	65.44
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-09T18:27:03Z	20261109.2	a86dc48cef	65.72
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-10T01:28:43Z	20261109.3	6c64c0b7e1	66.29
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-10T07:13:24Z	20261110.1	c04df89137	65.57
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-10T14:04:39Z	20261110.2	a6ecc0e80a	65.76
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-10T23:43:25Z	20261110.5	e5e56bd509	66.51
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-11T04:42:01Z	20261110.6	719ca2546b	66.03
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-11T10:59:37Z	20261111.1	a71af254a5	65.67
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-11T18:16:40Z	20261111.2	4487f7ee4f	65.8
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-12T01:18:44Z	20261111.3	491df16a21	66
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-12T09:52:01Z	20261112.1	e0bc8a0abf	65.76
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-12T16:18:10Z	20261112.2	4ab4fb694b	65.43
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-12T22:33:49Z	20261112.3	4c18349899	65.66
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-13T06:59:27Z	20261112.4	a5ea4c63c5	65.81
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-13T12:01:18Z	20261113.1	8ac60f59b9	65.85
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-13T21:34:43Z	20261113.2	0670977ac1	65.73
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-14T03:18:47Z	20261113.3	08cafcbea8	65.46
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-14T11:10:55Z	20261114.1	57052d553f	66.03
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-14T18:02:44Z	20261114.2	b48cbf5646	65.78
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-14T21:05:20Z	20261114.3	b34b563be9	67.43
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-15T02:57:19Z	20261115.1	2b5ea9af29	66.11
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-15T18:19:47Z	20261115.2	cfb1959b7b	66.78
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-16T00:58:54Z	20261115.3	a33eebbe8e	66.01
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-16T11:43:12Z	20261116.1	2965bc0519	65.88
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-16T18:34:35Z	20261116.2	ab38c2d373	65.73
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-17T01:51:31Z	20261116.9	f6b310ff98	65.67
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-17T10:17:17Z	20261117.1	00236714c2	65.59
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-17T18:33:51Z	20261117.2	014646c4ce	65.99
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-18T00:43:10Z	20261117.3	30d28af1a4	65.66
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-18T10:01:10Z	20261118.1	8634f2a501	65.46
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-18T16:19:24Z	20261118.2	1628791e81	66.07
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-18T23:43:13Z	20261118.3	1da9846aeb	65.8
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-19T03:52:04Z	20261119.1	db341b0b46	65.77
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-19T15:39:16Z	20261119.2	c54062f2a7	65.43
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-19T22:42:45Z	20261119.3	2a6e21d2e8	65.92
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-20T05:17:09Z	20261119.4	8867da578c	67.18
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-20T13:57:10Z	20261120.1	b8c2333bf4	65.72
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-20T20:18:20Z	20261120.2	e56caa382c	65.42
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-21T02:28:40Z	20261120.3	a42ac8daf4	65.64
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-21T08:26:46Z	20261121.1	257af3fd24	65.42
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-21T15:32:40Z	20261121.2	d7a6547f2a	65.68
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-22T16:57:57Z	20261122.1	4db00fdb1b	66.06
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-22T22:00:22Z	20261122.2	bdd9b750b7	65.64
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-23T09:14:13Z	20261123.1	eea42a50eb	65.7
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-23T15:39:10Z	20261123.2	18c5ff146a	65.47
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-10-14T05:56:30Z	20261014.1	56ba1c0be2	1.301e+05
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-10-14T14:02:22Z	20261014.2	0232cf718c	1.3e+05
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-10-14T21:15:03Z	20261014.3	b6a58f9aba	1.309e+05
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-10-15T03:43:52Z	20261014.4	bb9c5c8d4a	1.297e+05
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-10-15T20:24:39Z	20261015.7	1d7bc42efc	1.294e+05
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-10-16T01:59:48Z	20261015.11	b452b42ada	1.297e+05
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-10-16T08:54:22Z	20261016.1	1fdca915f0	1.299e+05
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-10-16T14:13:19Z	20261016.2	bc110ba939	1.302e+05
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-10-16T22:25:40Z	20261016.3	1730f8161b	1.294e+05
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-10-16T22:58:45Z	20261016.4	0546c2fd6c	1.299e+05
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-10-16T23:53:22Z	20261016.5	8af938ae7e	1.295e+05
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-10-17T05:53:21Z	20261017.1	d80abfc4b0	1.303e+05
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-10-17T19:02:05Z	20261017.2	ae0079755f	1.301e+05
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-10-18T01:43:35Z	20261017.3	42118298a2	1.297e+05
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-10-18T07:38:31Z	20261018.1	ec0059c08c	1.302e+05
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-10-18T18:47:29Z	20261018.2	9b1b0e9c69	1.298e+05
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-10-19T00:17:37Z	20261018.3	66368e9db0	1.3e+05
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-10-19T08:11:08Z	20261019.1	fe8853e151	1.301e+05
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-10-19T11:43:32Z	20261019.2	699100ec72	1.298e+05
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-10-19T21:10:18Z	20261019.3	5562cecc46	1.304e+05
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-10-20T03:46:40Z	20261019.4	677ab53860	1.299e+05
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-10-20T09:45:46Z	20261020.1	2422bb8fc1	1.303e+05
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-10-20T17:46:49Z	20261020.2	d5329ae596	1.298e+05
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-10-20T23:36:17Z	20261020.3	14c6c99198	1.297e+05
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-10-21T07:47:50Z	20261021.1	5a518c3fcb	1.299e+05
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-10-28T17:52:21Z	20261028.6	baaee815eb	1.298e+05
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-10-28T23:33:02Z	20261028.11	d72352a932	1.302e+05
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-10-29T04:25:50Z	20261029.1	8ccc1569f5	1.295e+05
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-04T20:02:58Z	20261104.11	8a1c05df90	1.207e+05
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-05T04:13:18Z	20261104.12	51bd84c275	1.208e+05
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-05T09:19:48Z	20261105.1	b0643c8d83	1.214e+05
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-05T17:31:23Z	20261105.2	0894f48862	1.218e+05
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-05T23:39:41Z	20261105.3	9789d45f9a	1.207e+05
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-06T02:17:22Z	20261105.4	533113befd	1.216e+05
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-06T11:22:18Z	20261106.1	6cf1b61860	1.219e+05
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-06T18:45:16Z	20261106.2	bb6c354068	1.203e+05
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-07T01:16:54Z	20261106.3	7066044546	1.209e+05
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-07T08:00:03Z	20261107.1	59e1f8f3a9	1.206e+05
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-07T13:05:54Z	20261107.2	6cd3d866be	1.213e+05
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-07T19:47:01Z	20261107.3	c91a966241	1.217e+05
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-08T02:25:15Z	20261107.4	4f33a47ae4	1.221e+05
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-08T06:53:35Z	20261108.1	614e7dafc0	1.211e+05
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-08T15:40:40Z	20261108.2	4b73d784df	1.207e+05
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-08T21:03:28Z	20261108.3	a8caf1f88c	1.215e+05
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-09T05:35:20Z	20261108.4	6acf6b07ab	1.301e+05
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-09T09:22:37Z	20261109.1	796e892b9f	1.212e+05
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-09T18:27:03Z	20261109.2	a86dc48cef	1.214e+05
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-10T01:28:43Z	20261109.3	6c64c0b7e1	1.213e+05
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-10T07:13:24Z	20261110.1	c04df89137	1.212e+05
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-10T14:04:39Z	20261110.2	a6ecc0e80a	1.205e+05
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-10T23:43:25Z	20261110.5	e5e56bd509	1.219e+05
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-11T04:42:01Z	20261110.6	719ca2546b	1.209e+05
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-11T10:59:37Z	20261111.1	a71af254a5	1.213e+05
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-11T18:16:40Z	20261111.2	4487f7ee4f	1.271e+05
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-12T01:18:44Z	20261111.3	491df16a21	1.216e+05
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-12T09:52:01Z	20261112.1	e0bc8a0abf	1.211e+05
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-12T16:18:10Z	20261112.2	4ab4fb694b	1.222e+05
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-12T22:33:49Z	20261112.3	4c18349899	1.215e+05
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-13T06:59:27Z	20261112.4	a5ea4c63c5	1.221e+05
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-13T12:01:18Z	20261113.1	8ac60f59b9	1.215e+05
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-13T21:34:43Z	20261113.2	0670977ac1	1.218e+05
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-14T03:18:47Z	20261113.3	08cafcbea8	1.215e+05
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-14T11:10:55Z	20261114.1	57052d553f	1.221e+05
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-14T18:02:44Z	20261114.2	b48cbf5646	1.219e+05
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-14T21:05:20Z	20261114.3	b34b563be9	1.22e+05
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-15T02:57:19Z	20261115.1	2b5ea9af29	1.222e+05
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-15T18:19:47Z	20261115.2	cfb1959b7b	1.22e+05
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-16T00:58:54Z	20261115.3	a33eebbe8e	1.219e+05
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-16T11:43:12Z	20261116.1	2965bc0519	1.218e+05
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-16T18:34:35Z	20261116.2	ab38c2d373	1.213e+05
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-17T01:51:31Z	20261116.9	f6b310ff98	1.215e+05
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-17T10:17:17Z	20261117.1	00236714c2	1.216e+05
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-17T18:33:51Z	20261117.2	014646c4ce	1.208e+05
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-18T00:43:10Z	20261117.3	30d28af1a4	1.303e+05
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-18T10:01:10Z	20261118.1	8634f2a501	1.291e+05
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-18T16:19:24Z	20261118.2	1628791e81	1.207e+05
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-18T23:43:13Z	20261118.3	1da9846aeb	1.217e+05
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-19T03:52:04Z	20261119.1	db341b0b46	1.21e+05
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-19T15:39:16Z	20261119.2	c54062f2a7	1.304e+05
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-19T22:42:45Z	20261119.3	2a6e21d2e8	1.309e+05
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-20T05:17:09Z	20261119.4	8867da578c	1.219e+05
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-20T13:57:10Z	20261120.1	b8c2333bf4	1.214e+05
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-20T20:18:20Z	20261120.2	e56caa382c	1.214e+05
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-21T02:28:40Z	20261120.3	a42ac8daf4	1.216e+05
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-21T08:26:46Z	20261121.1	257af3fd24	1.213e+05
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-21T15:32:40Z	20261121.2	d7a6547f2a	1.215e+05
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-22T16:57:57Z	20261122.1	4db00fdb1b	1.204e+05
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-22T22:00:22Z	20261122.2	bdd9b750b7	1.292e+05
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-23T09:14:13Z	20261123.1	eea42a50eb	1.2e+05
+arm64 ubuntu CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-23T15:39:10Z	20261123.2	18c5ff146a	1.2e+05
+arm64 windows CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-10-14T05:56:30Z	20261014.1	56ba1c0be2	9.715e+07
+arm64 windows CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-10-14T14:02:22Z	20261014.2	0232cf718c	9.898e+07
+arm64 windows CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-10-14T21:15:03Z	20261014.3	b6a58f9aba	1.042e+08
+arm64 windows CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-10-15T03:43:52Z	20261014.4	bb9c5c8d4a	9.609e+07
+arm64 windows CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-10-15T20:24:39Z	20261015.7	1d7bc42efc	1.001e+08
+arm64 windows CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-10-16T01:59:48Z	20261015.11	b452b42ada	9.81e+07
+arm64 windows CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-10-16T08:54:22Z	20261016.1	1fdca915f0	9.62e+07
+arm64 windows CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-10-16T14:13:19Z	20261016.2	bc110ba939	9.745e+07
+arm64 windows CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-10-16T22:25:40Z	20261016.3	1730f8161b	9.585e+07
+arm64 windows CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-10-16T22:58:45Z	20261016.4	0546c2fd6c	9.955e+07
+arm64 windows CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-10-16T23:53:22Z	20261016.5	8af938ae7e	9.77e+07
+arm64 windows CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-10-17T05:53:21Z	20261017.1	d80abfc4b0	9.847e+07
+arm64 windows CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-10-17T19:02:05Z	20261017.2	ae0079755f	1.024e+08
+arm64 windows CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-10-18T01:43:35Z	20261017.3	42118298a2	9.749e+07
+arm64 windows CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-10-18T07:38:31Z	20261018.1	ec0059c08c	1.006e+08
+arm64 windows CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-10-18T18:47:29Z	20261018.2	9b1b0e9c69	9.754e+07
+arm64 windows CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-10-19T00:17:37Z	20261018.3	66368e9db0	9.691e+07
+arm64 windows CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-10-19T08:11:08Z	20261019.1	fe8853e151	1.086e+08
+arm64 windows CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-10-19T11:43:32Z	20261019.2	699100ec72	9.377e+07
+arm64 windows CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-10-19T21:10:18Z	20261019.3	5562cecc46	9.745e+07
+arm64 windows CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-10-20T03:46:40Z	20261019.4	677ab53860	9.828e+07
+arm64 windows CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-10-20T09:45:46Z	20261020.1	2422bb8fc1	9.333e+07
+arm64 windows CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-10-20T17:46:49Z	20261020.2	d5329ae596	9.416e+07
+arm64 windows CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-10-20T23:36:17Z	20261020.3	14c6c99198	1.011e+08
+arm64 windows CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-10-21T07:47:50Z	20261021.1	5a518c3fcb	9.886e+07
+arm64 windows CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-10-28T17:52:21Z	20261028.6	baaee815eb	9.62e+07
+arm64 windows CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-10-28T23:33:02Z	20261028.11	d72352a932	1.035e+08
+arm64 windows CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-10-29T04:25:50Z	20261029.1	8ccc1569f5	9.843e+07
+arm64 windows CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-04T20:02:58Z	20261104.11	8a1c05df90	1.156e+08
+arm64 windows CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-05T04:13:18Z	20261104.12	51bd84c275	8.75e+07
+arm64 windows CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-05T09:19:48Z	20261105.1	b0643c8d83	8.8e+07
+arm64 windows CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-05T17:31:23Z	20261105.2	0894f48862	8.794e+07
+arm64 windows CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-05T23:39:41Z	20261105.3	9789d45f9a	8.729e+07
+arm64 windows CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-06T02:17:22Z	20261105.4	533113befd	8.746e+07
+arm64 windows CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-06T11:22:18Z	20261106.1	6cf1b61860	8.736e+07
+arm64 windows CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-06T18:45:16Z	20261106.2	bb6c354068	8.843e+07
+arm64 windows CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-07T01:16:54Z	20261106.3	7066044546	8.811e+07
+arm64 windows CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-07T08:00:03Z	20261107.1	59e1f8f3a9	8.734e+07
+arm64 windows CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-07T13:05:54Z	20261107.2	6cd3d866be	9.412e+07
+arm64 windows CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-07T19:47:01Z	20261107.3	c91a966241	8.742e+07
+arm64 windows CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-08T02:25:15Z	20261107.4	4f33a47ae4	8.768e+07
+arm64 windows CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-08T06:53:35Z	20261108.1	614e7dafc0	9.023e+07
+arm64 windows CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-08T15:40:40Z	20261108.2	4b73d784df	8.809e+07
+arm64 windows CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-08T21:03:28Z	20261108.3	a8caf1f88c	8.797e+07
+arm64 windows CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-09T05:35:20Z	20261108.4	6acf6b07ab	8.811e+07
+arm64 windows CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-09T09:22:37Z	20261109.1	796e892b9f	8.777e+07
+arm64 windows CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-09T18:27:03Z	20261109.2	a86dc48cef	8.768e+07
+arm64 windows CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-10T01:28:43Z	20261109.3	6c64c0b7e1	8.634e+07
+arm64 windows CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-10T07:13:24Z	20261110.1	c04df89137	8.642e+07
+arm64 windows CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-10T14:04:39Z	20261110.2	a6ecc0e80a	8.662e+07
+arm64 windows CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-10T23:43:25Z	20261110.5	e5e56bd509	8.675e+07
+arm64 windows CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-11T04:42:01Z	20261110.6	719ca2546b	8.584e+07
+arm64 windows CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-11T10:59:37Z	20261111.1	a71af254a5	8.575e+07
+arm64 windows CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-11T18:16:40Z	20261111.2	4487f7ee4f	9.869e+07
+arm64 windows CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-12T01:18:44Z	20261111.3	491df16a21	8.663e+07
+arm64 windows CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-12T09:52:01Z	20261112.1	e0bc8a0abf	8.618e+07
+arm64 windows CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-12T16:18:10Z	20261112.2	4ab4fb694b	1.13e+08
+arm64 windows CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-12T22:33:49Z	20261112.3	4c18349899	8.641e+07
+arm64 windows CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-13T06:59:27Z	20261112.4	a5ea4c63c5	8.553e+07
+arm64 windows CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-13T12:01:18Z	20261113.1	8ac60f59b9	8.738e+07
+arm64 windows CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-13T21:34:43Z	20261113.2	0670977ac1	8.974e+07
+arm64 windows CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-14T03:18:47Z	20261113.3	08cafcbea8	8.69e+07
+arm64 windows CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-14T11:10:55Z	20261114.1	57052d553f	8.698e+07
+arm64 windows CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-14T18:02:44Z	20261114.2	b48cbf5646	8.707e+07
+arm64 windows CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-14T21:05:20Z	20261114.3	b34b563be9	8.732e+07
+arm64 windows CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-15T02:57:19Z	20261115.1	2b5ea9af29	8.658e+07
+arm64 windows CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-15T18:19:47Z	20261115.2	cfb1959b7b	8.636e+07
+arm64 windows CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-16T00:58:54Z	20261115.3	a33eebbe8e	8.619e+07
+arm64 windows CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-16T11:43:12Z	20261116.1	2965bc0519	8.675e+07
+arm64 windows CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-16T18:34:35Z	20261116.2	ab38c2d373	8.678e+07
+arm64 windows CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-17T01:51:31Z	20261116.9	f6b310ff98	8.584e+07
+arm64 windows CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-17T10:17:17Z	20261117.1	00236714c2	8.642e+07
+arm64 windows CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-17T18:33:51Z	20261117.2	014646c4ce	8.622e+07
+arm64 windows CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-18T00:43:10Z	20261117.3	30d28af1a4	9.202e+07
+arm64 windows CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-18T10:01:10Z	20261118.1	8634f2a501	8.894e+07
+arm64 windows CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-18T16:19:24Z	20261118.2	1628791e81	8.631e+07
+arm64 windows CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-18T23:43:13Z	20261118.3	1da9846aeb	8.622e+07
+arm64 windows CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-19T03:52:04Z	20261119.1	db341b0b46	8.729e+07
+arm64 windows CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-19T15:39:16Z	20261119.2	c54062f2a7	8.652e+07
+arm64 windows CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-19T22:42:45Z	20261119.3	2a6e21d2e8	8.751e+07
+arm64 windows CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-20T05:17:09Z	20261119.4	8867da578c	8.677e+07
+arm64 windows CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-20T13:57:10Z	20261120.1	b8c2333bf4	8.751e+07
+arm64 windows CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-20T20:18:20Z	20261120.2	e56caa382c	1.08e+08
+arm64 windows CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-21T02:28:40Z	20261120.3	a42ac8daf4	8.714e+07
+arm64 windows CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-21T08:26:46Z	20261121.1	257af3fd24	8.692e+07
+arm64 windows CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-21T15:32:40Z	20261121.2	d7a6547f2a	8.652e+07
+arm64 windows CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-22T16:57:57Z	20261122.1	4db00fdb1b	8.618e+07
+arm64 windows CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-22T22:00:22Z	20261122.2	bdd9b750b7	8.825e+07
+arm64 windows CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-23T09:14:13Z	20261123.1	eea42a50eb	8.731e+07
+arm64 windows CompilationMode=tiered,RunKind=micro	PerfLabTests.StackWalk.Walk	2026-11-23T15:39:10Z	20261123.2	18c5ff146a	8.642e+07
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-10-14T05:56:30Z	20261014.1	56ba1c0be2	4987
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-10-14T14:02:22Z	20261014.2	0232cf718c	4919
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-10-14T21:15:03Z	20261014.3	b6a58f9aba	5029
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-10-15T03:43:52Z	20261014.4	bb9c5c8d4a	5086
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-10-15T20:24:39Z	20261015.7	1d7bc42efc	5079
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-10-16T01:59:48Z	20261015.11	b452b42ada	4899
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-10-16T08:54:22Z	20261016.1	1fdca915f0	5054
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-10-16T14:13:19Z	20261016.2	bc110ba939	5044
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-10-16T22:25:40Z	20261016.3	1730f8161b	6241
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-10-16T22:58:45Z	20261016.4	0546c2fd6c	5069
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-10-16T23:53:22Z	20261016.5	8af938ae7e	5065
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-10-17T05:53:21Z	20261017.1	d80abfc4b0	5084
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-10-17T19:02:05Z	20261017.2	ae0079755f	5078
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-10-18T01:43:35Z	20261017.3	42118298a2	5070
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-10-18T07:38:31Z	20261018.1	ec0059c08c	5064
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-10-18T18:47:29Z	20261018.2	9b1b0e9c69	5152
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-10-19T00:17:37Z	20261018.3	66368e9db0	5092
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-10-19T08:11:08Z	20261019.1	fe8853e151	5794
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-10-19T11:43:32Z	20261019.2	699100ec72	5064
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-10-19T21:10:18Z	20261019.3	5562cecc46	5581
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-10-20T03:46:40Z	20261019.4	677ab53860	5489
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-10-20T09:45:46Z	20261020.1	2422bb8fc1	5064
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-10-20T17:46:49Z	20261020.2	d5329ae596	5056
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-10-20T23:36:17Z	20261020.3	14c6c99198	5040
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-10-21T07:47:50Z	20261021.1	5a518c3fcb	5061
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-10-28T17:52:21Z	20261028.6	baaee815eb	5586
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-10-28T23:33:02Z	20261028.11	d72352a932	5038
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-10-29T04:25:50Z	20261029.1	8ccc1569f5	5062
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-04T20:02:58Z	20261104.11	8a1c05df90	4997
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-05T04:13:18Z	20261104.12	51bd84c275	4998
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-05T09:19:48Z	20261105.1	b0643c8d83	4953
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-05T17:31:23Z	20261105.2	0894f48862	5246
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-05T23:39:41Z	20261105.3	9789d45f9a	4982
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-06T02:17:22Z	20261105.4	533113befd	6229
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-06T11:22:18Z	20261106.1	6cf1b61860	5018
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-06T18:45:16Z	20261106.2	bb6c354068	5401
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-07T01:16:54Z	20261106.3	7066044546	5355
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-07T08:00:03Z	20261107.1	59e1f8f3a9	4948
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-07T13:05:54Z	20261107.2	6cd3d866be	4981
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-07T19:47:01Z	20261107.3	c91a966241	4999
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-08T02:25:15Z	20261107.4	4f33a47ae4	4947
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-08T06:53:35Z	20261108.1	614e7dafc0	5013
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-08T15:40:40Z	20261108.2	4b73d784df	4903
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-08T21:03:28Z	20261108.3	a8caf1f88c	4940
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-09T05:35:20Z	20261108.4	6acf6b07ab	5623
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-09T09:22:37Z	20261109.1	796e892b9f	5271
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-09T18:27:03Z	20261109.2	a86dc48cef	4966
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-10T01:28:43Z	20261109.3	6c64c0b7e1	4991
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-10T07:13:24Z	20261110.1	c04df89137	6350
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-10T14:04:39Z	20261110.2	a6ecc0e80a	5754
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-10T23:43:25Z	20261110.5	e5e56bd509	5244
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-11T04:42:01Z	20261110.6	719ca2546b	5807
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-11T10:59:37Z	20261111.1	a71af254a5	4962
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-11T18:16:40Z	20261111.2	4487f7ee4f	4974
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-12T01:18:44Z	20261111.3	491df16a21	4956
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-12T09:52:01Z	20261112.1	e0bc8a0abf	4925
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-12T16:18:10Z	20261112.2	4ab4fb694b	4961
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-12T22:33:49Z	20261112.3	4c18349899	4993
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-13T06:59:27Z	20261112.4	a5ea4c63c5	4969
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-13T12:01:18Z	20261113.1	8ac60f59b9	4996
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-13T21:34:43Z	20261113.2	0670977ac1	4992
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-14T03:18:47Z	20261113.3	08cafcbea8	5340
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-14T11:10:55Z	20261114.1	57052d553f	5009
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-14T18:02:44Z	20261114.2	b48cbf5646	4975
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-14T21:05:20Z	20261114.3	b34b563be9	4962
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-15T02:57:19Z	20261115.1	2b5ea9af29	6111
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-15T18:19:47Z	20261115.2	cfb1959b7b	6604
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-16T00:58:54Z	20261115.3	a33eebbe8e	4954
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-16T11:43:12Z	20261116.1	2965bc0519	4979
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-16T18:34:35Z	20261116.2	ab38c2d373	5317
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-17T01:51:31Z	20261116.9	f6b310ff98	5010
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-17T10:17:17Z	20261117.1	00236714c2	4969
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-17T18:33:51Z	20261117.2	014646c4ce	4959
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-18T00:43:10Z	20261117.3	30d28af1a4	4979
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-18T10:01:10Z	20261118.1	8634f2a501	4951
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-18T16:19:24Z	20261118.2	1628791e81	4895
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-18T23:43:13Z	20261118.3	1da9846aeb	4998
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-19T03:52:04Z	20261119.1	db341b0b46	4946
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-19T15:39:16Z	20261119.2	c54062f2a7	4985
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-19T22:42:45Z	20261119.3	2a6e21d2e8	4953
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-20T05:17:09Z	20261119.4	8867da578c	4886
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-20T13:57:10Z	20261120.1	b8c2333bf4	6226
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-20T20:18:20Z	20261120.2	e56caa382c	5467
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-21T02:28:40Z	20261120.3	a42ac8daf4	5277
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-21T08:26:46Z	20261121.1	257af3fd24	4998
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-21T15:32:40Z	20261121.2	d7a6547f2a	5144
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-22T16:57:57Z	20261122.1	4db00fdb1b	4933
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-22T22:00:22Z	20261122.2	bdd9b750b7	4954
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-23T09:14:13Z	20261123.1	eea42a50eb	4982
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Collections.CreateAddAndClear<Int32>.ImmutableStack(Size: 512)	2026-11-23T15:39:10Z	20261123.2	18c5ff146a	4990
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-10-14T05:56:30Z	20261014.1	56ba1c0be2	12.63
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-10-14T14:02:22Z	20261014.2	0232cf718c	12.72
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-10-14T21:15:03Z	20261014.3	b6a58f9aba	12
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-10-15T03:43:52Z	20261014.4	bb9c5c8d4a	11.97
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-10-15T20:24:39Z	20261015.7	1d7bc42efc	11.97
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-10-16T01:59:48Z	20261015.11	b452b42ada	11.99
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-10-16T08:54:22Z	20261016.1	1fdca915f0	12.66
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-10-16T14:13:19Z	20261016.2	bc110ba939	12.61
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-10-16T22:25:40Z	20261016.3	1730f8161b	12.06
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-10-16T22:58:45Z	20261016.4	0546c2fd6c	12.83
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-10-16T23:53:22Z	20261016.5	8af938ae7e	12.24
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-10-17T05:53:21Z	20261017.1	d80abfc4b0	12.82
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-10-17T19:02:05Z	20261017.2	ae0079755f	12.06
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-10-18T01:43:35Z	20261017.3	42118298a2	12.72
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-10-18T07:38:31Z	20261018.1	ec0059c08c	12.53
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-10-18T18:47:29Z	20261018.2	9b1b0e9c69	11.79
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-10-19T00:17:37Z	20261018.3	66368e9db0	12.14
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-10-19T08:11:08Z	20261019.1	fe8853e151	12.58
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-10-19T11:43:32Z	20261019.2	699100ec72	12.56
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-10-19T21:10:18Z	20261019.3	5562cecc46	12.01
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-10-20T03:46:40Z	20261019.4	677ab53860	12.14
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-10-20T09:45:46Z	20261020.1	2422bb8fc1	12.08
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-10-20T17:46:49Z	20261020.2	d5329ae596	12.02
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-10-20T23:36:17Z	20261020.3	14c6c99198	12.64
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-10-21T07:47:50Z	20261021.1	5a518c3fcb	12.1
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-10-28T17:52:21Z	20261028.6	baaee815eb	12.84
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-10-28T23:33:02Z	20261028.11	d72352a932	12.6
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-10-29T04:25:50Z	20261029.1	8ccc1569f5	12.82
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-04T20:02:58Z	20261104.11	8a1c05df90	12.74
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-05T04:13:18Z	20261104.12	51bd84c275	12.79
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-05T09:19:48Z	20261105.1	b0643c8d83	11.92
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-05T17:31:23Z	20261105.2	0894f48862	12.68
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-05T23:39:41Z	20261105.3	9789d45f9a	12.64
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-06T02:17:22Z	20261105.4	533113befd	12.75
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-06T11:22:18Z	20261106.1	6cf1b61860	12.84
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-06T18:45:16Z	20261106.2	bb6c354068	12.58
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-07T01:16:54Z	20261106.3	7066044546	12.7
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-07T08:00:03Z	20261107.1	59e1f8f3a9	12.55
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-07T13:05:54Z	20261107.2	6cd3d866be	12.03
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-07T19:47:01Z	20261107.3	c91a966241	12.77
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-08T02:25:15Z	20261107.4	4f33a47ae4	11.96
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-08T06:53:35Z	20261108.1	614e7dafc0	12.74
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-08T15:40:40Z	20261108.2	4b73d784df	12.13
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-08T21:03:28Z	20261108.3	a8caf1f88c	12.64
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-09T05:35:20Z	20261108.4	6acf6b07ab	12.6
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-09T09:22:37Z	20261109.1	796e892b9f	12.6
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-09T18:27:03Z	20261109.2	a86dc48cef	12.76
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-10T01:28:43Z	20261109.3	6c64c0b7e1	12.69
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-10T07:13:24Z	20261110.1	c04df89137	12.04
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-10T14:04:39Z	20261110.2	a6ecc0e80a	12.71
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-10T23:43:25Z	20261110.5	e5e56bd509	12.8
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-11T04:42:01Z	20261110.6	719ca2546b	12.42
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-11T10:59:37Z	20261111.1	a71af254a5	12.78
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-11T18:16:40Z	20261111.2	4487f7ee4f	11.95
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-12T01:18:44Z	20261111.3	491df16a21	12.79
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-12T09:52:01Z	20261112.1	e0bc8a0abf	12.71
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-12T16:18:10Z	20261112.2	4ab4fb694b	12.11
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-12T22:33:49Z	20261112.3	4c18349899	12.84
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-13T06:59:27Z	20261112.4	a5ea4c63c5	12.12
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-13T12:01:18Z	20261113.1	8ac60f59b9	12.2
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-13T21:34:43Z	20261113.2	0670977ac1	12.68
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-14T03:18:47Z	20261113.3	08cafcbea8	12.68
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-14T11:10:55Z	20261114.1	57052d553f	12.61
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-14T18:02:44Z	20261114.2	b48cbf5646	12.32
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-14T21:05:20Z	20261114.3	b34b563be9	12.71
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-15T02:57:19Z	20261115.1	2b5ea9af29	12.13
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-15T18:19:47Z	20261115.2	cfb1959b7b	11.9
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-16T00:58:54Z	20261115.3	a33eebbe8e	12.07
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-16T11:43:12Z	20261116.1	2965bc0519	12.65
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-16T18:34:35Z	20261116.2	ab38c2d373	12.67
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-17T01:51:31Z	20261116.9	f6b310ff98	12.02
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-17T10:17:17Z	20261117.1	00236714c2	12.76
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-17T18:33:51Z	20261117.2	014646c4ce	12.16
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-18T00:43:10Z	20261117.3	30d28af1a4	12.58
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-18T10:01:10Z	20261118.1	8634f2a501	12.63
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-18T16:19:24Z	20261118.2	1628791e81	11.76
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-18T23:43:13Z	20261118.3	1da9846aeb	12.83
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-19T03:52:04Z	20261119.1	db341b0b46	12.36
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-19T15:39:16Z	20261119.2	c54062f2a7	12.69
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-19T22:42:45Z	20261119.3	2a6e21d2e8	12.33
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-20T05:17:09Z	20261119.4	8867da578c	12.75
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-20T13:57:10Z	20261120.1	b8c2333bf4	11.95
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-20T20:18:20Z	20261120.2	e56caa382c	12.6
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-21T02:28:40Z	20261120.3	a42ac8daf4	12.82
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-21T08:26:46Z	20261121.1	257af3fd24	12.39
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-21T15:32:40Z	20261121.2	d7a6547f2a	12.61
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-22T16:57:57Z	20261122.1	4db00fdb1b	12.69
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-22T22:00:22Z	20261122.2	bdd9b750b7	11.78
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-23T09:14:13Z	20261123.1	eea42a50eb	12.67
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Reflection.Invoke.Ctor0_ActivatorCreateInstance_NoParams	2026-11-23T15:39:10Z	20261123.2	18c5ff146a	11.8
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-10-14T05:56:30Z	20261014.1	56ba1c0be2	100.6
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-10-14T14:02:22Z	20261014.2	0232cf718c	100
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-10-14T21:15:03Z	20261014.3	b6a58f9aba	99.58
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-10-15T03:43:52Z	20261014.4	bb9c5c8d4a	100.9
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-10-15T20:24:39Z	20261015.7	1d7bc42efc	100.6
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-10-16T01:59:48Z	20261015.11	b452b42ada	101.4
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-10-16T08:54:22Z	20261016.1	1fdca915f0	101.3
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-10-16T14:13:19Z	20261016.2	bc110ba939	99.94
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-10-16T22:25:40Z	20261016.3	1730f8161b	100.6
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-10-16T22:58:45Z	20261016.4	0546c2fd6c	102.1
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-10-16T23:53:22Z	20261016.5	8af938ae7e	100.9
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-10-17T05:53:21Z	20261017.1	d80abfc4b0	102.3
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-10-17T19:02:05Z	20261017.2	ae0079755f	101.8
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-10-18T01:43:35Z	20261017.3	42118298a2	100.9
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-10-18T07:38:31Z	20261018.1	ec0059c08c	100.9
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-10-18T18:47:29Z	20261018.2	9b1b0e9c69	101
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-10-19T00:17:37Z	20261018.3	66368e9db0	99.95
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-10-19T08:11:08Z	20261019.1	fe8853e151	100.9
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-10-19T11:43:32Z	20261019.2	699100ec72	109.6
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-10-19T21:10:18Z	20261019.3	5562cecc46	99.66
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-10-20T03:46:40Z	20261019.4	677ab53860	99.93
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-10-20T09:45:46Z	20261020.1	2422bb8fc1	100.9
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-10-20T17:46:49Z	20261020.2	d5329ae596	100.8
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-10-20T23:36:17Z	20261020.3	14c6c99198	100.7
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-10-21T07:47:50Z	20261021.1	5a518c3fcb	100.7
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-10-28T17:52:21Z	20261028.6	baaee815eb	100
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-10-28T23:33:02Z	20261028.11	d72352a932	99.65
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-10-29T04:25:50Z	20261029.1	8ccc1569f5	99.98
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-04T20:02:58Z	20261104.11	8a1c05df90	82.19
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-05T04:13:18Z	20261104.12	51bd84c275	75.48
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-05T09:19:48Z	20261105.1	b0643c8d83	76.55
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-05T17:31:23Z	20261105.2	0894f48862	76.48
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-05T23:39:41Z	20261105.3	9789d45f9a	76.48
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-06T02:17:22Z	20261105.4	533113befd	76.26
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-06T11:22:18Z	20261106.1	6cf1b61860	76.49
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-06T18:45:16Z	20261106.2	bb6c354068	76.54
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-07T01:16:54Z	20261106.3	7066044546	76.45
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-07T08:00:03Z	20261107.1	59e1f8f3a9	76.31
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-07T13:05:54Z	20261107.2	6cd3d866be	75.14
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-07T19:47:01Z	20261107.3	c91a966241	76.06
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-08T02:25:15Z	20261107.4	4f33a47ae4	76.18
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-08T06:53:35Z	20261108.1	614e7dafc0	76.45
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-08T15:40:40Z	20261108.2	4b73d784df	82.47
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-08T21:03:28Z	20261108.3	a8caf1f88c	76.22
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-09T05:35:20Z	20261108.4	6acf6b07ab	82.01
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-09T09:22:37Z	20261109.1	796e892b9f	75.5
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-09T18:27:03Z	20261109.2	a86dc48cef	76.51
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-10T01:28:43Z	20261109.3	6c64c0b7e1	76.14
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-10T07:13:24Z	20261110.1	c04df89137	76.41
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-10T14:04:39Z	20261110.2	a6ecc0e80a	76.28
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-10T23:43:25Z	20261110.5	e5e56bd509	82.43
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-11T04:42:01Z	20261110.6	719ca2546b	76.21
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-11T10:59:37Z	20261111.1	a71af254a5	76.55
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-11T18:16:40Z	20261111.2	4487f7ee4f	77.32
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-12T01:18:44Z	20261111.3	491df16a21	106.1
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-12T09:52:01Z	20261112.1	e0bc8a0abf	76.47
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-12T16:18:10Z	20261112.2	4ab4fb694b	76.33
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-12T22:33:49Z	20261112.3	4c18349899	92.86
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-13T06:59:27Z	20261112.4	a5ea4c63c5	88.03
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-13T12:01:18Z	20261113.1	8ac60f59b9	105.1
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-13T21:34:43Z	20261113.2	0670977ac1	76.31
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-14T03:18:47Z	20261113.3	08cafcbea8	93.79
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-14T11:10:55Z	20261114.1	57052d553f	76.38
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-14T18:02:44Z	20261114.2	b48cbf5646	76.33
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-14T21:05:20Z	20261114.3	b34b563be9	76.47
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-15T02:57:19Z	20261115.1	2b5ea9af29	76.4
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-15T18:19:47Z	20261115.2	cfb1959b7b	76.3
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-16T00:58:54Z	20261115.3	a33eebbe8e	109.1
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-16T11:43:12Z	20261116.1	2965bc0519	76.37
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-16T18:34:35Z	20261116.2	ab38c2d373	75.64
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-17T01:51:31Z	20261116.9	f6b310ff98	76.35
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-17T10:17:17Z	20261117.1	00236714c2	81.95
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-17T18:33:51Z	20261117.2	014646c4ce	75.83
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-18T00:43:10Z	20261117.3	30d28af1a4	76.29
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-18T10:01:10Z	20261118.1	8634f2a501	76.78
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-18T16:19:24Z	20261118.2	1628791e81	87.63
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-18T23:43:13Z	20261118.3	1da9846aeb	96.27
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-19T03:52:04Z	20261119.1	db341b0b46	75.67
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-19T15:39:16Z	20261119.2	c54062f2a7	76.35
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-19T22:42:45Z	20261119.3	2a6e21d2e8	76.34
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-20T05:17:09Z	20261119.4	8867da578c	75.91
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-20T13:57:10Z	20261120.1	b8c2333bf4	76.46
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-20T20:18:20Z	20261120.2	e56caa382c	76.62
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-21T02:28:40Z	20261120.3	a42ac8daf4	86.24
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-21T08:26:46Z	20261121.1	257af3fd24	76.47
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-21T15:32:40Z	20261121.2	d7a6547f2a	76.77
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-22T16:57:57Z	20261122.1	4db00fdb1b	76.17
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-22T22:00:22Z	20261122.2	bdd9b750b7	89.56
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-23T09:14:13Z	20261123.1	eea42a50eb	76.32
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Tests.Perf_DateTimeOffset.GetNow	2026-11-23T15:39:10Z	20261123.2	18c5ff146a	76.71
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-10-14T05:56:30Z	20261014.1	56ba1c0be2	1.337e+05
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-10-14T14:02:22Z	20261014.2	0232cf718c	1.508e+05
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-10-14T21:15:03Z	20261014.3	b6a58f9aba	1.332e+05
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-10-15T03:43:52Z	20261014.4	bb9c5c8d4a	1.562e+05
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-10-15T20:24:39Z	20261015.7	1d7bc42efc	1.327e+05
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-10-16T01:59:48Z	20261015.11	b452b42ada	1.548e+05
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-10-16T08:54:22Z	20261016.1	1fdca915f0	1.333e+05
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-10-16T14:13:19Z	20261016.2	bc110ba939	1.335e+05
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-10-16T22:25:40Z	20261016.3	1730f8161b	1.333e+05
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-10-16T22:58:45Z	20261016.4	0546c2fd6c	1.337e+05
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-10-16T23:53:22Z	20261016.5	8af938ae7e	1.332e+05
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-10-17T05:53:21Z	20261017.1	d80abfc4b0	1.333e+05
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-10-17T19:02:05Z	20261017.2	ae0079755f	1.333e+05
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-10-18T01:43:35Z	20261017.3	42118298a2	1.33e+05
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-10-18T07:38:31Z	20261018.1	ec0059c08c	1.332e+05
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-10-18T18:47:29Z	20261018.2	9b1b0e9c69	1.415e+05
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-10-19T00:17:37Z	20261018.3	66368e9db0	1.334e+05
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-10-19T08:11:08Z	20261019.1	fe8853e151	1.333e+05
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-10-19T11:43:32Z	20261019.2	699100ec72	1.336e+05
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-10-19T21:10:18Z	20261019.3	5562cecc46	1.33e+05
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-10-20T03:46:40Z	20261019.4	677ab53860	1.336e+05
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-10-20T09:45:46Z	20261020.1	2422bb8fc1	1.336e+05
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-10-20T17:46:49Z	20261020.2	d5329ae596	1.338e+05
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-10-20T23:36:17Z	20261020.3	14c6c99198	1.337e+05
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-10-21T07:47:50Z	20261021.1	5a518c3fcb	1.425e+05
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-10-28T17:52:21Z	20261028.6	baaee815eb	1.335e+05
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-10-28T23:33:02Z	20261028.11	d72352a932	1.334e+05
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-10-29T04:25:50Z	20261029.1	8ccc1569f5	1.337e+05
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-04T20:02:58Z	20261104.11	8a1c05df90	1.33e+05
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-05T04:13:18Z	20261104.12	51bd84c275	1.33e+05
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-05T09:19:48Z	20261105.1	b0643c8d83	1.558e+05
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-05T17:31:23Z	20261105.2	0894f48862	1.629e+05
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-05T23:39:41Z	20261105.3	9789d45f9a	1.786e+05
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-06T02:17:22Z	20261105.4	533113befd	1.329e+05
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-06T11:22:18Z	20261106.1	6cf1b61860	1.331e+05
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-06T18:45:16Z	20261106.2	bb6c354068	1.351e+05
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-07T01:16:54Z	20261106.3	7066044546	1.349e+05
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-07T08:00:03Z	20261107.1	59e1f8f3a9	1.359e+05
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-07T13:05:54Z	20261107.2	6cd3d866be	1.357e+05
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-07T19:47:01Z	20261107.3	c91a966241	1.349e+05
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-08T02:25:15Z	20261107.4	4f33a47ae4	1.35e+05
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-08T06:53:35Z	20261108.1	614e7dafc0	1.357e+05
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-08T15:40:40Z	20261108.2	4b73d784df	1.358e+05
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-08T21:03:28Z	20261108.3	a8caf1f88c	1.694e+05
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-09T05:35:20Z	20261108.4	6acf6b07ab	1.346e+05
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-09T09:22:37Z	20261109.1	796e892b9f	1.347e+05
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-09T18:27:03Z	20261109.2	a86dc48cef	1.398e+05
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-10T01:28:43Z	20261109.3	6c64c0b7e1	1.349e+05
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-10T07:13:24Z	20261110.1	c04df89137	1.402e+05
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-10T14:04:39Z	20261110.2	a6ecc0e80a	1.349e+05
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-10T23:43:25Z	20261110.5	e5e56bd509	1.353e+05
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-11T04:42:01Z	20261110.6	719ca2546b	1.354e+05
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-11T10:59:37Z	20261111.1	a71af254a5	1.353e+05
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-11T18:16:40Z	20261111.2	4487f7ee4f	1.356e+05
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-12T01:18:44Z	20261111.3	491df16a21	1.357e+05
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-12T09:52:01Z	20261112.1	e0bc8a0abf	1.36e+05
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-12T16:18:10Z	20261112.2	4ab4fb694b	1.359e+05
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-12T22:33:49Z	20261112.3	4c18349899	1.355e+05
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-13T06:59:27Z	20261112.4	a5ea4c63c5	1.357e+05
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-13T12:01:18Z	20261113.1	8ac60f59b9	1.355e+05
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-13T21:34:43Z	20261113.2	0670977ac1	1.35e+05
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-14T03:18:47Z	20261113.3	08cafcbea8	1.625e+05
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-14T11:10:55Z	20261114.1	57052d553f	1.357e+05
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-14T18:02:44Z	20261114.2	b48cbf5646	1.357e+05
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-14T21:05:20Z	20261114.3	b34b563be9	1.349e+05
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-15T02:57:19Z	20261115.1	2b5ea9af29	1.358e+05
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-15T18:19:47Z	20261115.2	cfb1959b7b	1.521e+05
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-16T00:58:54Z	20261115.3	a33eebbe8e	1.35e+05
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-16T11:43:12Z	20261116.1	2965bc0519	1.36e+05
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-16T18:34:35Z	20261116.2	ab38c2d373	1.761e+05
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-17T01:51:31Z	20261116.9	f6b310ff98	1.578e+05
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-17T10:17:17Z	20261117.1	00236714c2	1.357e+05
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-17T18:33:51Z	20261117.2	014646c4ce	1.358e+05
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-18T00:43:10Z	20261117.3	30d28af1a4	1.354e+05
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-18T10:01:10Z	20261118.1	8634f2a501	1.356e+05
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-18T16:19:24Z	20261118.2	1628791e81	1.353e+05
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-18T23:43:13Z	20261118.3	1da9846aeb	1.356e+05
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-19T03:52:04Z	20261119.1	db341b0b46	1.863e+05
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-19T15:39:16Z	20261119.2	c54062f2a7	1.357e+05
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-19T22:42:45Z	20261119.3	2a6e21d2e8	1.346e+05
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-20T05:17:09Z	20261119.4	8867da578c	1.353e+05
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-20T13:57:10Z	20261120.1	b8c2333bf4	1.354e+05
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-20T20:18:20Z	20261120.2	e56caa382c	1.359e+05
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-21T02:28:40Z	20261120.3	a42ac8daf4	1.353e+05
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-21T08:26:46Z	20261121.1	257af3fd24	1.361e+05
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-21T15:32:40Z	20261121.2	d7a6547f2a	1.356e+05
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-22T16:57:57Z	20261122.1	4db00fdb1b	1.489e+05
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-22T22:00:22Z	20261122.2	bdd9b750b7	1.612e+05
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-23T09:14:13Z	20261123.1	eea42a50eb	1.607e+05
+arm64 windows CompilationMode=tiered,RunKind=micro	System.Text.Perf_Utf8Encoding.GetCharCount(Input: Greek)	2026-11-23T15:39:10Z	20261123.2	18c5ff146a	1.355e+05

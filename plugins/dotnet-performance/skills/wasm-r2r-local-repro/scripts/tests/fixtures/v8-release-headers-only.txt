@@ -1,0 +1,9 @@
+--- WebAssembly code ---
+name: f
+index: 0
+kind: wasm function
+compiler: TurboFan
+Body (size = 64 = 24 + 40 padding)
+Instructions (size = 16)
+
+--- End code ---

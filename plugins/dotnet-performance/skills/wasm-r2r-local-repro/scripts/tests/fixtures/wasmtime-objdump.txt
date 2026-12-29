@@ -1,0 +1,7 @@
+00000000 wasm[0]::function[0]:
+         0: 55                           pushq   %rbp
+         1: 48 89 e5                     movq    %rsp, %rbp
+         4: 8d 42 01                     leal    1(%rdx), %eax
+         7: 48 89 ec                     movq    %rbp, %rsp
+         a: 5d                           popq    %rbp
+         b: c3                           retq

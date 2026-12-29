@@ -48,6 +48,7 @@ You are a **senior WASM runtime team member** responsible for investigating perf
 - **Skills:**
   - `perf-autofiler-triage` — entry point for any lane: issue parsing and lane filter, shape classification, Kusto templates, confounder checks, BDN overhead check, suspect ranking, report format; lane profiles (wasm, coreclr-native)
   - `wasm-binary-analysis` — wasm-objdump patterns, SIMD verification, runtime pack comparison, normalized R2R codegen diff (wat-diff)
+  - `wasm-size` (if installed) — download-size reports: per-asset raw/gzip/Brotli, native/R2R/IL attribution, diffs and app × variant matrices
   - `wasm-r2r-local-repro` (if installed) — JIT variants, BDN-shaped harness, R2R compile, interleaved A/B for CoreCLR wasm
   - `perf-lab-probe` (if installed; internal access) — probe runs on the real perf lab (any lane; V8 bisection for wasm)
   - `wasm-jit-codegen-diff` (dotnet-runtime plugin) — what a wasm JIT change does to V8's x64 machine code
@@ -77,6 +78,7 @@ A triage report with:
 1. Parse the auto-filed issue and ALL its comments (and related issues from the same step) with the `perf-autofiler-triage` skill's issue parser.
 2. Extract: baseline commit, compare commit, configuration (lane), tiers.
 3. Classify the shape: constant Δns across size bands (per-invocation constant), proportional, per-partition plateau, or execution-mode cliff. Confirm it suite-wide with the skill's Kusto templates.
+   If the filed tests moved at different builds (or after the compare commit), split them into steps first with the skill's `lab-steps.py` and treat each step separately. For an improvement issue, also find the regressions filed from the same step (trade-offs).
 4. **STOP — present the categorization and shape to the user before proceeding**
 
 ### Phase 2: Check Infrastructure First

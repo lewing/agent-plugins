@@ -1,0 +1,266 @@
+V8 version 15.7.112
+--- WebAssembly code ---
+name: benchlib_Benchstone_BenchI_Ackermann___ctor
+index: 6
+kind: wasm function
+compiler: TurboFan
+Body (size = 64 = 36 + 28 padding)
+Instructions (size = 28)
+0x3ef435dcd00     0  55                   push rbp
+0x3ef435dcd01     1  488bec               REX.W movq rbp,rsp
+0x3ef435dcd04     4  6a30                 push 0x30
+0x3ef435dcd06     6  56                   push rsi
+0x3ef435dcd07     7  488b5e17             REX.W movq rbx,[rsi+0x17]
+0x3ef435dcd0b     b  83e810               subl rax,0x10
+0x3ef435dcd0e     e  c744030401000000     movl [rbx+rax*1+0x4],0x1
+0x3ef435dcd16    16  488be5               REX.W movq rsp,rbp
+0x3ef435dcd19    19  5d                   pop rbp
+0x3ef435dcd1a    1a  c3                   retl
+0x3ef435dcd1b    1b  90                   nop
+
+Trapping instructions:
+ pc offset
+         e         
+
+Source positions:
+ pc offset  position
+         e        12
+
+
+--- End code ---
+--- WebAssembly code ---
+name: benchlib_Benchstone_BenchI_Ackermann__Acker
+index: 4
+kind: wasm function
+compiler: TurboFan
+Body (size = 832 = 800 + 32 padding)
+Instructions (size = 792)
+0x3ef435df5c0     0  55                   push rbp
+0x3ef435df5c1     1  488bec               REX.W movq rbp,rsp
+0x3ef435df5c4     4  6a30                 push 0x30
+0x3ef435df5c6     6  56                   push rsi
+0x3ef435df5c7     7  4883ec28             REX.W subq rsp,0x28
+0x3ef435df5cb     b  493b65a0             REX.W cmpq rsp,[r13-0x60]
+0x3ef435df5cf     f  0f8655020000         jna 0x3ef435df82a  <+0x26a>
+0x3ef435df5d5    15  488b7e17             REX.W movq rdi,[rsi+0x17]
+0x3ef435df5d9    19  83e810               subl rax,0x10
+0x3ef435df5dc    1c  891c07               movl [rdi+rax*1],rbx
+0x3ef435df5df    1f  c744070401000000     movl [rdi+rax*1+0x4],0x1
+0x3ef435df5e7    27  85d2                 testl rdx,rdx
+0x3ef435df5e9    29  0f8508000000         jnz 0x3ef435df5f7  <+0x37>
+0x3ef435df5ef    2f  8d4101               leal rax,[rcx+0x1]
+0x3ef435df5f2    32  488be5               REX.W movq rsp,rbp
+0x3ef435df5f5    35  5d                   pop rbp
+0x3ef435df5f6    36  c3                   retl
+0x3ef435df5f7    37  85c9                 testl rcx,rcx
+0x3ef435df5f9    39  0f851f010000         jnz 0x3ef435df71e  <+0x15e>
+0x3ef435df5ff    3f  83c2ff               addl rdx,0xff
+0x3ef435df602    42  0f8507000000         jnz 0x3ef435df60f  <+0x4f>
+0x3ef435df608    48  b802000000           movl rax,0x2
+0x3ef435df60d    4d  ebe3                 jmp 0x3ef435df5f2  <+0x32>
+0x3ef435df60f    4f  448b465b             movl r8,[rsi+0x5b]
+0x3ef435df613    53  478b440607           movl r8,[r14+r8*1+0x7]
+0x3ef435df618    58  428b9c07140f0000     movl rbx,[rdi+r8*1+0xf14]
+0x3ef435df620    60  448b0c1f             movl r9,[rdi+rbx*1]
+0x3ef435df624    64  448b5e07             movl r11,[rsi+0x7]
+0x3ef435df628    68  4d0b9d98020000       REX.W orq r11,[r13+0x298]
+0x3ef435df62f    6f  45394b07             cmpl [r11+0x7],r9
+0x3ef435df633    73  0f8698020000         jna 0x3ef435df8d1  <+0x311>
+0x3ef435df639    79  4d6bc90c             REX.W imulq r9,r9,0xc
+0x3ef435df63d    7d  478b640b1f           movl r12,[r11+r9*1+0x1f]
+0x3ef435df642    82  488945e8             REX.W movq [rbp-0x18],rax
+0x3ef435df646    86  48897de0             REX.W movq [rbp-0x20],rdi
+0x3ef435df64a    8a  488955d8             REX.W movq [rbp-0x28],rdx
+0x3ef435df64e    8e  4c8945c8             REX.W movq [rbp-0x38],r8
+0x3ef435df652    92  41bf24000000         movl r15,0x24
+0x3ef435df658    98  453be7               cmpl r12,r15
+0x3ef435df65b    9b  0f85fd010000         jnz 0x3ef435df85e  <+0x29e>
+0x3ef435df661    a1  478b640b1b           movl r12,[r11+r9*1+0x1b]
+0x3ef435df666    a6  478b4c0b23           movl r9,[r11+r9*1+0x23]
+0x3ef435df66b    ab  4d0b8d98020000       REX.W orq r9,[r13+0x298]
+0x3ef435df672    b2  33c9                 xorl rcx,rcx
+0x3ef435df674    b4  498bf1               REX.W movq rsi,r9
+0x3ef435df677    b7  49ba00007d2b01000000 REX.W movq r10,0x12b7d0000
+0x3ef435df681    c1  41c1e409             shll r12,9
+0x3ef435df685    c5  41c1ec05             shrl r12,5
+0x3ef435df689    c9  4b817c220804000008   REX.W cmpq [r10+r12*1+0x8],0x8000004
+0x3ef435df692    d2  7401                 jz 0x3ef435df695  <+0xd5>
+0x3ef435df694    d4  cc                   int3l
+0x3ef435df695    d5  43ff1422             call [r10+r12*1]
+0x3ef435df699    d9  488b7dd8             REX.W movq rdi,[rbp-0x28]
+0x3ef435df69d    dd  8d57ff               leal rdx,[rdi-0x1]
+0x3ef435df6a0    e0  488b7de0             REX.W movq rdi,[rbp-0x20]
+0x3ef435df6a4    e4  448b45c8             movl r8,[rbp-0x38]
+0x3ef435df6a8    e8  428b9c07140f0000     movl rbx,[rdi+r8*1+0xf14]
+0x3ef435df6b0    f0  8b3c1f               movl rdi,[rdi+rbx*1]
+0x3ef435df6b3    f3  4c8b45f0             REX.W movq r8,[rbp-0x10]
+0x3ef435df6b7    f7  458b4007             movl r8,[r8+0x7]
+0x3ef435df6bb    fb  4d0b8598020000       REX.W orq r8,[r13+0x298]
+0x3ef435df6c2   102  41397807             cmpl [r8+0x7],rdi
+0x3ef435df6c6   106  0f8600020000         jna 0x3ef435df8cc  <+0x30c>
+0x3ef435df6cc   10c  486bff0c             REX.W imulq rdi,rdi,0xc
+0x3ef435df6d0   110  458b4c381f           movl r9,[r8+rdi*1+0x1f]
+0x3ef435df6d5   115  41bb24000000         movl r11,0x24
+0x3ef435df6db   11b  453bd9               cmpl r11,r9
+0x3ef435df6de   11e  0f8589010000         jnz 0x3ef435df86d  <+0x2ad>
+0x3ef435df6e4   124  458b4c381b           movl r9,[r8+rdi*1+0x1b]
+0x3ef435df6e9   129  418b743823           movl rsi,[r8+rdi*1+0x23]
+0x3ef435df6ee   12e  490bb598020000       REX.W orq rsi,[r13+0x298]
+0x3ef435df6f5   135  8bc8                 movl rcx,rax
+0x3ef435df6f7   137  8b45e8               movl rax,[rbp-0x18]
+0x3ef435df6fa   13a  4c8b1578ffffff       REX.W movq r10,[rip+0xffffff78]
+0x3ef435df701   141  41c1e109             shll r9,9
+0x3ef435df705   145  41c1e905             shrl r9,5
+0x3ef435df709   149  4b817c0a0804000008   REX.W cmpq [r10+r9*1+0x8],0x8000004
+0x3ef435df712   152  7401                 jz 0x3ef435df715  <+0x155>
+0x3ef435df714   154  cc                   int3l
+0x3ef435df715   155  43ff140a             call [r10+r9*1]
+0x3ef435df719   159  488be5               REX.W movq rsp,rbp
+0x3ef435df71c   15c  5d                   pop rbp
+0x3ef435df71d   15d  c3                   retl
+0x3ef435df71e   15e  83e901               subl rcx,0x1
+0x3ef435df721   161  448b465b             movl r8,[rsi+0x5b]
+0x3ef435df725   165  478b440607           movl r8,[r14+r8*1+0x7]
+0x3ef435df72a   16a  428b9c07140f0000     movl rbx,[rdi+r8*1+0xf14]
+0x3ef435df732   172  448b0c1f             movl r9,[rdi+rbx*1]
+0x3ef435df736   176  448b5e07             movl r11,[rsi+0x7]
+0x3ef435df73a   17a  4d0b9d98020000       REX.W orq r11,[r13+0x298]
+0x3ef435df741   181  45394b07             cmpl [r11+0x7],r9
+0x3ef435df745   185  0f867c010000         jna 0x3ef435df8c7  <+0x307>
+0x3ef435df74b   18b  4d6bc90c             REX.W imulq r9,r9,0xc
+0x3ef435df74f   18f  478b640b1f           movl r12,[r11+r9*1+0x1f]
+0x3ef435df754   194  488945e8             REX.W movq [rbp-0x18],rax
+0x3ef435df758   198  48897de0             REX.W movq [rbp-0x20],rdi
+0x3ef435df75c   19c  488955d8             REX.W movq [rbp-0x28],rdx
+0x3ef435df760   1a0  4c8945d0             REX.W movq [rbp-0x30],r8
+0x3ef435df764   1a4  41bf24000000         movl r15,0x24
+0x3ef435df76a   1aa  453be7               cmpl r12,r15
+0x3ef435df76d   1ad  0f8509010000         jnz 0x3ef435df87c  <+0x2bc>
+0x3ef435df773   1b3  478b640b1b           movl r12,[r11+r9*1+0x1b]
+0x3ef435df778   1b8  478b4c0b23           movl r9,[r11+r9*1+0x23]
+0x3ef435df77d   1bd  4d0b8d98020000       REX.W orq r9,[r13+0x298]
+0x3ef435df784   1c4  498bf1               REX.W movq rsi,r9
+0x3ef435df787   1c7  4c8b15ebfeffff       REX.W movq r10,[rip+0xfffffeeb]
+0x3ef435df78e   1ce  41c1e409             shll r12,9
+0x3ef435df792   1d2  41c1ec05             shrl r12,5
+0x3ef435df796   1d6  4b817c220804000008   REX.W cmpq [r10+r12*1+0x8],0x8000004
+0x3ef435df79f   1df  7401                 jz 0x3ef435df7a2  <+0x1e2>
+0x3ef435df7a1   1e1  cc                   int3l
+0x3ef435df7a2   1e2  43ff1422             call [r10+r12*1]
+0x3ef435df7a6   1e6  8b7dd8               movl rdi,[rbp-0x28]
+0x3ef435df7a9   1e9  8d57ff               leal rdx,[rdi-0x1]
+0x3ef435df7ac   1ec  488b7de0             REX.W movq rdi,[rbp-0x20]
+0x3ef435df7b0   1f0  448b45d0             movl r8,[rbp-0x30]
+0x3ef435df7b4   1f4  428b9c07140f0000     movl rbx,[rdi+r8*1+0xf14]
+0x3ef435df7bc   1fc  8b3c1f               movl rdi,[rdi+rbx*1]
+0x3ef435df7bf   1ff  4c8b45f0             REX.W movq r8,[rbp-0x10]
+0x3ef435df7c3   203  458b4007             movl r8,[r8+0x7]
+0x3ef435df7c7   207  4d0b8598020000       REX.W orq r8,[r13+0x298]
+0x3ef435df7ce   20e  41397807             cmpl [r8+0x7],rdi
+0x3ef435df7d2   212  0f86ea000000         jna 0x3ef435df8c2  <+0x302>
+0x3ef435df7d8   218  486bff0c             REX.W imulq rdi,rdi,0xc
+0x3ef435df7dc   21c  458b4c381f           movl r9,[r8+rdi*1+0x1f]
+0x3ef435df7e1   221  41bb24000000         movl r11,0x24
+0x3ef435df7e7   227  453bd9               cmpl r11,r9
+0x3ef435df7ea   22a  0f859b000000         jnz 0x3ef435df88b  <+0x2cb>
+0x3ef435df7f0   230  458b4c381b           movl r9,[r8+rdi*1+0x1b]
+0x3ef435df7f5   235  418b743823           movl rsi,[r8+rdi*1+0x23]
+0x3ef435df7fa   23a  490bb598020000       REX.W orq rsi,[r13+0x298]
+0x3ef435df801   241  8bc8                 movl rcx,rax
+0x3ef435df803   243  8b45e8               movl rax,[rbp-0x18]
+0x3ef435df806   246  4c8b156cfeffff       REX.W movq r10,[rip+0xfffffe6c]
+0x3ef435df80d   24d  41c1e109             shll r9,9
+0x3ef435df811   251  41c1e905             shrl r9,5
+0x3ef435df815   255  4b817c0a0804000008   REX.W cmpq [r10+r9*1+0x8],0x8000004
+0x3ef435df81e   25e  7401                 jz 0x3ef435df821  <+0x261>
+0x3ef435df820   260  cc                   int3l
+0x3ef435df821   261  43ff140a             call [r10+r9*1]
+0x3ef435df825   265  488be5               REX.W movq rsp,rbp
+0x3ef435df828   268  5d                   pop rbp
+0x3ef435df829   269  c3                   retl
+0x3ef435df82a   26a  33ff                 xorl rdi,rdi
+0x3ef435df82c   26c  d1ff                 sarl rdi,1
+0x3ef435df82e   26e  4863ff               REX.W movsxlq rdi,rdi
+0x3ef435df831   271  48894dd0             REX.W movq [rbp-0x30],rcx
+0x3ef435df835   275  48895dc8             REX.W movq [rbp-0x38],rbx
+0x3ef435df839   279  488945e8             REX.W movq [rbp-0x18],rax
+0x3ef435df83d   27d  488955d8             REX.W movq [rbp-0x28],rdx
+0x3ef435df841   281  488bc7               REX.W movq rax,rdi
+0x3ef435df844   284  e8a7cbffff           call 0x3ef435dc3f0  (jump table)
+0x3ef435df849   289  488b75f0             REX.W movq rsi,[rbp-0x10]
+0x3ef435df84d   28d  8b55d8               movl rdx,[rbp-0x28]
+0x3ef435df850   290  8b4dd0               movl rcx,[rbp-0x30]
+0x3ef435df853   293  8b5dc8               movl rbx,[rbp-0x38]
+0x3ef435df856   296  8b45e8               movl rax,[rbp-0x18]
+0x3ef435df859   299  e977fdffff           jmp 0x3ef435df5d5  <+0x15>
+0x3ef435df85e   29e  4183fcff             cmpl r12,0xff
+0x3ef435df862   2a2  0f8455000000         jz 0x3ef435df8bd  <+0x2fd>
+0x3ef435df868   2a8  e94b000000           jmp 0x3ef435df8b8  <+0x2f8>
+0x3ef435df86d   2ad  4183f9ff             cmpl r9,0xff
+0x3ef435df871   2b1  0f843c000000         jz 0x3ef435df8b3  <+0x2f3>
+0x3ef435df877   2b7  e932000000           jmp 0x3ef435df8ae  <+0x2ee>
+0x3ef435df87c   2bc  4183fcff             cmpl r12,0xff
+0x3ef435df880   2c0  0f8423000000         jz 0x3ef435df8a9  <+0x2e9>
+0x3ef435df886   2c6  e919000000           jmp 0x3ef435df8a4  <+0x2e4>
+0x3ef435df88b   2cb  4183f9ff             cmpl r9,0xff
+0x3ef435df88f   2cf  0f840a000000         jz 0x3ef435df89f  <+0x2df>
+0x3ef435df895   2d5  e900000000           jmp 0x3ef435df89a  <+0x2da>
+0x3ef435df89a   2da  e8a1c8ffff           call 0x3ef435dc140  (jump table)
+0x3ef435df89f   2df  e88cc8ffff           call 0x3ef435dc130  (jump table)
+0x3ef435df8a4   2e4  e897c8ffff           call 0x3ef435dc140  (jump table)
+0x3ef435df8a9   2e9  e882c8ffff           call 0x3ef435dc130  (jump table)
+0x3ef435df8ae   2ee  e88dc8ffff           call 0x3ef435dc140  (jump table)
+0x3ef435df8b3   2f3  e878c8ffff           call 0x3ef435dc130  (jump table)
+0x3ef435df8b8   2f8  e883c8ffff           call 0x3ef435dc140  (jump table)
+0x3ef435df8bd   2fd  e86ec8ffff           call 0x3ef435dc130  (jump table)
+0x3ef435df8c2   302  e8a9c8ffff           call 0x3ef435dc170  (jump table)
+0x3ef435df8c7   307  e8a4c8ffff           call 0x3ef435dc170  (jump table)
+0x3ef435df8cc   30c  e89fc8ffff           call 0x3ef435dc170  (jump table)
+0x3ef435df8d1   311  e89ac8ffff           call 0x3ef435dc170  (jump table)
+0x3ef435df8d6   316  90                   nop
+0x3ef435df8d7   317  90                   nop
+
+Trapping instructions:
+ pc offset
+        1c         
+        1f         
+        58         
+        60         
+        e8         
+        f0         
+       16a         
+       172         
+       1f4         
+       1fc         
+
+Source positions:
+ pc offset  position
+        1c        12
+        1f        21
+        58       112
+        60       120
+        b2       123
+        e0       139
+        f0       147
+       135       150
+       16a        47
+       172        55
+       1c4        58
+       1ec        74
+       1fc        82
+       241        85
+       271         0
+       2a8       123
+       2b7       150
+       2c6        58
+       2d5        85
+       2e4        58
+       2ee       150
+       2f8       123
+       302        85
+       307        58
+       30c       150
+       311       123
+
+
+--- End code ---

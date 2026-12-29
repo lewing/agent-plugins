@@ -33,13 +33,17 @@ the same rule as KQL template 9. A benchmark is kept if it appears in at least 2
 a partial build doesn't drop it.
 
 Usage:
-  bdn-overhead-check.py --before DIR [...] [--before DIR ...] --after DIR [...] [--after DIR ...]
+  bdn-overhead-check.py --before RUN [RUN ...] --after RUN [RUN ...]
                         [--filter REGEX] [--names FILE]
                         [--class workload-regression,both] [--top N] [--json | --tsv]
 
+Each RUN is one lab run (one build's Helix job): `--before b1 b2 b3` and `--before b1 --before b2 --before b3` are
+both three runs. A run spread over several directories is DIR1+DIR2 (or their common parent). The output's
+"runs:" line says how many runs each side got.
 Directories are searched recursively for *-report-full.json (one per Helix partition, or a parent
 of all of them). --names restricts to benchmarks listed in a file: one full name per line, or the
-JSON output of perf-issue-parse.py (its "benchmarks[].name"), e.g. only the filed regressions.
+JSON output of perf-issue-parse.py (its "benchmarks[].name"): every filed benchmark, regressions and improvements;
+--kind regression|improvement keeps one kind. A --names file that selects nothing exits with an error.
 """
 import argparse
 import glob
@@ -86,15 +90,26 @@ def load(paths, flt):
     return out
 
 
-def load_names(path):
+def load_names(path, kind="all"):
+    """Benchmark names from a text list or perf-issue-parse.py JSON; kind = regression, improvement or all (JSON only).
+    An empty set is an error: a --names that selects nothing used to end in a misleading "no common benchmarks"."""
     with open(path, encoding="utf-8") as f:
         text = f.read()
     try:
         d = json.loads(text)
     except json.JSONDecodeError:
-        return {l.strip() for l in text.splitlines() if l.strip()}
+        names = {l.strip() for l in text.splitlines() if l.strip()}
+        if not names:
+            sys.exit("--names {}: no benchmark names in the file".format(path))
+        return names
     issues = d if isinstance(d, list) else [d]
-    return {b["name"] for i in issues for b in i.get("benchmarks", []) if b.get("kind", "regression") == "regression"}
+    marks = [b for i in issues for b in i.get("benchmarks", [])]
+    names = {b["name"] for b in marks if kind == "all" or b.get("kind", "regression") == kind}
+    if not names:
+        kinds = sorted({b.get("kind", "regression") for b in marks})
+        sys.exit("--names {}: no {} benchmarks ({} benchmarks in the file{}); try --kind all".format(
+            path, "" if kind == "all" else kind, len(marks), ", kinds: " + ", ".join(kinds) if kinds else ""))
+    return names
 
 
 def combine(runs, name):
@@ -144,16 +159,19 @@ def classify(b, c, pct, min_ns, noise_k):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--before", nargs="+", action="append", required=True,
-                    help="report dirs/files of one run; repeat --before for more runs (2-3 recommended)")
-    ap.add_argument("--after", nargs="+", action="append", required=True)
+    ap.add_argument("--before", nargs="+", action="append", required=True, metavar="RUN",
+                    help="one report dir (or file) per run, 2-3 runs recommended; DIR1+DIR2 is one run in two places")
+    ap.add_argument("--after", nargs="+", action="append", required=True, metavar="RUN")
     ap.add_argument("--filter", help="regex on benchmark FullName")
     ap.add_argument("--names", help="only these benchmarks (text list, or perf-issue-parse.py JSON)")
+    ap.add_argument("--kind", choices=("all", "regression", "improvement"), default="all",
+                    help="with perf-issue-parse.py JSON: which filed benchmarks --names keeps (default all; an "
+                         "improvements issue has no regressions)")
     ap.add_argument("--pct", type=float, default=5.0, help="materiality threshold, percent (default 5)")
     ap.add_argument("--min-ns", type=float, default=1.0, help="absolute floor for a workload change, ns/op (default 1, as in KQL 9)")
     ap.add_argument("--noise-k", type=float, default=2.0,
                     help="workload change must exceed this many robust stdevs of the iteration samples (default 2)")
-    ap.add_argument("--class", dest="classes", help="comma list of classes to list (default: the regressions)")
+    ap.add_argument("--class", dest="classes", help="comma list of classes to list (default: the regressions, plus the improvements with --names)")
     ap.add_argument("--top", type=int, default=40, help="rows to list per class")
     ap.add_argument("--low-overhead-ns", type=float, default=1.0,
                     help="benchmarks whose before overhead/op is below this don't get the lane-wide overhead shift")
@@ -164,8 +182,8 @@ def main():
     out.add_argument("--tsv", action="store_true", help="every benchmark, tab-separated")
     a = ap.parse_args()
 
-    before_runs = [load(paths, a.filter) for paths in a.before]
-    after_runs = [load(paths, a.filter) for paths in a.after]
+    before_runs = [load(run.split("+"), a.filter) for group in a.before for run in group]
+    after_runs = [load(run.split("+"), a.filter) for group in a.after for run in group]
     multi = len(before_runs) >= 2 and len(after_runs) >= 2
     # a benchmark counts if it is in at least 2 runs per side (1 if only one run was given), so a
     # partial build (missing partition) doesn't silently drop it
@@ -174,7 +192,7 @@ def main():
     names_a = {k for r in after_runs for k in r if sum(k in x for x in after_runs) >= need_a}
     before = {k: combine(before_runs, k) for k in names_b}
     after = {k: combine(after_runs, k) for k in names_a}
-    wanted = load_names(a.names) if a.names else None
+    wanted = load_names(a.names, a.kind) if a.names else None
     common = sorted(set(before) & set(after))
     missing = sorted(wanted - set(common)) if wanted else []
     if wanted is not None:
@@ -233,12 +251,14 @@ def main():
     if not multi:
         print("NOTE: one run per side. Workload classes only rule out within-run jitter; run-to-run lab noise "
               "(other machine, rebuilt composite) is larger, so this list is unconfirmed. Pass 2-3 runs per side "
-              "(--before r1/ --before r2/ ... --after a1/ --after a2/ ...) or confirm with KQL 9 before reporting a list.")
+              "(--before r1/ r2/ ... --after a1/ a2/ ...) or confirm with KQL 9 before reporting a list.")
     if reported_up:
         print(f"reported regressions (Δresult > {a.pct:g}%): {len(reported_up)}; overhead-only "
               f"{summary['reported_regressions_overhead_only']} ({artifact_share:.0%}), real workload "
               f"{summary['reported_regressions_real']}")
-    show = a.classes.split(",") if a.classes else ["workload-regression", "both"]
+    show = a.classes.split(",") if a.classes else (
+        ["workload-improvement"] if a.names and a.kind == "improvement" else
+        ["workload-regression", "both"] + (["workload-improvement"] if a.names and a.kind == "all" else []))
     for cls in show:
         sel = sorted((r for r in rows if r["class"] == cls), key=lambda r: -abs(r["workload_pct"] or 0))
         if not sel:

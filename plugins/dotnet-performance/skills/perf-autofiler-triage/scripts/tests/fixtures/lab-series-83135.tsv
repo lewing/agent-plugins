@@ -1,0 +1,830 @@
+Lane	TestName	BuildTimeStamp	BuildName	Commit	V
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-09T05:12:35Z	20261108.6	4caab1c519	499.83
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-09T09:22:37Z	20261109.4	796e892b9f	513.83
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-09T13:51:22Z	20261109.5	dd80a6dc5e	504.05
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-09T15:25:11Z	20261109.6	8c89317783	505.01
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-09T19:39:52Z	20261109.7	e2add8b9a7	509.33
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-10T10:50:46Z	20261110.1	52236d5d2b	504.62
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-10T14:04:39Z	20261110.2	a6ecc0e80a	523.55
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-11T03:56:16Z	20261110.19	6ff88f961f	501.75
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-11T07:22:29Z	20261111.1	b44a866c6e	498.12
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-11T10:59:37Z	20261111.2	a71af254a5	505.4
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-11T15:39:21Z	20261111.8	e78a6e55b1	490.17
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-11T22:09:47Z	20261111.14	505fda7ba6	493.72
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-12T01:18:44Z	20261111.20	491df16a21	495.9
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-12T09:52:01Z	20261112.1	e0bc8a0abf	505.63
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-12T13:15:21Z	20261112.2	23729a1b2c	498.88
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-12T17:13:11Z	20261112.6	0566dda87a	496.45
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-13T02:58:31Z	20261112.15	a70145800f	495.53
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-13T06:59:27Z	20261113.1	a5ea4c63c5	498.7
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-13T12:01:18Z	20261113.2	8ac60f59b9	502.32
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-13T17:24:03Z	20261113.4	a6f96e58c1	521.6
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-13T21:34:43Z	20261113.5	0670977ac1	502.43
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-14T01:01:18Z	20261113.6	d68a109cf9	477.11
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-14T05:41:52Z	20261113.7	ca14deab2f	499.4
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-14T06:38:40Z	20261114.1	87c412743a	497.4
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-14T11:10:55Z	20261114.3	57052d553f	501.36
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-14T16:30:14Z	20261114.4	719b32ddde	497.16
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-14T21:05:20Z	20261114.5	b34b563be9	541.9
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-15T02:57:19Z	20261114.6	2b5ea9af29	503.13
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-15T18:19:47Z	20261115.1	cfb1959b7b	478.59
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-15T22:13:46Z	20261115.3	6ea4d83990	498.19
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-16T00:58:54Z	20261115.4	a33eebbe8e	502.33
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-16T11:43:12Z	20261116.13	2965bc0519	508.52
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-16T11:43:12Z	20261116.1	2965bc0519	501.28
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-16T15:42:12Z	20261116.5	0e2deed25f	506.47
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-16T20:01:28Z	20261116.18	f19a95b836	631.45
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-17T05:45:15Z	20261116.30	df51a9fe18	507.24
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-17T10:17:17Z	20261117.2	00236714c2	505.25
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-17T16:07:03Z	20261117.4	ad132e1436	509.35
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-17T22:43:08Z	20261117.9	639a4ba4a2	505.85
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-18T04:18:57Z	20261117.12	2db0a1f6e0	501.79
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-18T10:28:34Z	20261118.1	ef02271b1c	504.46
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-18T14:51:38Z	20261118.2	ee6cc771c0	495.61
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-18T18:18:05Z	20261118.3	9ae326e4cc	499.32
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-18T23:25:26Z	20261118.4	19736f5981	518.94
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-19T03:07:42Z	20261118.7	e94455b38f	498.06
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-19T03:52:04Z	20261119.2	db341b0b46	496.59
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-19T11:39:52Z	20261119.3	ca40a18f4a	500.78
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-19T19:12:28Z	20261119.5	ab27f20941	495.75
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-19T23:08:41Z	20261119.7	7600547725	496.03
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-20T05:17:09Z	20261119.11	8867da578c	499.2
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-20T08:36:24Z	20261120.1	cfe5c107e2	495.97
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-20T13:57:10Z	20261120.4	b8c2333bf4	497.49
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-20T20:18:20Z	20261120.6	e56caa382c	498.14
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-20T21:45:20Z	20261120.8	1078913f56	502.86
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-21T08:26:46Z	20261121.1	257af3fd24	513.27
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-21T15:32:40Z	20261121.3	d7a6547f2a	494.71
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-22T16:57:57Z	20261122.1	4db00fdb1b	526.89
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-22T21:43:09Z	20261122.2	3a35e8de5b	490.62
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-22T22:00:22Z	20261122.3	bdd9b750b7	494.09
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-22T22:00:22Z	20261122.5	bdd9b750b7	499.22
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-23T09:14:13Z	20261123.1	eea42a50eb	520.62
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-23T13:10:12Z	20261123.2	28790b2504	473.91
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-24T01:46:52Z	20261123.6	4a721429a3	507.58
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-24T09:34:28Z	20261124.2	a9ffa6f8b3	519.41
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-24T16:24:40Z	20261124.3	84ac5e6bf7	503.75
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-09T05:12:35Z	20261108.6	4caab1c519	137.38
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-09T09:22:37Z	20261109.4	796e892b9f	137.9
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-09T13:51:22Z	20261109.5	dd80a6dc5e	137.6
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-09T15:25:11Z	20261109.6	8c89317783	137.35
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-09T19:39:52Z	20261109.7	e2add8b9a7	138.24
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-10T10:50:46Z	20261110.1	52236d5d2b	138.13
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-10T14:04:39Z	20261110.2	a6ecc0e80a	137.93
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-11T03:56:16Z	20261110.19	6ff88f961f	138.1
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-11T07:22:29Z	20261111.1	b44a866c6e	138.1
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-11T10:59:37Z	20261111.2	a71af254a5	138.44
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-11T15:39:21Z	20261111.8	e78a6e55b1	138.28
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-11T22:09:47Z	20261111.14	505fda7ba6	130.84
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-12T01:18:44Z	20261111.20	491df16a21	130.65
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-12T09:52:01Z	20261112.1	e0bc8a0abf	130.19
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-12T13:15:21Z	20261112.2	23729a1b2c	130.67
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-12T17:13:11Z	20261112.6	0566dda87a	130.17
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-13T02:58:31Z	20261112.15	a70145800f	130.68
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-13T06:59:27Z	20261113.1	a5ea4c63c5	130.81
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-13T12:01:18Z	20261113.2	8ac60f59b9	130.87
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-13T17:24:03Z	20261113.4	a6f96e58c1	130.87
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-13T21:34:43Z	20261113.5	0670977ac1	137.56
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-14T01:01:18Z	20261113.6	d68a109cf9	136.15
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-14T05:41:52Z	20261113.7	ca14deab2f	137.22
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-14T06:38:40Z	20261114.1	87c412743a	138.02
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-14T11:10:55Z	20261114.3	57052d553f	136.77
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-14T16:30:14Z	20261114.4	719b32ddde	136.16
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-14T21:05:20Z	20261114.5	b34b563be9	135.87
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-15T02:57:19Z	20261114.6	2b5ea9af29	136.54
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-15T18:19:47Z	20261115.1	cfb1959b7b	137.17
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-15T22:13:46Z	20261115.3	6ea4d83990	137.33
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-16T00:58:54Z	20261115.4	a33eebbe8e	136.24
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-16T11:43:12Z	20261116.1	2965bc0519	136.45
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-16T11:43:12Z	20261116.13	2965bc0519	136.85
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-16T15:42:12Z	20261116.5	0e2deed25f	136.35
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-16T20:01:28Z	20261116.18	f19a95b836	136.9
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-17T05:45:15Z	20261116.30	df51a9fe18	80.677
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-17T10:17:17Z	20261117.2	00236714c2	80.559
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-17T16:07:03Z	20261117.4	ad132e1436	80.927
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-17T22:43:08Z	20261117.9	639a4ba4a2	78.267
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-18T04:18:57Z	20261117.12	2db0a1f6e0	78.219
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-18T10:28:34Z	20261118.1	ef02271b1c	78.054
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-18T14:51:38Z	20261118.2	ee6cc771c0	77.431
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-18T18:18:05Z	20261118.3	9ae326e4cc	78.012
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-18T23:25:26Z	20261118.4	19736f5981	77.864
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-19T03:07:42Z	20261118.7	e94455b38f	78.44
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-19T03:52:04Z	20261119.2	db341b0b46	78.895
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-19T11:39:52Z	20261119.3	ca40a18f4a	78.307
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-19T19:12:28Z	20261119.5	ab27f20941	78.214
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-19T23:08:41Z	20261119.7	7600547725	78.654
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-20T05:17:09Z	20261119.11	8867da578c	80.472
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-20T08:36:24Z	20261120.1	cfe5c107e2	78.506
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-20T13:57:10Z	20261120.4	b8c2333bf4	78.543
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-20T21:45:20Z	20261120.8	1078913f56	78.331
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-21T04:37:00Z	20261120.11	89a5e56090	78.559
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-21T08:26:46Z	20261121.1	257af3fd24	78.361
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-22T16:57:57Z	20261122.1	4db00fdb1b	77.583
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-22T21:43:09Z	20261122.2	3a35e8de5b	78.84
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-22T22:00:22Z	20261122.5	bdd9b750b7	78.928
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-22T22:00:22Z	20261122.3	bdd9b750b7	79.265
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-23T09:14:13Z	20261123.1	eea42a50eb	77.923
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-23T13:10:12Z	20261123.2	28790b2504	79.458
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-24T01:46:52Z	20261123.6	4a721429a3	78.729
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-24T07:57:58Z	20261124.1	dc0a96d65f	79.22
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-24T09:34:28Z	20261124.2	a9ffa6f8b3	78.726
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-24T16:24:40Z	20261124.3	84ac5e6bf7	80.177
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-09T05:12:35Z	20261108.6	4caab1c519	1.0782e+07
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-09T09:22:37Z	20261109.4	796e892b9f	1.0927e+07
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-09T13:51:22Z	20261109.5	dd80a6dc5e	1.08e+07
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-09T15:25:11Z	20261109.6	8c89317783	1.0655e+07
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-09T19:39:52Z	20261109.7	e2add8b9a7	1.0718e+07
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-10T10:50:46Z	20261110.1	52236d5d2b	1.0655e+07
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-10T14:04:39Z	20261110.2	a6ecc0e80a	1.0832e+07
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-11T03:56:16Z	20261110.19	6ff88f961f	1.0639e+07
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-11T07:22:29Z	20261111.1	b44a866c6e	1.0789e+07
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-11T10:59:37Z	20261111.2	a71af254a5	1.0475e+07
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-11T15:39:21Z	20261111.8	e78a6e55b1	1.0622e+07
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-11T22:09:47Z	20261111.14	505fda7ba6	1.1342e+07
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-12T01:18:44Z	20261111.20	491df16a21	1.0457e+07
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-12T09:52:01Z	20261112.1	e0bc8a0abf	1.0557e+07
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-12T13:15:21Z	20261112.2	23729a1b2c	1.0603e+07
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-12T17:13:11Z	20261112.6	0566dda87a	1.1117e+07
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-13T02:58:31Z	20261112.15	a70145800f	1.0678e+07
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-13T06:59:27Z	20261113.1	a5ea4c63c5	1.0541e+07
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-13T12:01:18Z	20261113.2	8ac60f59b9	1.0467e+07
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-13T17:24:03Z	20261113.4	a6f96e58c1	1.0929e+07
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-13T21:34:43Z	20261113.5	0670977ac1	1.0634e+07
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-14T01:01:18Z	20261113.6	d68a109cf9	1.0586e+07
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-14T05:41:52Z	20261113.7	ca14deab2f	1.0376e+07
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-14T06:38:40Z	20261114.1	87c412743a	1.1669e+07
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-14T11:10:55Z	20261114.3	57052d553f	1.0536e+07
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-14T16:30:14Z	20261114.4	719b32ddde	1.0804e+07
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-14T21:05:20Z	20261114.5	b34b563be9	1.0703e+07
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-15T02:57:19Z	20261114.6	2b5ea9af29	1.0663e+07
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-15T18:19:47Z	20261115.1	cfb1959b7b	1.2786e+07
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-15T22:13:46Z	20261115.3	6ea4d83990	1.1523e+07
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-16T00:58:54Z	20261115.4	a33eebbe8e	1.0626e+07
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-16T11:43:12Z	20261116.1	2965bc0519	1.0631e+07
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-16T11:43:12Z	20261116.13	2965bc0519	1.0887e+07
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-16T15:42:12Z	20261116.5	0e2deed25f	1.0466e+07
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-16T20:01:28Z	20261116.18	f19a95b836	1.0825e+07
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-17T05:45:15Z	20261116.30	df51a9fe18	1.0425e+07
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-17T10:17:17Z	20261117.2	00236714c2	1.0503e+07
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-17T16:07:03Z	20261117.4	ad132e1436	1.0553e+07
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-18T04:18:57Z	20261117.12	2db0a1f6e0	1.0511e+07
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-18T10:28:34Z	20261118.1	ef02271b1c	1.0648e+07
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-18T14:51:38Z	20261118.2	ee6cc771c0	1.0687e+07
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-18T18:18:05Z	20261118.3	9ae326e4cc	1.0455e+07
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-18T23:25:26Z	20261118.4	19736f5981	1.043e+07
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-19T03:07:42Z	20261118.7	e94455b38f	1.0894e+07
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-19T03:52:04Z	20261119.2	db341b0b46	1.0901e+07
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-19T11:39:52Z	20261119.3	ca40a18f4a	1.0541e+07
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-19T19:12:28Z	20261119.5	ab27f20941	1.0807e+07
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-19T23:08:41Z	20261119.7	7600547725	1.0676e+07
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-20T05:17:09Z	20261119.11	8867da578c	1.0682e+07
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-20T08:36:24Z	20261120.1	cfe5c107e2	1.0506e+07
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-20T13:57:10Z	20261120.4	b8c2333bf4	1.0522e+07
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-20T20:18:20Z	20261120.6	e56caa382c	1.0933e+07
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-20T21:45:20Z	20261120.8	1078913f56	1.0684e+07
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-21T04:37:00Z	20261120.11	89a5e56090	1.0897e+07
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-21T08:26:46Z	20261121.1	257af3fd24	1.0765e+07
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-21T15:32:40Z	20261121.3	d7a6547f2a	1.0523e+07
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-22T16:57:57Z	20261122.1	4db00fdb1b	1.0794e+07
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-22T21:43:09Z	20261122.2	3a35e8de5b	1.0877e+07
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-22T22:00:22Z	20261122.5	bdd9b750b7	1.0786e+07
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-22T22:00:22Z	20261122.3	bdd9b750b7	1.0942e+07
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-23T09:14:13Z	20261123.1	eea42a50eb	1.1007e+07
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-23T13:10:12Z	20261123.2	28790b2504	1.0824e+07
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-24T01:46:52Z	20261123.6	4a721429a3	1.1503e+07
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-24T07:57:58Z	20261124.1	dc0a96d65f	1.144e+07
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-24T09:34:28Z	20261124.2	a9ffa6f8b3	1.1693e+07
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-24T16:24:40Z	20261124.3	84ac5e6bf7	1.1498e+07
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-09T05:12:35Z	20261108.6	4caab1c519	76794
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-09T09:22:37Z	20261109.4	796e892b9f	78096
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-09T13:51:22Z	20261109.5	dd80a6dc5e	85561
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-09T15:25:11Z	20261109.6	8c89317783	79130
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-09T19:39:52Z	20261109.7	e2add8b9a7	77517
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-10T10:50:46Z	20261110.1	52236d5d2b	74455
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-10T14:04:39Z	20261110.2	a6ecc0e80a	75882
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-11T03:56:16Z	20261110.19	6ff88f961f	81231
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-11T07:22:29Z	20261111.1	b44a866c6e	78629
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-11T10:59:37Z	20261111.2	a71af254a5	77302
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-11T15:39:21Z	20261111.8	e78a6e55b1	77005
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-11T22:09:47Z	20261111.14	505fda7ba6	78548
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-12T01:18:44Z	20261111.20	491df16a21	79591
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-12T09:52:01Z	20261112.1	e0bc8a0abf	75931
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-12T13:15:21Z	20261112.2	23729a1b2c	79023
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-12T17:13:11Z	20261112.6	0566dda87a	78353
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-13T02:58:31Z	20261112.15	a70145800f	79982
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-13T06:59:27Z	20261113.1	a5ea4c63c5	78410
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-13T12:01:18Z	20261113.2	8ac60f59b9	80280
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-13T17:24:03Z	20261113.4	a6f96e58c1	75898
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-13T21:34:43Z	20261113.5	0670977ac1	77930
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-14T01:01:18Z	20261113.6	d68a109cf9	79222
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-14T05:41:52Z	20261113.7	ca14deab2f	81281
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-14T06:38:40Z	20261114.1	87c412743a	79336
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-14T11:10:55Z	20261114.3	57052d553f	77182
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-14T16:30:14Z	20261114.4	719b32ddde	79638
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-14T21:05:20Z	20261114.5	b34b563be9	75097
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-15T02:57:19Z	20261114.6	2b5ea9af29	80856
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-15T18:19:47Z	20261115.1	cfb1959b7b	79505
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-15T22:13:46Z	20261115.3	6ea4d83990	78812
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-16T00:58:54Z	20261115.4	a33eebbe8e	79015
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-16T11:43:12Z	20261116.13	2965bc0519	79774
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-16T11:43:12Z	20261116.1	2965bc0519	80781
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-16T15:42:12Z	20261116.5	0e2deed25f	79202
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-16T20:01:28Z	20261116.18	f19a95b836	81068
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-17T05:45:15Z	20261116.30	df51a9fe18	83227
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-17T10:17:17Z	20261117.2	00236714c2	80195
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-17T16:07:03Z	20261117.4	ad132e1436	79095
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-17T22:43:08Z	20261117.9	639a4ba4a2	82706
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-18T04:18:57Z	20261117.12	2db0a1f6e0	79623
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-18T10:28:34Z	20261118.1	ef02271b1c	78847
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-18T14:51:38Z	20261118.2	ee6cc771c0	79571
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-18T18:18:05Z	20261118.3	9ae326e4cc	80204
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-18T23:25:26Z	20261118.4	19736f5981	80669
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-19T03:07:42Z	20261118.7	e94455b38f	78247
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-19T03:52:04Z	20261119.2	db341b0b46	78358
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-19T11:39:52Z	20261119.3	ca40a18f4a	78626
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-19T19:12:28Z	20261119.5	ab27f20941	79079
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-19T23:08:41Z	20261119.7	7600547725	79449
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-20T05:17:09Z	20261119.11	8867da578c	79126
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-20T08:36:24Z	20261120.1	cfe5c107e2	78906
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-20T13:57:10Z	20261120.4	b8c2333bf4	78682
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-20T20:18:20Z	20261120.6	e56caa382c	78842
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-21T04:37:00Z	20261120.11	89a5e56090	85074
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-21T08:26:46Z	20261121.1	257af3fd24	79518
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-21T15:32:40Z	20261121.3	d7a6547f2a	79033
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-22T16:57:57Z	20261122.1	4db00fdb1b	78034
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-22T21:43:09Z	20261122.2	3a35e8de5b	78598
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-22T22:00:22Z	20261122.5	bdd9b750b7	85748
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-22T22:00:22Z	20261122.3	bdd9b750b7	79974
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-23T09:14:13Z	20261123.1	eea42a50eb	77840
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-23T13:10:12Z	20261123.2	28790b2504	79294
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-24T01:46:52Z	20261123.6	4a721429a3	80484
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-24T07:57:58Z	20261124.1	dc0a96d65f	80184
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-24T09:34:28Z	20261124.2	a9ffa6f8b3	79858
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-24T16:24:40Z	20261124.3	84ac5e6bf7	80590
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-09T05:12:35Z	20261108.6	4caab1c519	666.2
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-09T09:22:37Z	20261109.4	796e892b9f	674.2
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-09T13:51:22Z	20261109.5	dd80a6dc5e	689.43
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-09T15:25:11Z	20261109.6	8c89317783	673.08
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-09T19:39:52Z	20261109.7	e2add8b9a7	670.32
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-10T10:50:46Z	20261110.1	52236d5d2b	660.52
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-10T14:04:39Z	20261110.2	a6ecc0e80a	657.84
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-11T03:56:16Z	20261110.19	6ff88f961f	689.76
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-11T07:22:29Z	20261111.1	b44a866c6e	650.62
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-11T10:59:37Z	20261111.2	a71af254a5	660.36
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-11T15:39:21Z	20261111.8	e78a6e55b1	664.68
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-11T22:09:47Z	20261111.14	505fda7ba6	634.56
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-12T01:18:44Z	20261111.20	491df16a21	636.28
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-12T09:52:01Z	20261112.1	e0bc8a0abf	646.95
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-12T13:15:21Z	20261112.2	23729a1b2c	650.37
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-12T17:13:11Z	20261112.6	0566dda87a	646.68
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-13T02:58:31Z	20261112.15	a70145800f	643.49
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-13T06:59:27Z	20261113.1	a5ea4c63c5	640.58
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-13T12:01:18Z	20261113.2	8ac60f59b9	640.32
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-13T17:24:03Z	20261113.4	a6f96e58c1	645.93
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-13T21:34:43Z	20261113.5	0670977ac1	638.16
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-14T01:01:18Z	20261113.6	d68a109cf9	627.89
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-14T05:41:52Z	20261113.7	ca14deab2f	633.34
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-14T06:38:40Z	20261114.1	87c412743a	635.48
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-14T11:10:55Z	20261114.3	57052d553f	640.74
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-14T16:30:14Z	20261114.4	719b32ddde	636.36
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-14T21:05:20Z	20261114.5	b34b563be9	635.42
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-15T02:57:19Z	20261114.6	2b5ea9af29	627.97
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-15T18:19:47Z	20261115.1	cfb1959b7b	632.72
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-15T22:13:46Z	20261115.3	6ea4d83990	633.99
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-16T00:58:54Z	20261115.4	a33eebbe8e	621.13
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-16T11:43:12Z	20261116.1	2965bc0519	624.34
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-16T15:42:12Z	20261116.5	0e2deed25f	629.3
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-16T20:01:28Z	20261116.18	f19a95b836	627.22
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-17T05:45:15Z	20261116.30	df51a9fe18	637.6
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-17T10:17:17Z	20261117.2	00236714c2	636.64
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-17T16:07:03Z	20261117.4	ad132e1436	629.9
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-17T22:43:08Z	20261117.9	639a4ba4a2	622.91
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-18T04:18:57Z	20261117.12	2db0a1f6e0	632.63
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-18T10:28:34Z	20261118.1	ef02271b1c	629.07
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-18T14:51:38Z	20261118.2	ee6cc771c0	631.83
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-18T18:18:05Z	20261118.3	9ae326e4cc	637.5
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-18T23:25:26Z	20261118.4	19736f5981	632.5
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-19T03:07:42Z	20261118.7	e94455b38f	636.64
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-19T03:52:04Z	20261119.2	db341b0b46	641.04
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-19T11:39:52Z	20261119.3	ca40a18f4a	640.96
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-19T19:12:28Z	20261119.5	ab27f20941	663.89
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-19T23:08:41Z	20261119.7	7600547725	623.83
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-20T05:17:09Z	20261119.11	8867da578c	627.48
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-20T08:36:24Z	20261120.1	cfe5c107e2	627.3
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-20T13:57:10Z	20261120.4	b8c2333bf4	643.35
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-20T20:18:20Z	20261120.6	e56caa382c	636.63
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-20T21:45:20Z	20261120.8	1078913f56	635.19
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-21T04:37:00Z	20261120.11	89a5e56090	621.44
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-21T08:26:46Z	20261121.1	257af3fd24	681.67
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-21T15:32:40Z	20261121.3	d7a6547f2a	622.39
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-22T16:57:57Z	20261122.1	4db00fdb1b	627.88
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-22T21:43:09Z	20261122.2	3a35e8de5b	628.34
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-22T22:00:22Z	20261122.5	bdd9b750b7	640.04
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-22T22:00:22Z	20261122.3	bdd9b750b7	633.06
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-23T09:14:13Z	20261123.1	eea42a50eb	636.72
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-23T13:10:12Z	20261123.2	28790b2504	638.07
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-24T07:57:58Z	20261124.1	dc0a96d65f	667.33
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-24T09:34:28Z	20261124.2	a9ffa6f8b3	668.28
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-24T16:24:40Z	20261124.3	84ac5e6bf7	663.72
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-09T05:12:35Z	20261108.6	4caab1c519	424.66
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-09T09:22:37Z	20261109.4	796e892b9f	429.67
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-09T13:51:22Z	20261109.5	dd80a6dc5e	429.97
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-09T15:25:11Z	20261109.6	8c89317783	435.38
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-09T19:39:52Z	20261109.7	e2add8b9a7	426.79
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-10T10:50:46Z	20261110.1	52236d5d2b	436.61
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-10T14:04:39Z	20261110.2	a6ecc0e80a	430.73
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-11T03:56:16Z	20261110.19	6ff88f961f	421.16
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-11T07:22:29Z	20261111.1	b44a866c6e	422.08
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-11T10:59:37Z	20261111.2	a71af254a5	428.87
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-11T15:39:21Z	20261111.8	e78a6e55b1	434.8
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-11T22:09:47Z	20261111.14	505fda7ba6	408.62
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-12T01:18:44Z	20261111.20	491df16a21	427.63
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-12T09:52:01Z	20261112.1	e0bc8a0abf	405.68
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-12T13:15:21Z	20261112.2	23729a1b2c	420.47
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-12T17:13:11Z	20261112.6	0566dda87a	409.18
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-13T02:58:31Z	20261112.15	a70145800f	422.15
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-13T06:59:27Z	20261113.1	a5ea4c63c5	412.78
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-13T12:01:18Z	20261113.2	8ac60f59b9	420.43
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-13T17:24:03Z	20261113.4	a6f96e58c1	409.86
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-13T21:34:43Z	20261113.5	0670977ac1	424.1
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-14T01:01:18Z	20261113.6	d68a109cf9	405.88
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-14T05:41:52Z	20261113.7	ca14deab2f	415.3
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-14T06:38:40Z	20261114.1	87c412743a	410.62
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-14T11:10:55Z	20261114.3	57052d553f	412.78
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-14T16:30:14Z	20261114.4	719b32ddde	417.72
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-14T21:05:20Z	20261114.5	b34b563be9	414.83
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-15T02:57:19Z	20261114.6	2b5ea9af29	423.15
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-15T18:19:47Z	20261115.1	cfb1959b7b	411.96
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-15T22:13:46Z	20261115.3	6ea4d83990	404.87
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-16T00:58:54Z	20261115.4	a33eebbe8e	416.21
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-16T11:43:12Z	20261116.13	2965bc0519	418.03
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-16T11:43:12Z	20261116.1	2965bc0519	408.05
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-16T15:42:12Z	20261116.5	0e2deed25f	417.05
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-16T20:01:28Z	20261116.18	f19a95b836	412.02
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-17T05:45:15Z	20261116.30	df51a9fe18	169.02
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-17T10:17:17Z	20261117.2	00236714c2	167.66
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-17T16:07:03Z	20261117.4	ad132e1436	171.65
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-17T22:43:08Z	20261117.9	639a4ba4a2	173.47
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-18T04:18:57Z	20261117.12	2db0a1f6e0	164.99
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-18T10:28:34Z	20261118.1	ef02271b1c	168.38
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-18T14:51:38Z	20261118.2	ee6cc771c0	165.68
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-18T18:18:05Z	20261118.3	9ae326e4cc	166.42
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-18T23:25:26Z	20261118.4	19736f5981	165.31
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-19T03:07:42Z	20261118.7	e94455b38f	165.99
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-19T03:52:04Z	20261119.2	db341b0b46	170.21
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-19T11:39:52Z	20261119.3	ca40a18f4a	166.03
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-19T19:12:28Z	20261119.5	ab27f20941	165.83
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-19T23:08:41Z	20261119.7	7600547725	170.66
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-20T05:17:09Z	20261119.11	8867da578c	171.44
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-20T08:36:24Z	20261120.1	cfe5c107e2	169.13
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-20T13:57:10Z	20261120.4	b8c2333bf4	171.47
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-20T20:18:20Z	20261120.6	e56caa382c	178.27
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-20T21:45:20Z	20261120.8	1078913f56	167.95
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-21T08:26:46Z	20261121.1	257af3fd24	168.79
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-21T15:32:40Z	20261121.3	d7a6547f2a	173.99
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-22T16:57:57Z	20261122.1	4db00fdb1b	167.54
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-22T21:43:09Z	20261122.2	3a35e8de5b	173.6
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-22T22:00:22Z	20261122.3	bdd9b750b7	167.62
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-22T22:00:22Z	20261122.5	bdd9b750b7	168.43
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-23T09:14:13Z	20261123.1	eea42a50eb	168.35
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-23T13:10:12Z	20261123.2	28790b2504	167.99
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-24T01:46:52Z	20261123.6	4a721429a3	170.67
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-24T07:57:58Z	20261124.1	dc0a96d65f	169.38
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-24T09:34:28Z	20261124.2	a9ffa6f8b3	168.34
+x64 ubuntu CompilationMode=wasm,R2RType=r2r,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-24T16:24:40Z	20261124.3	84ac5e6bf7	167.8
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-09T19:39:52Z	20261109.7	e2add8b9a7	10.185
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-10T00:37:13Z	20261109.8	6a8c4edad7	10.178
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-10T07:13:24Z	20261109.10	c04df89137	11.253
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-10T17:54:54Z	20261110.3	9511d6b79f	10.726
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-11T03:56:16Z	20261110.19	6ff88f961f	10.261
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-11T07:22:29Z	20261111.1	b44a866c6e	10.35
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-11T10:59:37Z	20261111.2	a71af254a5	10.203
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-11T15:39:21Z	20261111.8	e78a6e55b1	10.174
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-11T22:09:47Z	20261111.14	505fda7ba6	9.9122
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-12T01:18:44Z	20261111.20	491df16a21	9.8992
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-12T09:52:01Z	20261112.1	e0bc8a0abf	9.88
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-12T13:15:21Z	20261112.2	23729a1b2c	9.8694
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-12T17:13:11Z	20261112.6	0566dda87a	9.8939
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-13T02:58:31Z	20261112.15	a70145800f	10.799
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-13T06:59:27Z	20261113.1	a5ea4c63c5	9.8412
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-13T12:01:18Z	20261113.2	8ac60f59b9	9.8006
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-13T17:24:03Z	20261113.4	a6f96e58c1	10.024
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-13T21:34:43Z	20261113.5	0670977ac1	9.8809
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-14T01:01:18Z	20261113.6	d68a109cf9	9.8224
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-14T05:41:52Z	20261113.7	ca14deab2f	15.157
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-14T06:38:40Z	20261114.1	87c412743a	15.143
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-14T11:10:55Z	20261114.3	57052d553f	15.206
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-14T16:30:14Z	20261114.4	719b32ddde	15.185
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-14T21:05:20Z	20261114.5	b34b563be9	15.182
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-15T02:57:19Z	20261114.6	2b5ea9af29	15.546
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-15T18:19:47Z	20261115.1	cfb1959b7b	15.245
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-15T22:13:46Z	20261115.3	6ea4d83990	15.142
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-16T00:58:54Z	20261115.4	a33eebbe8e	15.181
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-16T11:43:12Z	20261116.1	2965bc0519	16.417
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-16T11:43:12Z	20261116.13	2965bc0519	15.769
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-16T15:42:12Z	20261116.5	0e2deed25f	16.428
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-16T20:01:28Z	20261116.18	f19a95b836	15.684
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-17T05:45:15Z	20261116.30	df51a9fe18	9.7251
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-17T10:17:17Z	20261117.2	00236714c2	9.7769
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-17T16:07:03Z	20261117.4	ad132e1436	11.204
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-17T22:43:08Z	20261117.9	639a4ba4a2	9.8692
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-18T04:18:57Z	20261117.12	2db0a1f6e0	9.8498
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-18T10:28:34Z	20261118.1	ef02271b1c	9.8216
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-18T14:51:38Z	20261118.2	ee6cc771c0	10.032
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-18T18:18:05Z	20261118.3	9ae326e4cc	9.8089
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-18T23:25:26Z	20261118.4	19736f5981	9.916
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-19T03:07:42Z	20261118.7	e94455b38f	9.8102
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-19T03:52:04Z	20261119.2	db341b0b46	9.8132
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-19T11:39:52Z	20261119.3	ca40a18f4a	10.128
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-19T19:12:28Z	20261119.5	ab27f20941	9.7997
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-19T23:08:41Z	20261119.7	7600547725	10.03
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-20T05:17:09Z	20261119.11	8867da578c	9.8374
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-20T08:36:24Z	20261120.1	cfe5c107e2	10.373
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-20T13:57:10Z	20261120.4	b8c2333bf4	9.843
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-22T21:43:09Z	20261122.2	3a35e8de5b	9.882
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-22T22:00:22Z	20261122.3	bdd9b750b7	9.8768
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-22T22:00:22Z	20261122.5	bdd9b750b7	10.33
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-23T09:14:13Z	20261123.1	eea42a50eb	9.8757
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-23T13:10:12Z	20261123.2	28790b2504	9.8454
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-24T01:46:52Z	20261123.6	4a721429a3	10.224
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-24T07:57:58Z	20261124.1	dc0a96d65f	9.857
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-24T09:34:28Z	20261124.2	a9ffa6f8b3	9.9181
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Buffers.Tests.ReadOnlySequenceTests<Byte>.FirstSpanTenSegments	2026-11-24T16:24:40Z	20261124.3	84ac5e6bf7	9.9085
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-09T19:39:52Z	20261109.7	e2add8b9a7	130.18
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-10T00:37:13Z	20261109.8	6a8c4edad7	130
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-10T07:13:24Z	20261109.10	c04df89137	129.96
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-10T17:54:54Z	20261110.3	9511d6b79f	129.77
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-11T03:56:16Z	20261110.19	6ff88f961f	129.83
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-11T07:22:29Z	20261111.1	b44a866c6e	129.95
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-11T10:59:37Z	20261111.2	a71af254a5	130.07
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-11T15:39:21Z	20261111.8	e78a6e55b1	129.96
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-11T22:09:47Z	20261111.14	505fda7ba6	121.63
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-12T09:52:01Z	20261112.1	e0bc8a0abf	122.17
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-12T13:15:21Z	20261112.2	23729a1b2c	122.07
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-12T17:13:11Z	20261112.6	0566dda87a	122.06
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-13T02:58:31Z	20261112.15	a70145800f	121.94
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-13T06:59:27Z	20261113.1	a5ea4c63c5	122.03
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-13T12:01:18Z	20261113.2	8ac60f59b9	121.99
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-13T17:24:03Z	20261113.4	a6f96e58c1	121.94
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-13T21:34:43Z	20261113.5	0670977ac1	129.33
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-14T01:01:18Z	20261113.6	d68a109cf9	129.22
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-14T05:41:52Z	20261113.7	ca14deab2f	128.88
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-14T06:38:40Z	20261114.1	87c412743a	129.14
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-14T11:10:55Z	20261114.3	57052d553f	128.95
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-14T16:30:14Z	20261114.4	719b32ddde	128.78
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-14T21:05:20Z	20261114.5	b34b563be9	129.25
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-15T02:57:19Z	20261114.6	2b5ea9af29	129.15
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-15T18:19:47Z	20261115.1	cfb1959b7b	129.2
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-15T22:13:46Z	20261115.3	6ea4d83990	129.15
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-16T00:58:54Z	20261115.4	a33eebbe8e	129.24
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-16T11:43:12Z	20261116.13	2965bc0519	129.09
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-16T11:43:12Z	20261116.1	2965bc0519	129.32
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-16T15:42:12Z	20261116.5	0e2deed25f	129.11
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-16T20:01:28Z	20261116.18	f19a95b836	128.83
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-17T05:45:15Z	20261116.30	df51a9fe18	72.067
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-17T10:17:17Z	20261117.2	00236714c2	72.144
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-17T16:07:03Z	20261117.4	ad132e1436	72.851
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-17T22:43:08Z	20261117.9	639a4ba4a2	72.784
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-18T04:18:57Z	20261117.12	2db0a1f6e0	72.848
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-18T10:28:34Z	20261118.1	ef02271b1c	72.873
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-18T14:51:38Z	20261118.2	ee6cc771c0	73.947
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-18T18:18:05Z	20261118.3	9ae326e4cc	73.259
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-18T23:25:26Z	20261118.4	19736f5981	73.133
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-19T03:07:42Z	20261118.7	e94455b38f	72.59
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-19T03:52:04Z	20261119.2	db341b0b46	72.869
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-19T11:39:52Z	20261119.3	ca40a18f4a	72.285
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-19T19:12:28Z	20261119.5	ab27f20941	73.074
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-20T05:17:09Z	20261119.11	8867da578c	73.263
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-20T08:36:24Z	20261120.1	cfe5c107e2	73.182
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-20T13:57:10Z	20261120.4	b8c2333bf4	72.669
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-20T21:45:20Z	20261120.8	1078913f56	73.09
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-21T04:37:00Z	20261120.11	89a5e56090	72.081
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-21T08:26:46Z	20261121.1	257af3fd24	73.126
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-21T10:59:36Z	20261121.2	c7cc51295d	72.216
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-21T15:32:40Z	20261121.3	d7a6547f2a	72.993
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-22T16:57:57Z	20261122.1	4db00fdb1b	73.035
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-22T21:43:09Z	20261122.2	3a35e8de5b	73.048
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-22T22:00:22Z	20261122.5	bdd9b750b7	73.105
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-22T22:00:22Z	20261122.3	bdd9b750b7	73.318
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-23T09:14:13Z	20261123.1	eea42a50eb	72.975
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-23T13:10:12Z	20261123.2	28790b2504	72.988
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-24T01:46:52Z	20261123.6	4a721429a3	75.234
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-24T07:57:58Z	20261124.1	dc0a96d65f	72.871
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-24T09:34:28Z	20261124.2	a9ffa6f8b3	73.011
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	"System.Buffers.Tests.SearchValuesCharTests.IndexOfAny(Values: ""ßäöüÄÖÜ"")"	2026-11-24T16:24:40Z	20261124.3	84ac5e6bf7	73.068
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-09T19:39:52Z	20261109.7	e2add8b9a7	3.9847e+05
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-10T00:37:13Z	20261109.8	6a8c4edad7	3.9838e+05
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-10T07:13:24Z	20261109.10	c04df89137	4.0618e+05
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-10T17:54:54Z	20261110.3	9511d6b79f	4.0262e+05
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-11T03:56:16Z	20261110.19	6ff88f961f	3.9999e+05
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-11T07:22:29Z	20261111.1	b44a866c6e	3.9942e+05
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-11T10:59:37Z	20261111.2	a71af254a5	3.9955e+05
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-11T15:39:21Z	20261111.8	e78a6e55b1	4.03e+05
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-11T22:09:47Z	20261111.14	505fda7ba6	3.9392e+05
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-12T01:18:44Z	20261111.20	491df16a21	3.9457e+05
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-12T09:52:01Z	20261112.1	e0bc8a0abf	3.9524e+05
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-12T13:15:21Z	20261112.2	23729a1b2c	3.9541e+05
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-12T17:13:11Z	20261112.6	0566dda87a	3.9591e+05
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-13T02:58:31Z	20261112.15	a70145800f	3.9471e+05
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-13T06:59:27Z	20261113.1	a5ea4c63c5	3.945e+05
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-13T12:01:18Z	20261113.2	8ac60f59b9	3.9451e+05
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-13T17:24:03Z	20261113.4	a6f96e58c1	3.9453e+05
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-13T21:34:43Z	20261113.5	0670977ac1	3.9521e+05
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-14T01:01:18Z	20261113.6	d68a109cf9	3.944e+05
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-14T05:41:52Z	20261113.7	ca14deab2f	3.9436e+05
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-14T06:38:40Z	20261114.1	87c412743a	3.9475e+05
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-14T11:10:55Z	20261114.3	57052d553f	3.9442e+05
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-14T16:30:14Z	20261114.4	719b32ddde	3.944e+05
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-14T21:05:20Z	20261114.5	b34b563be9	3.9462e+05
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-15T02:57:19Z	20261114.6	2b5ea9af29	3.9434e+05
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-15T18:19:47Z	20261115.1	cfb1959b7b	3.9441e+05
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-15T22:13:46Z	20261115.3	6ea4d83990	3.9496e+05
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-16T00:58:54Z	20261115.4	a33eebbe8e	3.9457e+05
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-16T11:43:12Z	20261116.1	2965bc0519	3.9448e+05
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-16T11:43:12Z	20261116.13	2965bc0519	3.9456e+05
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-16T15:42:12Z	20261116.5	0e2deed25f	3.9457e+05
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-16T20:01:28Z	20261116.18	f19a95b836	3.9439e+05
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-17T05:45:15Z	20261116.30	df51a9fe18	3.9545e+05
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-17T10:17:17Z	20261117.2	00236714c2	3.9545e+05
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-17T16:07:03Z	20261117.4	ad132e1436	3.9562e+05
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-17T22:43:08Z	20261117.9	639a4ba4a2	3.6918e+05
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-18T04:18:57Z	20261117.12	2db0a1f6e0	3.6928e+05
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-18T10:28:34Z	20261118.1	ef02271b1c	3.708e+05
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-18T14:51:38Z	20261118.2	ee6cc771c0	3.7018e+05
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-18T18:18:05Z	20261118.3	9ae326e4cc	3.6941e+05
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-18T23:25:26Z	20261118.4	19736f5981	3.6815e+05
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-19T03:07:42Z	20261118.7	e94455b38f	3.6871e+05
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-19T03:52:04Z	20261119.2	db341b0b46	3.6977e+05
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-19T11:39:52Z	20261119.3	ca40a18f4a	3.6855e+05
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-19T19:12:28Z	20261119.5	ab27f20941	3.7022e+05
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-19T23:08:41Z	20261119.7	7600547725	3.6805e+05
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-20T05:17:09Z	20261119.11	8867da578c	3.682e+05
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-20T08:36:24Z	20261120.1	cfe5c107e2	3.6824e+05
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-20T13:57:10Z	20261120.4	b8c2333bf4	3.6803e+05
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-20T20:18:20Z	20261120.6	e56caa382c	3.6881e+05
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-20T21:45:20Z	20261120.8	1078913f56	3.6885e+05
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-21T04:37:00Z	20261120.11	89a5e56090	3.6883e+05
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-21T08:26:46Z	20261121.1	257af3fd24	3.6877e+05
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-21T10:59:36Z	20261121.2	c7cc51295d	3.6925e+05
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-21T15:32:40Z	20261121.3	d7a6547f2a	3.6839e+05
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-22T16:57:57Z	20261122.1	4db00fdb1b	3.6996e+05
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-22T21:43:09Z	20261122.2	3a35e8de5b	3.7074e+05
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-22T22:00:22Z	20261122.3	bdd9b750b7	3.705e+05
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-22T22:00:22Z	20261122.5	bdd9b750b7	3.7032e+05
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-23T09:14:13Z	20261123.1	eea42a50eb	3.7038e+05
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-23T13:10:12Z	20261123.2	28790b2504	3.6989e+05
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-24T01:46:52Z	20261123.6	4a721429a3	3.7157e+05
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-24T07:57:58Z	20261124.1	dc0a96d65f	3.7087e+05
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-24T09:34:28Z	20261124.2	a9ffa6f8b3	3.7177e+05
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.ContainsFalse<Int32>.LinkedList(Size: 512)	2026-11-24T16:24:40Z	20261124.3	84ac5e6bf7	3.714e+05
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-10T00:37:13Z	20261109.8	6a8c4edad7	19608
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-10T07:13:24Z	20261109.10	c04df89137	20460
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-10T17:54:54Z	20261110.3	9511d6b79f	19412
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-11T03:56:16Z	20261110.19	6ff88f961f	19376
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-11T07:22:29Z	20261111.1	b44a866c6e	19368
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-11T10:59:37Z	20261111.2	a71af254a5	19052
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-11T15:39:21Z	20261111.8	e78a6e55b1	19475
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-11T22:09:47Z	20261111.14	505fda7ba6	22509
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-12T01:18:44Z	20261111.20	491df16a21	19446
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-12T09:52:01Z	20261112.1	e0bc8a0abf	19671
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-12T13:15:21Z	20261112.2	23729a1b2c	19357
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-12T17:13:11Z	20261112.6	0566dda87a	19464
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-13T02:58:31Z	20261112.15	a70145800f	19318
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-13T06:59:27Z	20261113.1	a5ea4c63c5	18920
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-13T12:01:18Z	20261113.2	8ac60f59b9	19064
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-13T17:24:03Z	20261113.4	a6f96e58c1	19000
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-13T21:34:43Z	20261113.5	0670977ac1	19351
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-14T01:01:18Z	20261113.6	d68a109cf9	19760
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-14T05:41:52Z	20261113.7	ca14deab2f	19046
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-14T06:38:40Z	20261114.1	87c412743a	20086
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-14T11:10:55Z	20261114.3	57052d553f	19237
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-14T16:30:14Z	20261114.4	719b32ddde	19744
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-14T21:05:20Z	20261114.5	b34b563be9	19811
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-15T02:57:19Z	20261114.6	2b5ea9af29	19120
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-15T18:19:47Z	20261115.1	cfb1959b7b	20041
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-15T22:13:46Z	20261115.3	6ea4d83990	19265
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-16T00:58:54Z	20261115.4	a33eebbe8e	19005
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-16T11:43:12Z	20261116.1	2965bc0519	19263
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-16T11:43:12Z	20261116.13	2965bc0519	19479
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-16T15:42:12Z	20261116.5	0e2deed25f	19815
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-16T20:01:28Z	20261116.18	f19a95b836	19322
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-17T05:45:15Z	20261116.30	df51a9fe18	19399
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-17T10:17:17Z	20261117.2	00236714c2	19358
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-17T16:07:03Z	20261117.4	ad132e1436	18855
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-17T22:43:08Z	20261117.9	639a4ba4a2	19736
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-18T04:18:57Z	20261117.12	2db0a1f6e0	19343
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-18T10:28:34Z	20261118.1	ef02271b1c	19509
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-18T14:51:38Z	20261118.2	ee6cc771c0	20734
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-18T18:18:05Z	20261118.3	9ae326e4cc	17354
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-18T23:25:26Z	20261118.4	19736f5981	17849
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-19T03:07:42Z	20261118.7	e94455b38f	17481
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-19T03:52:04Z	20261119.2	db341b0b46	17256
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-19T11:39:52Z	20261119.3	ca40a18f4a	17629
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-19T19:12:28Z	20261119.5	ab27f20941	17817
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-19T23:08:41Z	20261119.7	7600547725	17536
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-20T05:17:09Z	20261119.11	8867da578c	17670
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-20T08:36:24Z	20261120.1	cfe5c107e2	17772
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-20T13:57:10Z	20261120.4	b8c2333bf4	17538
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-20T21:45:20Z	20261120.8	1078913f56	17544
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-21T04:37:00Z	20261120.11	89a5e56090	17595
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-21T08:26:46Z	20261121.1	257af3fd24	17547
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-21T10:59:36Z	20261121.2	c7cc51295d	17547
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-21T15:32:40Z	20261121.3	d7a6547f2a	17631
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-22T16:57:57Z	20261122.1	4db00fdb1b	17154
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-22T21:43:09Z	20261122.2	3a35e8de5b	17271
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-22T22:00:22Z	20261122.5	bdd9b750b7	17110
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-22T22:00:22Z	20261122.3	bdd9b750b7	16966
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-23T09:14:13Z	20261123.1	eea42a50eb	17098
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-23T13:10:12Z	20261123.2	28790b2504	17130
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-24T01:46:52Z	20261123.6	4a721429a3	17285
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-24T07:57:58Z	20261124.1	dc0a96d65f	17439
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-24T09:34:28Z	20261124.2	a9ffa6f8b3	17273
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<Int32>.ImmutableQueue(Size: 512)	2026-11-24T16:24:40Z	20261124.3	84ac5e6bf7	17403
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-09T19:39:52Z	20261109.7	e2add8b9a7	624.49
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-10T00:37:13Z	20261109.8	6a8c4edad7	593.6
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-10T07:13:24Z	20261109.10	c04df89137	604.26
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-10T17:54:54Z	20261110.3	9511d6b79f	596.85
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-11T03:56:16Z	20261110.19	6ff88f961f	839.71
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-11T07:22:29Z	20261111.1	b44a866c6e	588.55
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-11T10:59:37Z	20261111.2	a71af254a5	596.01
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-11T15:39:21Z	20261111.8	e78a6e55b1	581.93
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-11T22:09:47Z	20261111.14	505fda7ba6	557.23
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-12T01:18:44Z	20261111.20	491df16a21	565.76
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-12T09:52:01Z	20261112.1	e0bc8a0abf	577.9
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-12T13:15:21Z	20261112.2	23729a1b2c	591.17
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-12T17:13:11Z	20261112.6	0566dda87a	568.72
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-13T02:58:31Z	20261112.15	a70145800f	570.11
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-13T06:59:27Z	20261113.1	a5ea4c63c5	560.32
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-13T12:01:18Z	20261113.2	8ac60f59b9	569.88
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-13T17:24:03Z	20261113.4	a6f96e58c1	576.12
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-13T21:34:43Z	20261113.5	0670977ac1	560.97
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-14T01:01:18Z	20261113.6	d68a109cf9	568.7
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-14T05:41:52Z	20261113.7	ca14deab2f	833.43
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-14T06:38:40Z	20261114.1	87c412743a	825.76
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-14T11:10:55Z	20261114.3	57052d553f	870.71
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-14T16:30:14Z	20261114.4	719b32ddde	836.86
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-14T21:05:20Z	20261114.5	b34b563be9	831.76
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-15T02:57:19Z	20261114.6	2b5ea9af29	836.54
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-15T18:19:47Z	20261115.1	cfb1959b7b	828.07
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-15T22:13:46Z	20261115.3	6ea4d83990	832.27
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-16T00:58:54Z	20261115.4	a33eebbe8e	827.39
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-16T11:43:12Z	20261116.13	2965bc0519	827.72
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-16T11:43:12Z	20261116.1	2965bc0519	827.05
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-16T15:42:12Z	20261116.5	0e2deed25f	847.65
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-17T05:45:15Z	20261116.30	df51a9fe18	574.64
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-17T10:17:17Z	20261117.2	00236714c2	571.29
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-17T16:07:03Z	20261117.4	ad132e1436	563.91
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-17T22:43:08Z	20261117.9	639a4ba4a2	548.67
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-18T04:18:57Z	20261117.12	2db0a1f6e0	548.23
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-18T10:28:34Z	20261118.1	ef02271b1c	547.46
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-18T14:51:38Z	20261118.2	ee6cc771c0	552.37
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-18T18:18:05Z	20261118.3	9ae326e4cc	836.7
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-18T23:25:26Z	20261118.4	19736f5981	838.97
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-19T03:07:42Z	20261118.7	e94455b38f	556.62
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-19T03:52:04Z	20261119.2	db341b0b46	557.31
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-19T11:39:52Z	20261119.3	ca40a18f4a	553.2
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-19T19:12:28Z	20261119.5	ab27f20941	564.05
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-19T23:08:41Z	20261119.7	7600547725	558.84
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-20T05:17:09Z	20261119.11	8867da578c	549.05
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-20T08:36:24Z	20261120.1	cfe5c107e2	553.12
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-20T13:57:10Z	20261120.4	b8c2333bf4	547.35
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-20T20:18:20Z	20261120.6	e56caa382c	545.2
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-20T21:45:20Z	20261120.8	1078913f56	550.46
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-21T04:37:00Z	20261120.11	89a5e56090	551.04
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-21T08:26:46Z	20261121.1	257af3fd24	539.48
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-21T10:59:36Z	20261121.2	c7cc51295d	542.61
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-21T15:32:40Z	20261121.3	d7a6547f2a	548.99
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-22T16:57:57Z	20261122.1	4db00fdb1b	545.77
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-22T21:43:09Z	20261122.2	3a35e8de5b	562.92
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-22T22:00:22Z	20261122.5	bdd9b750b7	558
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-22T22:00:22Z	20261122.3	bdd9b750b7	545.87
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-23T09:14:13Z	20261123.1	eea42a50eb	555.51
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-23T13:10:12Z	20261123.2	28790b2504	555.17
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-24T01:46:52Z	20261123.6	4a721429a3	554.23
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-24T07:57:58Z	20261124.1	dc0a96d65f	545.98
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-24T09:34:28Z	20261124.2	a9ffa6f8b3	556.78
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Collections.CtorFromCollection<String>.ImmutableArray(Size: 512)	2026-11-24T16:24:40Z	20261124.3	84ac5e6bf7	550.21
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-09T19:39:52Z	20261109.7	e2add8b9a7	425.73
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-10T00:37:13Z	20261109.8	6a8c4edad7	423.41
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-10T07:13:24Z	20261109.10	c04df89137	420.02
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-10T17:54:54Z	20261110.3	9511d6b79f	429.07
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-11T03:56:16Z	20261110.19	6ff88f961f	426.43
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-11T07:22:29Z	20261111.1	b44a866c6e	427.09
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-11T10:59:37Z	20261111.2	a71af254a5	421.99
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-11T15:39:21Z	20261111.8	e78a6e55b1	433.72
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-11T22:09:47Z	20261111.14	505fda7ba6	410.7
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-12T01:18:44Z	20261111.20	491df16a21	417.47
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-12T09:52:01Z	20261112.1	e0bc8a0abf	419.62
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-12T13:15:21Z	20261112.2	23729a1b2c	414.71
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-12T17:13:11Z	20261112.6	0566dda87a	421.89
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-13T02:58:31Z	20261112.15	a70145800f	417.17
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-13T06:59:27Z	20261113.1	a5ea4c63c5	422.52
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-13T12:01:18Z	20261113.2	8ac60f59b9	412.94
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-13T17:24:03Z	20261113.4	a6f96e58c1	425.51
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-13T21:34:43Z	20261113.5	0670977ac1	406.3
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-14T01:01:18Z	20261113.6	d68a109cf9	414.36
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-14T05:41:52Z	20261113.7	ca14deab2f	439.84
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-14T06:38:40Z	20261114.1	87c412743a	416.48
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-14T11:10:55Z	20261114.3	57052d553f	412.89
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-14T16:30:14Z	20261114.4	719b32ddde	414.72
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-14T21:05:20Z	20261114.5	b34b563be9	407.93
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-15T02:57:19Z	20261114.6	2b5ea9af29	415
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-15T18:19:47Z	20261115.1	cfb1959b7b	412.55
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-15T22:13:46Z	20261115.3	6ea4d83990	411.67
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-16T00:58:54Z	20261115.4	a33eebbe8e	411.84
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-16T11:43:12Z	20261116.1	2965bc0519	395.56
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-16T15:42:12Z	20261116.5	0e2deed25f	407.36
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-16T20:01:28Z	20261116.18	f19a95b836	409.51
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-17T05:45:15Z	20261116.30	df51a9fe18	164.55
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-17T10:17:17Z	20261117.2	00236714c2	164.53
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-17T16:07:03Z	20261117.4	ad132e1436	167.8
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-17T22:43:08Z	20261117.9	639a4ba4a2	162.15
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-18T04:18:57Z	20261117.12	2db0a1f6e0	163.87
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-18T10:28:34Z	20261118.1	ef02271b1c	161.74
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-18T14:51:38Z	20261118.2	ee6cc771c0	164.95
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-18T18:18:05Z	20261118.3	9ae326e4cc	163.41
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-18T23:25:26Z	20261118.4	19736f5981	162.97
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-19T03:07:42Z	20261118.7	e94455b38f	176.17
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-19T03:52:04Z	20261119.2	db341b0b46	161.49
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-19T11:39:52Z	20261119.3	ca40a18f4a	169.8
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-19T19:12:28Z	20261119.5	ab27f20941	169.22
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-19T23:08:41Z	20261119.7	7600547725	167.47
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-20T05:17:09Z	20261119.11	8867da578c	161.98
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-20T08:36:24Z	20261120.1	cfe5c107e2	161.73
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-20T13:57:10Z	20261120.4	b8c2333bf4	165.77
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-20T21:45:20Z	20261120.8	1078913f56	164.25
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-21T04:37:00Z	20261120.11	89a5e56090	161.24
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-22T16:57:57Z	20261122.1	4db00fdb1b	163.96
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-22T21:43:09Z	20261122.2	3a35e8de5b	164.69
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-22T22:00:22Z	20261122.5	bdd9b750b7	162.79
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-22T22:00:22Z	20261122.3	bdd9b750b7	161.36
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-23T09:14:13Z	20261123.1	eea42a50eb	161.46
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-23T13:10:12Z	20261123.2	28790b2504	162.28
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-24T01:46:52Z	20261123.6	4a721429a3	162.32
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-24T07:57:58Z	20261124.1	dc0a96d65f	163.8
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-24T09:34:28Z	20261124.2	a9ffa6f8b3	163.4
+x64 ubuntu CompilationMode=wasm,R2RType=r2r_composite,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-24T16:24:40Z	20261124.3	84ac5e6bf7	163.12
+x64 ubuntu CompilationMode=wasm,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-09T15:25:11Z	20261109.6	8c89317783	3329.7
+x64 ubuntu CompilationMode=wasm,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-09T19:39:52Z	20261109.7	e2add8b9a7	3284
+x64 ubuntu CompilationMode=wasm,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-10T00:37:13Z	20261109.8	6a8c4edad7	3341.9
+x64 ubuntu CompilationMode=wasm,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-10T07:13:24Z	20261109.10	c04df89137	3289.4
+x64 ubuntu CompilationMode=wasm,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-10T14:04:39Z	20261110.2	a6ecc0e80a	3362.8
+x64 ubuntu CompilationMode=wasm,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-10T17:54:54Z	20261110.3	9511d6b79f	3343.4
+x64 ubuntu CompilationMode=wasm,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-11T03:56:16Z	20261110.19	6ff88f961f	3365.1
+x64 ubuntu CompilationMode=wasm,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-11T07:22:29Z	20261111.1	b44a866c6e	3679.7
+x64 ubuntu CompilationMode=wasm,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-11T10:59:37Z	20261111.2	a71af254a5	3413.2
+x64 ubuntu CompilationMode=wasm,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-11T15:39:21Z	20261111.8	e78a6e55b1	3293.1
+x64 ubuntu CompilationMode=wasm,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-11T22:09:47Z	20261111.14	505fda7ba6	3326.1
+x64 ubuntu CompilationMode=wasm,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-12T01:18:44Z	20261111.20	491df16a21	3275.9
+x64 ubuntu CompilationMode=wasm,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-12T09:52:01Z	20261112.1	e0bc8a0abf	3373.8
+x64 ubuntu CompilationMode=wasm,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-12T13:15:21Z	20261112.2	23729a1b2c	3297.2
+x64 ubuntu CompilationMode=wasm,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-12T17:13:11Z	20261112.6	0566dda87a	3312.3
+x64 ubuntu CompilationMode=wasm,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-13T02:58:31Z	20261112.15	a70145800f	3376.6
+x64 ubuntu CompilationMode=wasm,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-13T06:59:27Z	20261113.1	a5ea4c63c5	3331.3
+x64 ubuntu CompilationMode=wasm,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-13T12:01:18Z	20261113.2	8ac60f59b9	3266.6
+x64 ubuntu CompilationMode=wasm,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-13T17:24:03Z	20261113.4	a6f96e58c1	3377.4
+x64 ubuntu CompilationMode=wasm,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-13T21:34:43Z	20261113.5	0670977ac1	3352.6
+x64 ubuntu CompilationMode=wasm,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-14T01:01:18Z	20261113.6	d68a109cf9	3402.1
+x64 ubuntu CompilationMode=wasm,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-14T05:41:52Z	20261113.7	ca14deab2f	3340.1
+x64 ubuntu CompilationMode=wasm,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-14T06:38:40Z	20261114.1	87c412743a	3329.9
+x64 ubuntu CompilationMode=wasm,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-14T11:10:55Z	20261114.3	57052d553f	3349.8
+x64 ubuntu CompilationMode=wasm,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-14T16:30:14Z	20261114.4	719b32ddde	3309.6
+x64 ubuntu CompilationMode=wasm,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-14T21:05:20Z	20261114.5	b34b563be9	3343
+x64 ubuntu CompilationMode=wasm,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-15T02:57:19Z	20261114.6	2b5ea9af29	3339.7
+x64 ubuntu CompilationMode=wasm,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-15T18:19:47Z	20261115.1	cfb1959b7b	3426.9
+x64 ubuntu CompilationMode=wasm,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-15T22:13:46Z	20261115.3	6ea4d83990	3291.3
+x64 ubuntu CompilationMode=wasm,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-16T00:58:54Z	20261115.4	a33eebbe8e	3299.2
+x64 ubuntu CompilationMode=wasm,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-16T11:43:12Z	20261116.1	2965bc0519	3291.4
+x64 ubuntu CompilationMode=wasm,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-16T11:43:12Z	20261116.13	2965bc0519	3272.7
+x64 ubuntu CompilationMode=wasm,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-16T15:42:12Z	20261116.5	0e2deed25f	3370.2
+x64 ubuntu CompilationMode=wasm,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-16T20:01:28Z	20261116.18	f19a95b836	3276.3
+x64 ubuntu CompilationMode=wasm,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-17T05:45:15Z	20261116.30	df51a9fe18	8083.3
+x64 ubuntu CompilationMode=wasm,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-17T10:17:17Z	20261117.2	00236714c2	8286.2
+x64 ubuntu CompilationMode=wasm,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-17T16:07:03Z	20261117.4	ad132e1436	8190.4
+x64 ubuntu CompilationMode=wasm,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-17T22:43:08Z	20261117.9	639a4ba4a2	8146
+x64 ubuntu CompilationMode=wasm,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-18T04:18:57Z	20261117.12	2db0a1f6e0	8133
+x64 ubuntu CompilationMode=wasm,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-18T10:28:34Z	20261118.1	ef02271b1c	8023.9
+x64 ubuntu CompilationMode=wasm,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-18T14:51:38Z	20261118.2	ee6cc771c0	8037.8
+x64 ubuntu CompilationMode=wasm,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-18T18:18:05Z	20261118.3	9ae326e4cc	8091.1
+x64 ubuntu CompilationMode=wasm,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-18T23:25:26Z	20261118.4	19736f5981	11435
+x64 ubuntu CompilationMode=wasm,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-19T03:07:42Z	20261118.7	e94455b38f	8222.5
+x64 ubuntu CompilationMode=wasm,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-19T03:52:04Z	20261119.2	db341b0b46	8207.8
+x64 ubuntu CompilationMode=wasm,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-19T11:39:52Z	20261119.3	ca40a18f4a	8023.9
+x64 ubuntu CompilationMode=wasm,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-19T19:12:28Z	20261119.5	ab27f20941	8147.2
+x64 ubuntu CompilationMode=wasm,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-19T23:08:41Z	20261119.7	7600547725	8239.9
+x64 ubuntu CompilationMode=wasm,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-20T05:17:09Z	20261119.11	8867da578c	8135.7
+x64 ubuntu CompilationMode=wasm,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-20T08:36:24Z	20261120.1	cfe5c107e2	7964.8
+x64 ubuntu CompilationMode=wasm,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-20T13:57:10Z	20261120.4	b8c2333bf4	8038.5
+x64 ubuntu CompilationMode=wasm,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-20T21:45:20Z	20261120.8	1078913f56	9103.9
+x64 ubuntu CompilationMode=wasm,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-21T04:37:00Z	20261120.11	89a5e56090	8061.4
+x64 ubuntu CompilationMode=wasm,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-21T08:26:46Z	20261121.1	257af3fd24	8216.7
+x64 ubuntu CompilationMode=wasm,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-21T15:32:40Z	20261121.3	d7a6547f2a	8580.8
+x64 ubuntu CompilationMode=wasm,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-22T16:57:57Z	20261122.1	4db00fdb1b	8748.1
+x64 ubuntu CompilationMode=wasm,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-22T21:43:09Z	20261122.2	3a35e8de5b	8272.9
+x64 ubuntu CompilationMode=wasm,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-22T22:00:22Z	20261122.3	bdd9b750b7	7764.9
+x64 ubuntu CompilationMode=wasm,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-22T22:00:22Z	20261122.5	bdd9b750b7	8258.1
+x64 ubuntu CompilationMode=wasm,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-23T09:14:13Z	20261123.1	eea42a50eb	8138.8
+x64 ubuntu CompilationMode=wasm,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-23T13:10:12Z	20261123.2	28790b2504	8061.5
+x64 ubuntu CompilationMode=wasm,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-24T01:46:52Z	20261123.6	4a721429a3	9212.1
+x64 ubuntu CompilationMode=wasm,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-24T07:57:58Z	20261124.1	dc0a96d65f	8392.4
+x64 ubuntu CompilationMode=wasm,RunKind=micro,RuntimeType=coreclr	System.Tests.Perf_Environment.SetEnvironmentVariable	2026-11-24T09:34:28Z	20261124.2	a9ffa6f8b3	8325

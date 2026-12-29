@@ -1,8 +1,8 @@
 {
   "name": "dotnet-performance",
   "category": "dotnet",
-  "version": "0.1.0",
-  "description": "Performance benchmarking and micro-benchmark skills for .NET",
+  "version": "0.2.0",
+  "description": "Performance benchmarking and micro-benchmark skills for .NET, with an agent-driven ADX visualization canvas",
   "author": {
     "name": "lewing"
   },
@@ -17,9 +17,17 @@
   ],
   "skills": [
     "./skills/perf-autofiler-triage",
-    "./skills/wasm-binary-analysis"
+    "./skills/perf-lab-probe",
+    "./skills/performance-benchmark",
+    "./skills/runtime-performance",
+    "./skills/wasm-binary-analysis",
+    "./skills/wasm-r2r-local-repro",
+    "./skills/wasm-size"
   ],
   "agents": [
     "./agents/WasmPerfInvestigator.agent.md"
+  ],
+  "extensions": [
+    "./extensions"
   ]
 }

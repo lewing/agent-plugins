@@ -9,16 +9,19 @@ Applies when the issue's lane is native CoreCLR (`perf-issue-parse.py` prints `p
 | `Windows.Server.Arm64.Perf` | arm64 | `Windows 10.0.22621` | tiered |
 | `Ubuntu.2204.Arm64.Perf` | arm64 | `ubuntu 22.04` | tiered |
 | `AzureLinux.3.Cobalt.Arm64.Perf` | arm64 | `azurelinux 3.0` | tiered; + runtimeasync; + `R2RType:r2r_interpreter` |
-| `osx.26.arm64.m4.perf` | arm64 | `Mac OS X` | tiered |
+| `osx.26.arm64.m4.perf` (M4) | arm64 | `Mac OS X 10.21` | tiered |
 
 Run KQL 4 (or the inventory in [kql-templates.md](../kql-templates.md) §Facts) for the current list. Notes:
 - **Native lanes number builds independently.** The same commit has different `BuildName`s per lane, so join lanes on `BuildGitHash`.
-- **Native issues are small (one to a few tests) and split by lane.** Related tests from the same step are in sibling issues: `gh search issues --repo dotnet/perf-autofiling-issues <full compare sha>` lists them (#78368's step had arm64 improvement issues #78550/#78554 for the same Reflection path). Use KQL 3 for the suite-wide view.
+- **Native issues are small (one to a few tests) and split by lane.** Related tests from the same step are in sibling issues: `gh search issues --repo dotnet/perf-autofiling-issues <full compare sha>` lists them (#78368's step had arm64 improvement issues #78550/#78554 for the same Reflection path; for #83086 it found the trade-off twin #83039 and its duplicates #82745/#82362). Use KQL 3 for the suite-wide view.
+- **The issue's `Os` isn't the lab's `OsName`.** `MacOSX1021` is `Mac OS X 10.21`, `Windows1022631` is `Windows 10.0.22631` (arm64: `10.0.22621`), `Ubuntu2204` is `ubuntu 22.04`, `AzureLinux3` is `azurelinux 3.0`. Use `--lane-kql`, which maps them; it warns on an OS it doesn't know.
+- **All native tiered lanes share one config bag**, so the arch and OS must be part of every lane key (KQL 11 groups by arch, OS and queue).
+- **Queues go down for days.** Check builds per day (`lab-steps.py --outages`) before reading a range: an outage brackets the step by its ends (#83086: 141 commits, Oct 29 → Nov 4).
 - Work items: `<arch>.micro.<tfm>.Partition<N>` (e.g. `x64.micro.net11.0.Partition5`). A test lives in one partition, so one machine per run; check whether the step coincides with a machine change (KQL 1's `OsMachineName`).
 
 ## Confounders to check first (Step 3)
 
-1. **Perf-repo hash** (all lanes): a dotnet/performance change across the step.
+1. **Perf-repo hash** (all lanes): a dotnet/performance change across the step. `lab-steps.py` flags it per step group. Signature: every lane steps at its *own* first build on the new perf commit, whatever runtime commit that is, so the lanes' runtime commit pairs differ. #83089: dotnet/performance#5349 (`RecommendedConfig`: `WithJitTieringMode(JitTieringMode.Force)` + `WithWarmupCount(0)` instead of one warmup) at `262db80399`. Long-running tests (≥100 ms) that had been measured in Tier-0/OSR code got 12–91% faster on every 64-bit lane. Tests below 100 ms didn't move. x86 Windows was flat (no OSR on x86, plausibly). On Mac, `SciMark2 SOR` got *slower* (+14%, #83044/#82750) and is bimodal under the new config.
 2. **Partial builds:** a build with fewer partitions than its neighbours (KQL 1) may lack the test or be an outlier run.
 3. **Machine / OS image:** a step shared by every test on one queue at one date, with no matching commit, is lab state (image update, firmware, a machine pool change).
 4. **Static PGO data and other dependency bumps:** `eng/Version.Details.xml` updates (e.g. the optimization/PGO data packages) change tier-1 code for many methods at once, in both directions. `commit-range-suspects.py` lists dependency commits.
@@ -28,11 +31,14 @@ Run KQL 4 (or the inventory in [kql-templates.md](../kql-templates.md) §Facts) 
    - **runtimeasync / r2r_interpreter lanes:** experiments. If only they move, the change is in that feature's path.
    - **Every lane, every arch:** CoreLib/library code, GC, or the harness.
 
+6. **The lab's TFM switch (Oct 29 → Nov 4, 2026):** work items moved from `<arch>.micro.net11.0` to `net12.0`, with BenchmarkDotNet nightly662 and perf-repo bumps (`8588cdaa → 30b305fe → 387a666f`). It hit every native lane inside the #83086 outage, so treat a move across that window as confounded until a sibling lane or KQL 3 rules it out.
+
 ## Native-specific shapes
 
 - **Alignment / layout flip:** a small step (often ±5–15%) on one OS/arch, with no plausible commit, or a commit that only changes code size near the hot loop; the test's history is bimodal (KQL 10: high CV, many level switches on that lane, quiet siblings). Usually not actionable; JIT loop alignment (`DOTNET_JitAlignLoops`) and method placement decide it.
 - **Tiering / PGO:** a benchmark that is suddenly slow by a large factor may be stuck in tier-0 or OSR code, or have lost a PGO-driven devirtualization. Check with `DOTNET_TieredPGO=0` / `DOTNET_TieredCompilation=0` A/B runs and the JIT disasm of the hot method at tier-1.
 - **Proportional across many tests on all archs:** library or runtime change (allocation, GC, a hot CoreLib helper).
+- **Scales with allocation rate:** the MemoryDiagnoser `Allocated` counter is in Kusto. Bin the suite by bytes per ns (KQL 12): an allocator or allocation-helper change moves the high-allocation bands and leaves `0 none` at 1.000. #83086's Mac-only gain did exactly that (dotnet/runtime#136626, inline TLS for the Apple allocation helpers).
 
 ## BDN overhead artifact natively
 
@@ -44,6 +50,12 @@ The same harness artifact exists: BDN subtracts the cost of an empty `[NoInlinin
 - **Local A/B:** the dotnet/performance microbenchmarks against two `corerun` builds (the `runtime-performance` or `performance-benchmark` skill: `--coreRun base/corerun diff/corerun --filter '<test>'`). Run on the lane's arch and OS; a different CPU can hide an alignment effect.
 - **Alignment check:** run the A/B with `DOTNET_JitAlignLoops=0` (and/or a different `DOTNET_JitAlignPaddingLimit`). If the delta disappears or flips, report it as an alignment effect.
 - **Lab:** `perf-lab-probe` (internal), trimmed to the lane, when local hardware differs or the effect is placement-dependent.
+
+Local A/B traps (#83086, macOS):
+- **One `--corerun` per invocation.** BDN given `--corerun a b c` builds the toolchains in parallel and can hit a file-lock race in the weaver. Run one corerun per BDN invocation and alternate them.
+- **Antivirus rescans every Core_Root copy** BDN makes (Defender on Windows, XProtect/EDR on macOS), which stalls the first iterations. Warm up, exclude the artifacts directory if policy allows, and discard the first run per side.
+- **Use net11 for disasm repros.** The dotnet/runtime repo SDK can't target net12 for a standalone `DOTNET_JitDisasm` app yet; build it for net11 and run it on the built runtime (`corerun` or `DOTNET_ROOT`).
+- **Match the lab's perf repo.** Check out dotnet/performance at the run's `RunPerfRepoHash` on both sides.
 - Wasm-only tools (`wasm-r2r-local-repro`, `wasm-binary-analysis`, `wasm-jit-codegen-diff`) don't apply.
 
 ## Worked example: #78368 (Windows x64, one test)

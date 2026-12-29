@@ -1,0 +1,202 @@
+{
+ "number": 83138,
+ "title": "[Perf] Linux/x64: 39 Improvements on 11/17/2026 10:43:08 PM +00:00",
+ "url": "https://github.com/dotnet/perf-autofiling-issues/issues/83138",
+ "data": {
+  "RunType": {
+   "Repo": "dotnetruntime",
+   "Branch": "refs/heads/main",
+   "Arch": "x64",
+   "Os": "Ubuntu2204",
+   "Queue": "ViperUbuntu",
+   "Frequency": "Weekly",
+   "CoreClr": false,
+   "Mono": false,
+   "Wasm": true,
+   "Maui": false,
+   "Configs": [
+    "CompilationMode:wasm",
+    "R2RType:r2r_composite",
+    "RunKind:micro",
+    "RuntimeType:coreclr"
+   ],
+   "RunName": ""
+  },
+  "RegressionDate": "2026-11-17T22:43:08",
+  "IsRegression": false
+ },
+ "regression_date": "2026-11-17T22:43:08",
+ "created_at": "2026-11-24T11:13:03Z",
+ "step_age_days": 7.0,
+ "report_warning": "the lab step ran 7.0 days ago (the issue was filed 6.5 days after it): its BDN reports (Helix keeps ~5-7 days) are probably gone or about to expire. Try fetch-bdn-reports.py right now; if it gets 403/404, use the KQL fallback (SKILL.md Step 4).",
+ "configs": [
+  "CompilationMode:wasm",
+  "R2RType:r2r_composite",
+  "RunKind:micro",
+  "RuntimeType:coreclr"
+ ],
+ "lane": {
+  "profile": "coreclr-wasm",
+  "arch": "x64",
+  "os_family": "ubuntu",
+  "os": "Ubuntu2204",
+  "queue_label": "ViperUbuntu",
+  "configs": {
+   "CompilationMode": "wasm",
+   "R2RType": "r2r_composite",
+   "RunKind": "micro",
+   "RuntimeType": "coreclr"
+  },
+  "kql": "| where BuildArchitecture =~ 'x64' and OsName startswith 'ubuntu'\n| where array_length(bag_keys(RunConfigurations)) == 4\n    and tolower(tostring(RunConfigurations['CompilationMode'])) == 'wasm'\n    and tolower(tostring(RunConfigurations['R2RType'])) == 'r2r_composite'\n    and tolower(tostring(RunConfigurations['RunKind'])) == 'micro'\n    and tolower(tostring(RunConfigurations['RuntimeType'])) == 'coreclr'"
+ },
+ "queue": "Ubuntu.2204.Amd64.Viper.Perf",
+ "ranges": [
+  {
+   "baseline": "00236714c28b30ae2522b348d11315e509cf4425",
+   "compare": "2db0a1f6e0b69e45096b0447b183f1f16816b779"
+  }
+ ],
+ "benchmark_count": 39,
+ "shape": {
+  "regressions": 0,
+  "improvements": 39,
+  "tiers": {
+   "gt10x": 0,
+   "1.5-10x": 0,
+   "1.1-1.5x": 0,
+   "lt1.1x": 0
+  },
+  "by_size_band": [],
+  "top_namespaces": [],
+  "improvement_tiers": {
+   "gt10x": 0,
+   "1.5-10x": 4,
+   "1.1-1.5x": 27,
+   "lt1.1x": 8
+  },
+  "improvement_by_size_band": [
+   {
+    "band_ns": "50-100",
+    "n": 1,
+    "median_delta_ns": -8.85,
+    "median_ratio": 0.89
+   },
+   {
+    "band_ns": "100-300",
+    "n": 3,
+    "median_delta_ns": -56.41,
+    "median_ratio": 0.76
+   },
+   {
+    "band_ns": "300-1000",
+    "n": 3,
+    "median_delta_ns": -322.94,
+    "median_ratio": 0.46
+   },
+   {
+    "band_ns": "1000-10000",
+    "n": 8,
+    "median_delta_ns": -730.0,
+    "median_ratio": 0.775
+   },
+   {
+    "band_ns": "10000-100000",
+    "n": 3,
+    "median_delta_ns": -4490.0,
+    "median_ratio": 0.71
+   },
+   {
+    "band_ns": ">=100000",
+    "n": 21,
+    "median_delta_ns": -116880.0,
+    "median_ratio": 0.82
+   }
+  ],
+  "improvement_top_namespaces": [
+   [
+    "System.Text.Json.Tests",
+    10
+   ],
+   [
+    "System.Collections",
+    8
+   ],
+   [
+    "PerfLabTests",
+    4
+   ],
+   [
+    "System.Collections.Tests",
+    3
+   ],
+   [
+    "Benchstone.MDBenchI",
+    2
+   ],
+   [
+    "Benchstone.BenchI",
+    2
+   ],
+   [
+    "System.Text.Tests",
+    1
+   ],
+   [
+    "System.Linq.Tests",
+    1
+   ],
+   [
+    "PerfLabTests.CastingPerf2",
+    1
+   ],
+   [
+    "System.IO.Tests",
+    1
+   ]
+  ]
+ },
+ "benchmarks": [
+  {
+   "name": "System.Text.Tests.Perf_StringBuilder.Append_Char_Capacity(length: 100)",
+   "class": "System.Text.Tests.Perf_StringBuilder",
+   "kind": "improvement",
+   "counter": "Duration of single invocation",
+   "baseline_ns": 981.78,
+   "test_ns": 254.75,
+   "ratio": 0.26,
+   "delta_ns": -727.03,
+   "history_url": "https://pvscmdupload.z22.web.core.windows.net/reports/allTestHistory/refs/heads/main_x64_ubuntu%2022.04_CompilationMode=wasm_R2RType=r2r_composite_RunKind=micro_RuntimeType=coreclr/ViperUbuntu/System.Text.Tests.Perf_StringBuilder.Append_Char_Capacity%28length%3A%20100%29.html?counter=Duration%20of%20single%20invocation",
+   "baseline": "00236714c28b30ae2522b348d11315e509cf4425",
+   "compare": "2db0a1f6e0b69e45096b0447b183f1f16816b779",
+   "source": "body"
+  },
+  {
+   "name": "System.Collections.TryGetValueTrue<Int32, Int32>.ConcurrentDictionary(Size: 512)",
+   "class": "System.Collections.TryGetValueTrue<Int32, Int32>",
+   "kind": "improvement",
+   "counter": "Duration of single invocation",
+   "baseline_ns": 8880.0,
+   "test_ns": 3620.0,
+   "ratio": 0.41,
+   "delta_ns": -5260.0,
+   "history_url": "https://pvscmdupload.z22.web.core.windows.net/reports/allTestHistory/refs/heads/main_x64_ubuntu%2022.04_CompilationMode=wasm_R2RType=r2r_composite_RunKind=micro_RuntimeType=coreclr/ViperUbuntu/System.Collections.TryGetValueTrue%28Int32%2C%20Int32%29.ConcurrentDictionary%28Size%3A%20512%29.html?counter=Duration%20of%20single%20invocation",
+   "baseline": "00236714c28b30ae2522b348d11315e509cf4425",
+   "compare": "2db0a1f6e0b69e45096b0447b183f1f16816b779",
+   "source": "body"
+  },
+  {
+   "name": "Benchstone.BenchF.Adams.Test",
+   "class": "Benchstone.BenchF.Adams",
+   "kind": "improvement",
+   "counter": "Duration of single invocation",
+   "baseline_ns": 493.22,
+   "test_ns": 465.54,
+   "ratio": 0.94,
+   "delta_ns": -27.68,
+   "history_url": "https://pvscmdupload.z22.web.core.windows.net/reports/allTestHistory/refs/heads/main_x64_ubuntu%2022.04_CompilationMode=wasm_R2RType=r2r_composite_RunKind=micro_RuntimeType=coreclr/ViperUbuntu/Benchstone.BenchF.Adams.Test.html?counter=Duration%20of%20single%20invocation",
+   "baseline": "00236714c28b30ae2522b348d11315e509cf4425",
+   "compare": "2db0a1f6e0b69e45096b0447b183f1f16816b779",
+   "source": "comment[0]"
+  }
+ ]
+}

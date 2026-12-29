@@ -1,6 +1,6 @@
 # lewing/agent-plugins
 
-![plugins](https://img.shields.io/badge/plugins-7-blue) ![skills](https://img.shields.io/badge/skills-13-green) ![agents](https://img.shields.io/badge/agents-4-purple) ![MCP servers](https://img.shields.io/badge/MCP_servers-4-yellow) ![LSP servers](https://img.shields.io/badge/LSP_servers-1-orange)
+![plugins](https://img.shields.io/badge/plugins-7-blue) ![skills](https://img.shields.io/badge/skills-18-green) ![agents](https://img.shields.io/badge/agents-4-purple) ![MCP servers](https://img.shields.io/badge/MCP_servers-4-yellow) ![LSP servers](https://img.shields.io/badge/LSP_servers-1-orange)
 
 ![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-compatible-black?logo=github) ![Claude Code](https://img.shields.io/badge/Claude_Code-compatible-cc785c?logo=anthropic)
 
@@ -95,12 +95,17 @@ Skills for .NET engineering infrastructure: CI/CD analysis, VMR codeflow, and bu
 
 ### [dotnet-performance](plugins/dotnet-performance/)
 
-Performance benchmarking and micro-benchmark skills for .NET
+Performance benchmarking and micro-benchmark skills for .NET, with an agent-driven ADX visualization canvas
 
 | Skill | References |
 |-------|------------|
-| [perf-autofiler-triage](plugins/dotnet-performance/skills/perf-autofiler-triage/SKILL.md) | [case-studies](plugins/dotnet-performance/skills/perf-autofiler-triage/references/case-studies.md), [kql-templates](plugins/dotnet-performance/skills/perf-autofiler-triage/references/kql-templates.md), [legacy-mono-wasm](plugins/dotnet-performance/skills/perf-autofiler-triage/references/legacy-mono-wasm.md) |
+| [perf-autofiler-triage](plugins/dotnet-performance/skills/perf-autofiler-triage/SKILL.md) | [artifacts](plugins/dotnet-performance/skills/perf-autofiler-triage/references/artifacts.md), [case-studies](plugins/dotnet-performance/skills/perf-autofiler-triage/references/case-studies.md), [kql-templates](plugins/dotnet-performance/skills/perf-autofiler-triage/references/kql-templates.md), [legacy-mono-wasm](plugins/dotnet-performance/skills/perf-autofiler-triage/references/legacy-mono-wasm.md) |
+| [perf-lab-probe](plugins/dotnet-performance/skills/perf-lab-probe/SKILL.md) | [probe-recipes](plugins/dotnet-performance/skills/perf-lab-probe/references/probe-recipes.md) |
+| [performance-benchmark](plugins/dotnet-performance/skills/performance-benchmark/SKILL.md) |  |
+| [runtime-performance](plugins/dotnet-performance/skills/runtime-performance/SKILL.md) |  |
 | [wasm-binary-analysis](plugins/dotnet-performance/skills/wasm-binary-analysis/SKILL.md) |  |
+| [wasm-r2r-local-repro](plugins/dotnet-performance/skills/wasm-r2r-local-repro/SKILL.md) | [lab-faithful-setups](plugins/dotnet-performance/skills/wasm-r2r-local-repro/references/lab-faithful-setups.md) |
+| [wasm-size](plugins/dotnet-performance/skills/wasm-size/SKILL.md) |  |
 
 **Agents:** [WasmPerfInvestigator.agent](plugins/dotnet-performance/agents/WasmPerfInvestigator.agent.md)
 

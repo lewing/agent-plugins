@@ -1,0 +1,4 @@
+0:ext
+1:GetCookieForManagedMethod(MethodDesc*)
+2:InvokeManagedMethod(MethodDesc*)
+3:CLRException::~CLRException()_14988

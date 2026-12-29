@@ -8,14 +8,21 @@ on a wasm lane (#82841, `20261113.4` → `20261113.5`) and a native one (#78368,
 **`<LANE FILTER>`** selects one lane. Paste the output of `perf-issue-parse.py <N> --lane-kql`:
 
 ```kusto
-| where BuildArchitecture =~ 'x64' and OsName startswith 'windows'
+| where BuildArchitecture =~ 'x64' and OsName startswith 'Windows'
+| where BuildRepo == 'dotnet/runtime' and BuildBranch == 'refs/heads/main'
+| where RunQueue =~ 'Windows.11.Amd64.Viper.Perf'
 | where array_length(bag_keys(RunConfigurations)) == 2
-    and tolower(tostring(RunConfigurations['CompilationMode'])) == 'tiered'
-    and tolower(tostring(RunConfigurations['RunKind'])) == 'micro'
+| extend IssueRunConfigurations = parse_json(tolower(tostring(RunConfigurations)))
+| where tostring(IssueRunConfigurations['compilationmode']) == 'tiered'
+    and tostring(IssueRunConfigurations['runkind']) == 'micro'
+| project-away IssueRunConfigurations
 ```
 
-The exact key count matters: an `ExperimentName` lane (e.g. `runtimeasync`) or an `R2RType` lane (`r2r_interpreter`) shares
+The filter compares config keys and values without case. The exact key count matters: an `ExperimentName` lane (e.g. `runtimeasync`) or an `R2RType` lane (`r2r_interpreter`) shares
 the queue and arch with plain tiered, and a filter on `CompilationMode` alone mixes them.
+When the Run Information `Queue` row has a full lab queue name, the filter matches it to avoid mixing device or machine pools with identical configs. Legacy labels such as `ViperWindows` aren't used as `RunQueue` values. Keep the OS family filter rather than an exact OS version: the host OS can change within a queue.
+
+For templates that intentionally compare multiple lanes, substitute `<BUILD REPO>` and `<BUILD BRANCH>` from `lane.repo` and `lane.branch` in the parser JSON, not the full lane filter. For example, SDK 11.0 issues use `dotnet/sdk` and `11.0`; runtime main issues use `dotnet/runtime` and `refs/heads/main`. Probe branches are selected separately.
 
 ## Facts that matter
 
@@ -23,10 +30,10 @@ the queue and arch with plain tiered, and a filter on `CompilationMode` alone mi
 |---|---|
 | `BuildName` | Lab build id, e.g. `20261113.5`. Wasm lanes of one runtime build share it, but **native lanes don't** (the same commit is `20260821.4` on one lane and `.5` on another). Within one lane it identifies a run; across lanes, join on `BuildGitHash`. |
 | `BuildTimeStamp` | Commit time of the built commit, **not** when it ran. The issue's `RegressionDate` is the compare build's `BuildTimeStamp`. It is not the culprit commit. |
-| `BuildGitHash` | Runtime commit that was built. |
+| `BuildGitHash` | Commit that was built in `BuildRepo`. |
 | `RunPerfRepoHash` | dotnet/performance commit used. **If it changes across the step, suspect the harness first.** |
 | `BuildArchitecture`, `OsName`, `RunQueue` | Lane hardware/OS (`x64`/`arm64`/`x86`; `ubuntu 22.04`, `Windows 10.0.22631`, `azurelinux 3.0`, `Mac OS X ...`). |
-| `RunConfigurations` | The lane's config bag, e.g. `{"CompilationMode":"Tiered","RunKind":"micro"}`, `{..., "ExperimentName":"runtimeasync"}`, `{"CompilationMode":"wasm", "RuntimeType":"coreclr", "R2RType":"r2r_composite", ...}`. Values' case varies. The `RunConfigurations*` columns mirror some keys. |
+| `RunConfigurations` | The lane's config bag, e.g. `{"CompilationMode":"Tiered","RunKind":"micro"}`, `{..., "ExperimentName":"runtimeasync"}`, `{"CompilationMode":"wasm", "RuntimeType":"coreclr", "R2RType":"r2r_composite", ...}`. Keys and values can differ in casing from the issue. The `RunConfigurations*` columns mirror some keys. |
 | `RunConfigurationsJsEngine` | Often empty for wasm. Get the V8 version from `eng/testing/BrowserVersions.props` at the commit instead (wasm profile). |
 | `RunCorrelationId` | **Helix job id** for the run. Use it to download BDN reports. |
 | `RunWorkItemName` | Partition = Helix work item: `x64.micro.net11.0.Partition5`, `arm64.micro...`, `wasm.x64.micro.net12.0.Partition12`. Each partition runs on its own machine (and, for wasm, is its own app/composite). A test lives in one partition. |
@@ -36,9 +43,11 @@ the queue and arch with plain tiered, and a filter on `CompilationMode` alone mi
 | `TestCounterResults` | Raw per-iteration samples. |
 | `RunHidden == false` | Excludes hidden runs. |
 
+**Always bound `BuildTimeStamp`.** `Measurements` is huge and partitioned by time; a query filtered only on `BuildName` (or `BuildGitHash`) scans everything and can hang for minutes (one took more than 90 s and was cancelled). Every template below has a `BuildTimeStamp between (...)` clause; keep it, about ±1 day around the builds you name. KQL 1 gives each build's `BuildTimeStamp`.
+
 KQL gotcha: `has` matches whole terms only. `TestName has 'FirstSpan'` misses `FirstSpanTenSegments`. Use `contains` (or `has_cs` on a complete term) for substrings.
 
-Lane label for comparing lanes (KQL 4, 10):
+Lane label for comparing lanes (KQL 4, 10; KQL 11 builds a canonical one with sorted keys):
 
 ```kusto
 | extend Lane = strcat(BuildArchitecture, ' ', tostring(split(OsName, ' ')[0]), ' ', tostring(RunConfigurations))
@@ -51,7 +60,6 @@ Lists each build in the window with its commit, perf-repo hash, Helix job, and p
 ```kusto
 Measurements
 | where BuildTimeStamp between (datetime(<FROM>) .. datetime(<TO>))
-| where BuildRepo == 'dotnet/runtime' and BuildBranch == 'refs/heads/main'
 <LANE FILTER>
 | where RunHidden == false and TestCounterTopCounter == 1
 | summarize Tests=dcount(TestName), Partitions=dcount(RunWorkItemName), HelixJobs=make_set(RunCorrelationId, 4),
@@ -65,14 +73,15 @@ A build with fewer tests or partitions than its neighbours is a partial run. Don
 For a single test (native issues usually file one test each), add `| where TestName == '<FULL TEST NAME>'` and
 `V=round(avg(TestCounterResultAverage),2)` to the summarize: the step is the first build where the series moves and stays.
 A step between two consecutive lab builds narrows the range to the commits between their `Commit`s, often one or two.
+For a filed size counter, replace the top-counter predicate with the exact `TestCounterName` and `TestCounterMetricName == 'bytes'` so that byte counters stay separate from timings.
 
 ## 2. One test's series (what the ADX link shows)
 
 `perf-issue-parse.py --adx` decodes this exact query from the issue, with the lane's config. It's useful to see whether the move is a single step or a plateau that comes and goes. The function matches on config only, not arch/OS, so prefer KQL 1 with `<LANE FILTER>` and a `TestName` filter for a one-lane series.
 
 ```kusto
-GetHistoricalDataWithComparisons(test=@'<FULL TEST NAME>', after=datetime(<FROM>), repo='dotnet/runtime',
-    branch='refs/heads/main', config=dynamic({<the issue's Configs as 'Key':'value'>}))
+GetHistoricalDataWithComparisons(test=@'<FULL TEST NAME>', after=datetime(<FROM>), repo='<BUILD REPO>',
+    branch='<BUILD BRANCH>', config=dynamic({<the issue's Configs as 'Key':'value'>}))
 | where RunHidden == false
 | project BuildTimeStamp, BuildGitHash, V=TestCounterResultAverage, RunPerfRepoHash, OsMachineName
 | order by BuildTimeStamp asc
@@ -85,8 +94,9 @@ GetHistoricalDataWithComparisons(test=@'<FULL TEST NAME>', after=datetime(<FROM>
 ```kusto
 let before = '<LAST GOOD BuildName>';
 let after  = '<FIRST BAD BuildName>';
+let t0 = datetime(<BEFORE BuildTimeStamp>) - 1d; let t1 = datetime(<AFTER BuildTimeStamp>) + 1d;   // every query needs a BuildTimeStamp bound
 let q = (b:string) { Measurements
-  | where BuildName == b and BuildRepo == 'dotnet/runtime'
+  | where BuildTimeStamp between (t0 .. t1) and BuildName == b
   <LANE FILTER>
   | where RunHidden == false and TestCounterTopCounter == 1
   | summarize V=avg(TestCounterResultAverage) by TestName };
@@ -117,7 +127,8 @@ let before = '<BEFORE COMMIT SHA (10+ chars)>'; let after = '<AFTER COMMIT SHA>'
 let around = datetime(<COMPARE BuildTimeStamp>);   // bounds the scan; without it the query is very slow
 let q = (c:string) { Measurements
   | where BuildTimeStamp between ((around - 3d) .. (around + 1d))
-  | where BuildGitHash startswith c and BuildRepo == 'dotnet/runtime' and RunConfigurationsRunKind == '<micro>'
+  | where BuildGitHash startswith c and BuildRepo == '<BUILD REPO>' and BuildBranch == '<BUILD BRANCH>'
+      and RunConfigurationsRunKind =~ '<RUN KIND>'  // the issue's RunKind, e.g. micro
   | where RunHidden == false and TestCounterTopCounter == 1
   | extend Lane = strcat(BuildArchitecture, ' ', tostring(split(OsName, ' ')[0]), ' ', tostring(RunConfigurations))
   | summarize V=avg(TestCounterResultAverage) by Lane, TestName };
@@ -135,8 +146,9 @@ Each partition runs on a different machine (with its own composite, for wasm). I
 
 ```kusto
 let before = '<BuildName>'; let after = '<BuildName>';
+let t0 = datetime(<BEFORE BuildTimeStamp>) - 1d; let t1 = datetime(<AFTER BuildTimeStamp>) + 1d;   // every query needs a BuildTimeStamp bound
 let q = (b:string) { Measurements
-  | where BuildName == b and BuildRepo == 'dotnet/runtime'
+  | where BuildTimeStamp between (t0 .. t1) and BuildName == b
   <LANE FILTER>
   | where RunHidden == false and TestCounterTopCounter == 1
   | summarize V=avg(TestCounterResultAverage), Machine=take_any(OsMachineName), Job=take_any(RunCorrelationId)
@@ -157,8 +169,9 @@ q(before) | join kind=inner (q(after) | project TestName, RunWorkItemName, A=V, 
 Use this when a regression "returns" values to an older level, or when the series looks bimodal. Join four builds (A0→A1 is an earlier step, B0→B1 the reported one). Many tests with `LA*LB < 0` and `|LA+LB|` near 0 means the same state is toggling, not a new product change.
 
 ```kusto
+let t0 = datetime(<A0 BuildTimeStamp>) - 1d; let t1 = datetime(<B1 BuildTimeStamp>) + 1d;
 let q = (b:string) { Measurements
-  | where BuildName == b and BuildRepo == 'dotnet/runtime' and TestCounterTopCounter == 1
+  | where BuildTimeStamp between (t0 .. t1) and BuildName == b and TestCounterTopCounter == 1
   <LANE FILTER>
   | summarize V=avg(TestCounterResultAverage) by TestName };
 q('<A0>') | join kind=inner (q('<A1>') | project TestName, A1=V) on TestName
@@ -175,7 +188,8 @@ q('<A0>') | join kind=inner (q('<A1>') | project TestName, A1=V) on TestName
 
 ```kusto
 Measurements
-| where BuildName in ('<before>', '<after>') and BuildRepo == 'dotnet/runtime' and TestName == '<FULL TEST NAME>'
+| where BuildTimeStamp between (datetime(<before BuildTimeStamp>) - 1d .. datetime(<after BuildTimeStamp>) + 1d)
+| where BuildName in ('<before>', '<after>') and TestName == '<FULL TEST NAME>'
       and TestCounterTopCounter == 1
 <LANE FILTER>
 | project BuildName, RunWorkItemName, OsMachineName, Avg=TestCounterResultAverage, Samples=TestCounterResults
@@ -202,7 +216,8 @@ let min_builds = 2;   // per side; a partial build (missing partition) shouldn't
 let exclude_low = true;   // drop tests whose own overhead/op is ~0 (see below)
 let shift = ov_before - ov_after;
 Measurements
-| where (BuildName in (before) or BuildName in (after)) and BuildRepo == 'dotnet/runtime'
+| where BuildTimeStamp between (datetime(<B1 BuildTimeStamp>) - 1d .. datetime(<A3 BuildTimeStamp>) + 1d)
+| where BuildName in (before) or BuildName in (after)
 <LANE FILTER>
 | where RunHidden == false and TestCounterTopCounter == 1
 | where not(exclude_low and TestName in (low_overhead))
@@ -243,7 +258,8 @@ let start = datetime(<FROM, ~3 weeks back>); let stop = datetime(<TO>);
 let jump = 0.15;   // a level switch = consecutive builds differing by more than 15%
 Measurements
 | where BuildTimeStamp between (start .. stop)
-| where BuildRepo == 'dotnet/runtime' and BuildBranch == 'refs/heads/main' and RunConfigurationsRunKind == '<micro>'
+| where BuildRepo == '<BUILD REPO>' and BuildBranch == '<BUILD BRANCH>'
+    and RunConfigurationsRunKind =~ '<RUN KIND>'  // the issue's RunKind, e.g. micro
 | where RunHidden == false and TestCounterTopCounter == 1 and TestName in (tests)
 | extend Lane = strcat(BuildArchitecture, ' ', tostring(split(OsName, ' ')[0]), ' ', tostring(RunConfigurations))
 // optional: | where Lane has 'wasm'   (or restrict to the issue's arch)
@@ -258,3 +274,160 @@ Measurements
 ```
 
 Add `Series = make_list(round(V, 0))` to the summarize to see the levels themselves.
+
+## 11. Multi-test series on the issue's lane and its siblings (input for `lab-steps.py`)
+
+One row per test, lane and build: the input for `scripts/lab-steps.py` (multi-step attribution, SKILL.md Step 3b) and its `--table` view. `Lane` is a canonical label (arch, OS family, sorted `key=value` config), because `tostring(RunConfigurations)` orders the keys differently between runs. Start about 3–4 weeks before the baseline so each test's noise and earlier steps (for the mirror test) are visible, and end today so steps after the compare commit show up. Validated on #83135 (12 tests × 3 wasm lanes × 5 weeks ≈ 4,900 rows, about 4 s) and #83086 (108 tests × 11 native tiered lanes × 8 weeks ≈ 171,000 rows). Stay well under 500,000 rows: past that Kusto truncates, and `kusto-query.py` reports a partial result and exits 3.
+
+```kusto
+let tests = dynamic([<@'FULL TEST NAME', ...>]);   // perf-issue-parse.py JSON: [b.name for b in benchmarks]
+Measurements
+| where BuildTimeStamp between (datetime(<~4 weeks before baseline>) .. datetime(<today>))
+| where BuildRepo == '<BUILD REPO>' and BuildBranch == '<BUILD BRANCH>'
+//| where BuildArchitecture =~ '<arch>' and OsName startswith '<OsName prefix>'  // optional: first line of --lane-kql (the issue's arch/OS only)
+| where tolower(tostring(RunConfigurations['CompilationMode'])) == '<the issue's CompilationMode>'  // same family of lanes (tiered, wasm, ...)
+| where RunHidden == false and TestCounterTopCounter == 1 and TestName in (tests)
+| summarize V=avg(TestCounterResultAverage), Part=take_any(RunWorkItemName), PerfRepo=take_any(substring(RunPerfRepoHash,0,8)),
+            Cfg=take_any(RunConfigurations)
+         by TestName, Arch=tolower(BuildArchitecture), Os=tolower(tostring(split(OsName,' ')[0])), Queue=RunQueue,
+            BuildTimeStamp, BuildName, Commit=substring(BuildGitHash,0,10), CfgS=tostring(RunConfigurations)
+| mv-apply k = bag_keys(Cfg) to typeof(string) on (summarize Kv = make_list(strcat(k, '=', tolower(tostring(Cfg[k])))))
+| extend Lane = strcat(Arch, ' ', Os, ' ', strcat_array(array_sort_asc(Kv), ','))
+| project Lane, TestName, BuildTimeStamp, BuildName, Commit, V, Part, PerfRepo, Queue
+| order by Lane asc, TestName asc, BuildTimeStamp asc
+```
+
+Arch, OS and queue are grouping keys, not `take_any` values. Every native tiered lane (x64/arm64 × Linux/Windows/Mac) has the same `RunConfigurations` bag, so a summarize keyed only by the bag merges them and scrambles the `Lane` labels: in #83086 the Mac lane kept only ~6 builds per test. `lab-steps.py` appends `,queue=<RunQueue>` to a lane that has more than one queue.
+
+Run it with `kusto-query.py -f series.kql --format tsv --max-rows 50000 > series.tsv` (the default row cap is lower). Many tests can also hit Kusto's **size cap in bytes** (`E_QUERY_RESULT_SET_TOO_LARGE`) well before 500,000 rows: #83858's 1,678 tests × 5 lanes stopped at about 262,000 rows. kusto-query.py then exits 3 and suggests `--chunk-tests N`, which runs the query once per N tests of the `let tests` list and writes one combined TSV (`--chunk-tests 300 --max-rows 2000000`). Native lanes number builds independently, so `lab-steps.py` groups steps by commit time, not `BuildName`.
+
+## 12. Allocation-rate bands: does the change scale with allocation?
+
+BenchmarkDotNet's MemoryDiagnoser `Allocated` counter (bytes per op) is in `Measurements` next to the duration, as `TestCounterName == 'Allocated'`. Bin a before/after window pair by allocation rate (bytes per ns) to test an allocation-path hypothesis (allocation helpers, GC, TLS access). A change in the allocator shows a median ratio that moves with the band and stays at 1.0 for tests that allocate nothing. Run the same pair on a sibling lane as the control.
+
+```kusto
+let lane = (t0:datetime, t1:datetime) { Measurements
+  | where BuildTimeStamp between (t0 .. t1)
+  <LANE FILTER>
+  | where RunHidden == false and TestCounterName in ('Duration of single invocation', 'Allocated')
+  | summarize D=percentile(iff(TestCounterName == 'Duration of single invocation', TestCounterResultAverage, real(null)), 50),
+              Al=percentile(iff(TestCounterName == 'Allocated', TestCounterResultAverage, real(null)), 50) by TestName };
+let b = lane(datetime(<BEFORE FROM>), datetime(<BEFORE TO>));   // a few builds just before the step
+let a = lane(datetime(<AFTER FROM>), datetime(<AFTER TO>));     // a few builds just after it
+b | join kind=inner (a | project TestName, DA=D) on TestName
+| where D > 0
+| extend R = DA / D, Rate = Al / D
+| extend Band = case(isnull(Al), '?', Al == 0, '0 none', Rate < 0.05, '1 <0.05 B/ns', Rate < 0.2, '2 0.05-0.2',
+                     Rate < 0.5, '3 0.2-0.5', Rate < 1, '4 0.5-1', '5 >=1 B/ns')
+| summarize N=count(), MedR=round(percentile(R, 50), 3), Down10=round(1.0 * countif(R < 0.9) / count(), 3),
+            Up10=round(1.0 * countif(R > 1.1) / count(), 3) by Band
+| order by Band asc
+```
+
+Validated on #83086 (Mac arm64, across the Oct 29 → Nov 4 outage, about 2 s): `0 none` 1.000, `5 >=1 B/ns` 0.983 with 5.9% of tests >10% faster; AzureLinux arm64 over the same window was flat. That pointed at the allocation helpers (dotnet/runtime#136626).
+
+## 13. Probe rows (input for `lab-steps-plot.py --probe-series`)
+
+KQL 11's columns plus `Branch`, for lab probe builds (`perf-lab-probe`). A probe build carries its base commit's `BuildTimeStamp`, so bound the time from just before that commit. Select the probes by branch prefix (the probe pipeline appends the perf branch, e.g. `refs/heads/<runtime-branch>-<perf-branch>`) or by `BuildName`.
+
+```kusto
+let tests = dynamic([<@'FULL TEST NAME', ...>]);   // the same list as KQL 11
+Measurements
+| where BuildTimeStamp between (datetime(<a day before the probes' base commit>) .. datetime(<today>))
+| where BuildRepo == '<BUILD REPO>'
+    and (BuildBranch startswith 'refs/heads/<control branch prefix>' or BuildBranch startswith 'refs/heads/<variant branch prefix>')
+| where tolower(tostring(RunConfigurations['CompilationMode'])) == '<the issue's CompilationMode>'
+| where RunHidden == false and TestCounterTopCounter == 1 and TestName in (tests)
+| summarize V=avg(TestCounterResultAverage), Part=take_any(RunWorkItemName), PerfRepo=take_any(substring(RunPerfRepoHash,0,8)),
+            Cfg=take_any(RunConfigurations)
+         by TestName, Arch=tolower(BuildArchitecture), Os=tolower(tostring(split(OsName,' ')[0])), Queue=RunQueue,
+            Branch=BuildBranch, BuildTimeStamp, BuildName, Commit=substring(BuildGitHash,0,10), CfgS=tostring(RunConfigurations)
+| mv-apply k = bag_keys(Cfg) to typeof(string) on (summarize Kv = make_list(strcat(k, '=', tolower(tostring(Cfg[k])))))
+| extend Lane = strcat(Arch, ' ', Os, ' ', strcat_array(array_sort_asc(Kv), ','))
+| project Lane, TestName, Branch, BuildTimeStamp, BuildName, Commit, V, Part, PerfRepo, Queue
+| order by Lane asc, TestName asc, BuildName asc
+```
+
+Validated on #83138's probe pair (39 tests × 3 wasm lanes, about 2 s). A test missing from one probe on a lane is a failed or unfinished partition, not "no change". `lab-helix-jobs.py BUILD --json` (perf-lab-probe) records each work item's state for the plot's `--probe-helix`.
+
+## 14. Wasm per-lane step stats (input for `mode-split.py`)
+
+Per test and CoreCLR wasm lane (`interp`, `r2r`, `r2r_composite`), the min/max/median over 2–3 lab builds on each side of a step. `mode-split.py` classifies each test by where its `r2r` time sits between composite and the interpreter (precompiled / mixed / mostly interpreted), then counts regressions and improvements per class and lane. Use it when `r2r` moves more than its siblings (wasm profile: `r2r`-only signature).
+
+```kusto
+let before = dynamic(['<BUILD>', '<BUILD>', '<BUILD>']);   // 2-3 lab builds on each side of the step (KQL 1)
+let after  = dynamic(['<BUILD>', '<BUILD>', '<BUILD>']);
+Measurements
+| where BuildTimeStamp between (datetime(<a day before the first build>) .. datetime(<a day after the last>))
+| where (BuildName in (before) or BuildName in (after)) and BuildRepo == '<BUILD REPO>' and BuildBranch == '<BUILD BRANCH>'
+| where tolower(tostring(RunConfigurations['CompilationMode'])) == 'wasm'
+    and tolower(tostring(RunConfigurations['RuntimeType'])) == 'coreclr' and BuildArchitecture =~ 'x64'
+    and RunQueue == '<QUEUE, e.g. Ubuntu.2204.Amd64.Viper.Perf>'   // one machine pool: other queues run the same lanes
+| where RunHidden == false and TestCounterTopCounter == 1
+| extend R2R = tolower(tostring(RunConfigurations['R2RType']))
+| extend Lane = iff(isempty(R2R), 'interp', R2R)
+| summarize W = avg(TestCounterResultAverage) by Lane, TestName, BuildName
+| extend Side = iff(BuildName in (before), 'B', 'A')
+| summarize Lo = min(W), Hi = max(W), Med = percentile(W, 50), N = count() by Lane, TestName, Side
+| summarize BLo = take_anyif(Lo, Side == 'B'), BHi = take_anyif(Hi, Side == 'B'), BMed = take_anyif(Med, Side == 'B'),
+            BN = take_anyif(N, Side == 'B'), ALo = take_anyif(Lo, Side == 'A'), AHi = take_anyif(Hi, Side == 'A'),
+            AMed = take_anyif(Med, Side == 'A'), AN = take_anyif(N, Side == 'A') by Lane, TestName
+| where BN >= 2   // keeps before-only rows: a lane that stopped running still classifies the tests
+```
+
+Validated on #83390 (`20261127.2/.8/.10` vs `20261128.1/.3/.4`): 17,013 rows in about 5 s. Save it as TSV (`kusto-query.py -f k14.kql --format tsv --max-rows 100000 > perlane.tsv`). For a control, run it on two earlier build triples with no step between them; the classes should be balanced on every lane. **Queue:** since `20261215.10` the AzureLinux.3.Amd64.Wombat.Perf queue also runs `r2r` and `r2r_composite` on x64; without the `RunQueue` filter their rows merge with Viper's under one lane. A lane with rows but no after values stopped running inside the window (the Viper interpreter after `20261214.3`): mode-split uses its before medians for the classes and reports no counts for it.
+
+## 15. Wasm lane-wide change per build pair (input for `mode-split.py --pairs`)
+
+Each wasm CoreCLR lane's suite-wide geomean ratio between consecutive lab builds in a window. A lane-wide shift that reverses a few builds later is a lab excursion, not the step. If KQL 14's before/after builds include it, that lane's counts measure the excursion. `mode-split.py --pairs` flags it.
+
+```kusto
+let builds = dynamic(['<BUILD>', '<BUILD>', '<BUILD>', '<BUILD>', '<BUILD>', '<BUILD>']);   // the window, in order (KQL 1)
+Measurements
+| where BuildTimeStamp between (datetime(<a day before the first build>) .. datetime(<a day after the last>))
+| where BuildName in (builds) and BuildRepo == '<BUILD REPO>' and BuildBranch == '<BUILD BRANCH>'
+| where tolower(tostring(RunConfigurations['CompilationMode'])) == 'wasm'
+    and tolower(tostring(RunConfigurations['RuntimeType'])) == 'coreclr' and BuildArchitecture =~ 'x64'
+    and RunQueue == '<QUEUE, e.g. Ubuntu.2204.Amd64.Viper.Perf>'   // one machine pool: other queues run the same lanes
+| where RunHidden == false and TestCounterTopCounter == 1
+| extend R2R = tolower(tostring(RunConfigurations['R2RType']))
+| extend Lane = iff(isempty(R2R), 'interp', R2R)
+| summarize V = avg(TestCounterResultAverage), At = min(BuildTimeStamp) by Lane, TestName, BuildName
+| where V > 0
+| order by Lane asc, TestName asc, At asc, BuildName asc
+| extend Same = prev(Lane) == Lane and prev(TestName) == TestName
+| extend R = iff(Same, V / prev(V), real(null)), From = iff(Same, prev(BuildName), '')
+| where isnotnull(R)
+| summarize N = count(), GeoMean = round(exp(avg(log(R))), 4), Up10 = countif(R > 1.1), Down10 = countif(R < 0.9),
+            At = min(At) by Lane, Pair = strcat(From, '->', BuildName)
+| order by Lane asc, At asc
+```
+
+Validated on #83701 (`20261208.1` … `20261209.3`, about 2 s). The interpreter lane read ×1.166 at `.2 → .4` with 3,535 of 5,266 tests up more than 10%, then ×0.859 at `.5 → 20261209.1`; `r2r` and composite stayed within 0.5%. Rows with a small `N` are pairs that skip a build, for tests missing from it; mode-split drops them. Builds are ordered by `BuildTimeStamp` (commit time), which matches lab order on main.
+
+## 16. Per-GC cost bands (input for `gc-cost.py`)
+
+Per test and lane: median duration before and after a step, the BDN `Gen0` counter (gen0 collections per 1000 operations) on both sides, and `Allocated` bytes per op. `gc-cost.py` bands the tests by Gen0 rate and reports the median Δns per band, the implied cost per gen0 GC and whether the GC counts changed. This is like KQL 12, but it bands by GC rate instead of allocation rate. Shown for the wasm CoreCLR lanes. For native lanes, replace the wasm filters with `<LANE FILTER>` and the `Lane` expression with KQL 4's.
+
+```kusto
+let before = dynamic(['<BUILD>', '<BUILD>']);              // 2-3 lab builds on each side of the step (KQL 1)
+let after  = dynamic(['<BUILD>', '<BUILD>', '<BUILD>']);
+let q = (b:dynamic) { Measurements
+  | where BuildTimeStamp between (datetime(<a day before the first build>) .. datetime(<a day after the last>))
+  | where BuildName in (b) and BuildRepo == '<BUILD REPO>' and BuildBranch == '<BUILD BRANCH>'
+  | where tolower(tostring(RunConfigurations['CompilationMode'])) == 'wasm'
+      and tolower(tostring(RunConfigurations['RuntimeType'])) == 'coreclr' and BuildArchitecture =~ 'x64'
+      and RunQueue == '<QUEUE, e.g. Ubuntu.2204.Amd64.Viper.Perf>'
+  | where RunHidden == false and TestCounterName in ('Duration of single invocation', 'Gen0', 'Allocated')
+  | extend R2R = tolower(tostring(RunConfigurations['R2RType']))
+  | extend Lane = iff(isempty(R2R), 'interp', R2R)
+  | summarize D = percentile(iff(TestCounterName == 'Duration of single invocation', TestCounterResultAverage, real(null)), 50),
+              G0 = percentile(iff(TestCounterName == 'Gen0', TestCounterResultAverage, real(null)), 50),
+              Al = percentile(iff(TestCounterName == 'Allocated', TestCounterResultAverage, real(null)), 50)
+           by Lane, TestName };
+q(before) | join kind=inner (q(after) | project Lane, TestName, DA = D, G0A = G0) on Lane, TestName
+| where D > 0 and DA > 0
+| project Lane, TestName, D, DA, G0, G0A, Al
+```
+
+Validated on #83946 (`20261208.1/.2` vs `.4/.5/20261209.1`): about 5,660 rows per lane in about 2.5 s. `gc-cost.py` reports composite at +6.7 µs per gen0 GC and `r2r` at −4.4 µs, with Gen0 ratios of 1.000. On that window the interpreter lane is in a lane-wide excursion (KQL 15), so every band moves, the no-GC tests included, and the script declines it. Save it as TSV (`kusto-query.py -f k16.kql --format tsv --max-rows 100000 > gc.tsv`).

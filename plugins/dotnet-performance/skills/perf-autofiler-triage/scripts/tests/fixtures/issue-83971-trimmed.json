@@ -1,0 +1,6 @@
+{
+ "number": 83971,
+ "title": "[Perf] Windows/x64: 1 Regression on 12/18/2026 8:54:09 AM +00:00",
+ "url": "https://github.com/dotnet/perf-autofiling-issues/issues/83971",
+ "body": "<!-- DATA: {\"RunType\":{\"Repo\":\"dotnetsdk\",\"Branch\":\"11.0\",\"Arch\":\"x64\",\"Os\":\"Windows1022631\",\"Queue\":\"ViperWindows\",\"Frequency\":\"TwoDays\",\"CoreClr\":true,\"Mono\":false,\"Wasm\":false,\"Maui\":false,\"Configs\":[\"CompilationMode:tiered\",\"RunKind:bepuphysics\"],\"RunName\":\"\"},\"RegressionDate\":\"0001-01-01T00:00:00\",\"IsRegression\":true} -->\n### Run Information\nArchitecture | x64\nOS | Windows 10.0.22631\nQueue | Windows.11.Amd64.Viper.Perf\n### Regressions in DemoBenchmarks.TwoBodyConstraintBenchmarks\n|<ul><li><a href=\"https://pvscmdupload.z22.web.core.windows.net/reports/allTestHistory/11.0_x64_Windows%2010.0.22631_RunKind=bepuphysics/ViperWindows/DemoBenchmarks.TwoBodyConstraintBenchmarks.BallSocket.html?counter=Duration%20of%20single%20invocation\">DemoBenchmarks.TwoBodyConstraintBenchmarks.BallSocket — Duration of single invocation</a></li></ul> | 69.02 μs | 104.40 μs | 1.51 | 0.00 | True | | |"
+}

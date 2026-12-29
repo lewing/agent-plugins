@@ -12,7 +12,7 @@ Analyze WebAssembly binaries produced by .NET WASM builds to verify SIMD support
 | Requirement | Details |
 |---|---|
 | `wabt` | WebAssembly Binary Toolkit — install via `npm install -g wabt` or `apt install wabt` |
-| `wasm-tools` | Optional, preferred printer for `scripts/wat-diff.py` (`cargo install wasm-tools`) |
+| `wasm-tools` | Optional, preferred printer for `scripts/wat-diff.py` and `scripts/payload-diff.py` (`cargo install wasm-tools`) |
 | .NET SDK | With `wasm-tools` workload installed (`dotnet workload install wasm-tools`) |
 | Runtime packs | Downloaded from NuGet or present in SDK `packs/` directory |
 
@@ -294,13 +294,70 @@ A large jump in Code size or function count (more dependencies rooted, bigger co
 python3 <skill-dir>/scripts/wat-diff.py A.wasm B.wasm --list 20          # counts + names that differ / were added / removed
 python3 <skill-dir>/scripts/wat-diff.py A.wasm B.wasm --filter 'ILogB|Perf_Reader'
 python3 <skill-dir>/scripts/wat-diff.py A.wasm B.wasm --show 'Runnable_0__Overhead$'   # unified diff
+python3 <skill-dir>/scripts/wat-diff.py A.wasm B.wasm --all > full.txt   # every differing/renamed/added/removed name
 ```
+
+Added and removed functions that are really renames are reported as `renamed` pairs, with a flag when the body differs. A pair has the same name once numbers are ignored, or a unique identical body. When a new PInvoke stub appears, the generated stubs after it are renumbered (`..._PInvoke_96_0` → `_97_0`); without pairing they look like dozens of unmatched functions (#83354). `--no-renames` turns pairing off. `--list`/`--top` lists say how many entries they hide; `--all` prints everything, untruncated.
 
 How to read the result:
 - **Hot benchmark functions identical** → codegen didn't change them. Look at the engine, harness, size thresholds or lab machines instead.
 - **Only BenchmarkDotNet harness functions differ** (`Runnable_N__Overhead`, `OverheadActionUnroll`, `WorkloadActionUnroll`) → suspect a BDN overhead artifact. Confirm with `perf-autofiler-triage`'s `bdn-overhead-check.py`. In #82841, `Runnable_0__Overhead` lost its virtual-IP prolog store (`i32.store offset=4`) and the overhead loop got about 3 ns/op cheaper.
 - **Many functions differ by one repeated pattern** (a prolog/epilog store, a helper call) → a cross-cutting JIT change. Its cost is per call, so it shows up as a constant shift on tiny benchmarks.
-- Unnamed functions are matched by index (`#N`), which is only meaningful for near-identical modules. Keep the name section (don't strip it) when building for comparison.
+- **No name section, no name matching.** Unnamed functions are matched by index (`#N`), which is only meaningful for near-identical modules. Lab-style R2R composites (`--wasm-debug-info=none`) have no names; wat-diff warns when most functions are unnamed and stops if you asked for `--filter`/`--show`. Rebuild with `wasm-r2r-local-repro`'s `r2r-compile.py --names`, or diff the JIT's per-method listings instead (JitDisasm + `dasm-changed-methods.py --ops`, same skill).
+
+### The runtime (dotnet.native.wasm): diff by symbol
+
+`dotnet.native.wasm` has no name section, and functions come and go between builds, so index matching is meaningless. The runtime pack ships `dotnet.native.js.symbols` (`index:name`). With it, wat-diff names functions and call targets, and strips emscripten's unstable duplicate-name suffixes (`~CLRException()_14988`):
+
+```bash
+python3 <skill-dir>/scripts/wat-diff.py pre/native/dotnet.native.wasm post/native/dotnet.native.wasm \
+    --symbols pre/native/dotnet.native.js.symbols post/native/dotnet.native.js.symbols --top 20
+python3 <skill-dir>/scripts/wat-diff.py ... --symbols ... --show '^InvokeManagedMethod\('
+```
+
+`--top N` lists the functions with the largest instruction-count change and marks two costly patterns:
+- **`+shadow-stack frame in prologue`:** B sets up a `__stack_pointer` frame on entry that A didn't. Every call pays it.
+- **`inlined (callee gone from B): X`:** the function called X in A, and X no longer exists in B.
+
+Both together is the #83228 signature. `GetCookieForManagedMethod` was inlined into `InvokeManagedMethod` (67 → 122 instructions), and its `MetaSig` local put a frame on every interp→R2R call.
+
+### Whole payloads: did the code under test change?
+
+`scripts/payload-diff.py` compares two extracted runtime payloads component by component. Use the lab's own builds (`perf-lab-probe`'s `lab-payload.py`, internal) or two local runtime packs (`.../runtimes/browser-wasm`):
+
+```bash
+python3 <skill-dir>/scripts/payload-diff.py pre/ post/ [--runtime-top 20] [--r2r-top 3] [--json] [--quick]
+```
+
+- **Runtime:** `dotnet.native.wasm`, compared function by function by symbol.
+- **R2R images:** `native/r2r/*.wasm`, one per framework assembly, compared function by function after wat-diff's normalization. Raw code bytes differ between builds even when nothing changed: in #83228, 20 images were identical only after normalization.
+  - **The perf lab's wasm R2R lanes don't run these images.** dotnet/performance publishes the benchmark app with `PublishReadyToRun` + `PublishTrimmed`, so crossgen2 recompiles the trimmed framework at publish time. The R2R rows say whether the framework's codegen changed in general. For the code the lab ran, use the publish-shaped 2×2 compile in `wasm-r2r-local-repro` (§6b).
+- **IL:** `lib/**/*.dll`, compared with the build stamps (timestamp, MVID, debug ids) zeroed. Layout shifts still make many differ, so only size changes are listed.
+- **Runtime layout:** one line with `dotnet.native.wasm`'s initial `__stack_pointer` (and mod 64), data size/end and table size.
+- Composite images aren't in the payload; build them with `wasm-r2r-local-repro`.
+- About a minute for a full pack with `wasm-tools`; `--quick` skips the normalized compare.
+
+Reading it:
+- **Runtime changed:** the runtime (transitions, helpers, interpreter) is a candidate on every lane. Confirm the libraries' side with the publish-shaped compile, not the prebuilt R2R rows.
+- **R2R code changed, runtime identical:** the JIT or the library source probably changed what the lab compiled too. Confirm with the publish-shaped compile.
+- **Nothing but stamps and index noise:** the engine, the harness or the lab.
+
+### Static layout across many builds
+
+`scripts/wasm-layout.py` prints one row per module: the initial `__stack_pointer` with its residue mod 16 and mod 64, data bytes, data end, segment count, globals and table size, plus the deltas to the previous row. It answers "did the runtime's statics or stack alignment move at this step?" For lab builds, fetch only the runtime with `perf-lab-probe`'s `lab-payload.py --include 'native/dotnet\.native\.wasm$'`.
+
+```bash
+python3 <skill-dir>/scripts/wasm-layout.py sp/b1 sp/b2 sp/b3        # payload dirs or .wasm files, in build order
+python3 <skill-dir>/scripts/wasm-layout.py sp/b1 --segments          # every data segment's offset and size
+```
+
+`__stack_pointer` is the global named so in the name section, or else the first defined mutable i32 global, which is where emscripten puts it. The stack grows down from it, so its residue is the starting alignment of every shadow-stack frame. Across #83228's and #83390's steps it went 3277552 → 3277264 → 3277296 (mod 64: 48 → 16 → 48). The `r2r` lane regressed at both steps, so stack alignment alone doesn't explain them.
+
+`--correlate SERIES.tsv --lane interp|r2r|r2r_composite|REGEX` sets those values against a lane's level per build. The input is a KQL 11 series, and the module directories must be named by lab build, as lab-payload names them. It marks builds more than `--slow-pct` (default 5%) above the median level as slow. It then lists, for the exact SP, mod 16 and mod 64, how many slow and normal builds share each value, and names the value that holds exactly the slow builds. On #83858's interpreter lane that was exact SP 3277104: 6/6 slow builds and 0/12 normal, while mod 64 = 48 also held 9 normal builds.
+
+```bash
+python3 <skill-dir>/scripts/wasm-layout.py sp/* --correlate series.tsv --lane interp
+```
 
 ### R2R code that silently falls back to the interpreter
 
