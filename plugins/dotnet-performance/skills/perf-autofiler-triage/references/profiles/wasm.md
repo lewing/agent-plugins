@@ -24,7 +24,7 @@ Work items: `wasm.x64.micro.<tfm>.Partition<N>`. Each partition is its own app (
    **Does the publish consume MIBC?** Run `python3 <skill-dir>/scripts/wasm-pgo-check.py --perf-commit <RunPerfRepoHash> [--payload p/pre p/post]`. It greps dotnet/performance's wasm targets for PgoFiles/MIBC and the runtime pack's `RuntimeList.xml` for `pgodata` assets. As of Dec 2026 neither has any, so MIBC refreshes (dotnet/runtime#138580) can't change the wasm lanes' R2R code.
 
 3. **Lanes (KQL 4).** If R2R and composite move but the interpreter doesn't, look at R2R codegen of the benchmark *or the harness*. If every wasm lane moves, suspect V8, the harness or the machines.
-4. **Which lanes existed?** The lab's wasm lanes change. The Viper interpreter lane has no builds after `20261214.3`. New AzureLinux.3.Amd64.Wombat.Perf `r2r` and `r2r_composite` lanes started at `20261215.10`, and a Wombat interpreter lane at `20261221.1` (dotnet/performance#5383). They're also x64, so filter on `RunQueue` (KQL 14/15) or their rows merge with Viper's. `lab-steps.py` compares each wasm step with the twin lane on the other queue (SKILL.md, "Cross-queue check"). A step on one queue only, for the same builds, is the layout/microarchitecture signature (#83858). KQL 1 per lane shows when a lane starts or stops. `lab-steps-plot.py` marks it in the lane key, and `mode-split.py` names a lane without after-step data.
+4. **Which lanes existed?** The lab's wasm lanes change. The Viper interpreter lane had no builds between `20261214.3` and `20261221.1`, and has reported since. New AzureLinux.3.Amd64.Wombat.Perf `r2r` and `r2r_composite` lanes started at `20261215.10`, and a Wombat interpreter lane at `20261221.1` (dotnet/performance#5383). They're also x64, so filter on `RunQueue` (KQL 14/15) or their rows merge with Viper's. `lab-steps.py` compares each wasm step with the twin lane on the other queue (SKILL.md, "Cross-queue check"). A step on one queue only, for the same builds, is the layout/microarchitecture signature (#84319). KQL 1 per lane shows when a lane starts or stops. `lab-steps-plot.py` marks it in the lane key, and `mode-split.py` names a lane without after-step data.
 5. **Is the control lane running precompiled code?** Per-assembly `r2r` doesn't precompile many generic instantiations over value types and cross-assembly vector helpers (version bubble), so it runs them through the interpreter or slower fallbacks. Check absolute times first: a test 10–50× slower on `r2r` than on composite, and close to the interpreter lane, isn't precompiled there (#83137: `Span<char>.IndexOfValue` 350–700 ns on `r2r` vs 7–195 ns composite; `CreateAddAndClear<Int32>.ImmutableStack` ~57 µs vs ~17 µs). For such tests `r2r` is no control for composite codegen, and a regression seen only on `r2r` may be a slow-path change (#135896's packed path). KQL 4 with the `V < 100` cap removed and `MedianRatio` per lane shows it; for single tests compare KQL 1 series across lanes.
 
 ## Wasm-specific shapes
@@ -76,7 +76,7 @@ The overhead loop's `[NoInlining] Overhead()` call is compiled by the wasm JIT a
   - For the lab's actual code, do a publish-shaped compile: crossgen2 before/after × framework IL before/after, with `JitDisasm=*` and `dasm-changed-methods.py --ops` (`wasm-r2r-local-repro` §6b).
   - A runtime change with no library codegen change points at the runtime. Codegen changes in the 2×2 compile point at the JIT or the libraries, depending on the corner. Nothing changed points at the engine, the harness or the lab.
 - **Lab:** `perf-lab-probe`, including `--v8` probes for engine bisection.
-- **Pointless locally:** placement/layout effects (composite lottery, per-partition plateaus). A local non-repro proves nothing there.
+- **Pointless locally:** timing placement/layout effects (composite lottery, per-partition plateaus). A local non-repro proves nothing there. A local memory trace can still find the access: run the lab's own BDN app with `dotnet.native.wasm` swapped for a `wasm-opt --instrument-memory` copy. A hand-written harness runs at a different stack depth and points at the wrong address (#83858).
 
 ## Pitfalls
 
@@ -84,22 +84,22 @@ The overhead loop's `[NoInlining] Overhead()` call is compiled by the wasm JIT a
 - Filtered local BDN runs don't reproduce per-partition composites.
 - The public PR lane (`/azp run runtime-wasm-perf`) runs one cold iteration on a subset. It doesn't give comparable numbers.
 - Whole-job failures (e.g. NETSDK1112 payload flakes) mean missing data, not wrong data.
-- **Hypothesis (unconfirmed): a data-segment / static-layout shift.** A native change that resizes `dotnet.native.wasm`'s data segment moves every global after it, and can move the initial `__stack_pointer` alignment. #83228's range had #137944, which shrank the data segment by 32 bytes. That could change cache-line placement of hot runtime statics, or the alignment of shadow-stack frames, on every lane at once. It isn't established for any case. Test it before citing it: check that the regressed lanes share the runtime, and that `wasm-layout.py` (wasm-binary-analysis) shows the shift. Then use a lab probe that reverts only the data-size change, or a padded build.
-  - **Evidence against stack alignment alone:** the initial `__stack_pointer` across the lab builds went 3277552 (mod 64 = 48, `20261123.2`) → 3277264 (16, `20261123.6`, #83228's step) → 3277296 (48, `20261128.x`, #83390's step). The data went 990695 → 990418 → 990434 bytes. `r2r` regressed at **both** steps, while the alignment moved away from 48 and then back to it. So the stack's starting alignment can't explain both on its own. Data/static placement is still open.
+- **A data-segment / static-layout shift (confirmed for #83858 only).** A native change that resizes `dotnet.native.wasm`'s data segment moves every global after it, and moves the initial `__stack_pointer`. On #83858 that pushed one hot store across a 4 KB page. For any other case it's a hypothesis: #83228's range had #137944, which shrank the data segment by 32 bytes, but nothing ties the step to it. Test it before citing it: check that the regressed lanes share the runtime, and that `wasm-layout.py` (wasm-binary-analysis) shows the shift. Then use a lab probe that reverts only the data-size change, or a padded build.
+  - **Evidence against stack alignment alone:** the initial `__stack_pointer` across the lab builds went 3277552 (mod 64 = 48, `20261123.2`) → 3277264 (16, `20261123.6`, #83228's step) → 3277296 (48, `20261128.x`, #83390's step). The data went 990695 → 990418 → 990434 bytes. `r2r` regressed at **both** steps, while the alignment moved away from 48 and then back to it. So the stack's starting alignment can't explain both on its own, and none of the three is at #83858's 304 mod 4096. Data/static placement is still open.
   - **A composite reshuffle needs no runtime layout shift (#83957).** At `20261214.6 → .8` the composite lane moved both ways (187 up / 129 down, vs 125/101 at the previous pair). Three Linq `Where*` tests hopped levels with their code identical, yet `__stack_pointer` (3278176) and the data segment were unchanged. The composite image's own placement is enough.
-  - **Compare the exact value, not just mod 64 (#83858).** On the interpreter lane, one exact initial `__stack_pointer`, 3277104, separated slow builds from normal ones:
+  - **Compare the exact value and mod 4096, not just mod 64 (#83858).** On the interpreter lane, one exact initial `__stack_pointer`, 3277104, separated slow builds from normal ones:
     - **Slow:** all 6 slow builds had it (`20261208.4`, `.5`, `20261213.2`, `.3`, `.5`, `20261214.3`).
     - **Normal:** none of the 12 normal builds did.
-    - **mod 64:** 48 for the slow builds and for 9 of the normal ones, so the residue separated nothing.
-    - **Same signature:** the two-build Dec 8 excursion and the Dec 13 step match per test (r = 0.64 against a 0.65 noise ceiling; ratio of ratios 1.002).
+    - **mod 64:** 48 for the slow builds and for 9 of the normal ones, so that residue separated nothing.
     - **Data shift:** dotnet/runtime#132361's +16 bytes of data moved `20261213.1`'s 3277088 onto 3277104.
+    - **Not V8:** 15.8.62 → 15.9 was in the same build, but a probe with V8 reverted stayed slow.
 
-    The Dec 13 step coincided with V8 15.8.62 → 15.9, but the evidence doesn't point at V8:
-    - `InterpExecMethod` is byte-identical across the step, and its TurboFan x64 code is about the same size.
-    - The `r2r` lane's mostly-interpreted tests stayed flat under V8 15.9 (9 up / 6 down, vs 1,605 / 5 on the interpreter).
-    - The same signature occurred on Dec 8 with V8 unchanged.
+    `wasm-layout.py sp/* --correlate series.tsv --lane interp` runs this check: each build's lane level against its exact SP, mod 16 and mod 64. It doesn't print mod 4096, so work that out from the exact value.
 
-    A plausible mechanism is aliasing between `InterpExecMethod`'s long-lived native frame and hot data: on that lane it's entered once per benchmark. That isn't shown, and only a lab probe can settle it. `wasm-layout.py sp/* --correlate series.tsv --lane interp` runs this check: each build's lane level against its exact SP, mod 16 and mod 64.
+    **From correlation to cause:**
+    1. **Padding probes** give the period: the after commit plus an unused, retained static array of 32, 128, … 4,096 bytes. Only +4,096 stayed slow, so the offset within a 4 KB page decides (304 mod 4096).
+    2. **A memory trace** of the lab's BDN app gives the access: an 8-byte store in `InterpExecMethod`, only 4-byte aligned, that crosses the page at exactly that offset, followed by a load that can't be forwarded from it. It isn't 4K aliasing.
+    3. **The fix** was to align the slot (dotnet/runtime#139751). clang merges adjacent 4-byte stores into an `i64.store align=4`, so other hot frames can have the same problem.
   - **Across many builds:** `lab-payload.py b1=<build> b2=<build> ... --include 'native/dotnet\.native\.wasm$' --out sp/` (perf-lab-probe, internal) keeps only the 4.5 MB runtime per build, then run `wasm-layout.py sp/*`. `payload-diff.py` prints the same layout as a single line.
 - **A cold helper inlined into a hot function brings its stack frame along.** On wasm, LLVM allocates a function's shadow-stack frame in the prologue, not just on the path that needs it.
   - If a refactor shrinks a cold helper enough for clang to inline it into a hot function, and the helper has address-taken locals (a `MetaSig` object, an out parameter), every call to the hot function pays a `__stack_pointer` adjust and restore, even when the cold path never runs.
@@ -107,4 +107,4 @@ The overhead loop's `[NoInlining] Overhead()` call is compiled by the wasm JIT a
   - Detection: `wat-diff.py --symbols ... --top N` marks a function `[+shadow-stack frame in prologue; inlined (callee gone from B): ...]`.
   - Fix pattern: `NOINLINE` the cold helper, as `interpexec.cpp` already does for `InvokeManagedMethodHelper`.
 
-Case studies: #82841, #82851, #82852, #82538, #81299, #83228 in [case-studies.md](../case-studies.md).
+Case studies: #82841, #82851, #82852, #82538, #81299, #83228, #83354, #83858, #84319, #84218 in [case-studies.md](../case-studies.md).

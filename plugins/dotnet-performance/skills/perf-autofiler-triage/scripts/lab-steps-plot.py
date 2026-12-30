@@ -212,8 +212,8 @@ def crop_outage(x0, x1, first_lo, gaps, min_days=1.0):
 
 def lane_lifecycle(series, lanes, gaps, x0, x1):
     """{lane: (starts, stops)} for lanes whose builds begin or end inside the axis while the other drawn lanes run
-    (a new queue or lane starting, a lane retired: #83957's Viper interpreter lane stopped after 20261214.3). A start or
-    stop counts when it is more than the lane's gap threshold away from the other lanes' first/last build."""
+    (a new queue or lane starting, a lane retired: #83957's Viper interpreter lane, paused between 20261214.3 and
+    20261221.1). A start or stop counts when it is more than the lane's gap threshold away from the other lanes' first/last build."""
     span = {}
     for (ln, _), pts in series.items():
         if ln in lanes and pts:

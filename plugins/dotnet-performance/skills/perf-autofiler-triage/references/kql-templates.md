@@ -375,7 +375,7 @@ Measurements
 | where BN >= 2   // keeps before-only rows: a lane that stopped running still classifies the tests
 ```
 
-Validated on #83390 (`20261127.2/.8/.10` vs `20261128.1/.3/.4`): 17,013 rows in about 5 s. Save it as TSV (`kusto-query.py -f k14.kql --format tsv --max-rows 100000 > perlane.tsv`). For a control, run it on two earlier build triples with no step between them; the classes should be balanced on every lane. **Queue:** since `20261215.10` the AzureLinux.3.Amd64.Wombat.Perf queue also runs `r2r` and `r2r_composite` on x64; without the `RunQueue` filter their rows merge with Viper's under one lane. A lane with rows but no after values stopped running inside the window (the Viper interpreter after `20261214.3`): mode-split uses its before medians for the classes and reports no counts for it.
+Validated on #83390 (`20261127.2/.8/.10` vs `20261128.1/.3/.4`): 17,013 rows in about 5 s. Save it as TSV (`kusto-query.py -f k14.kql --format tsv --max-rows 100000 > perlane.tsv`). For a control, run it on two earlier build triples with no step between them; the classes should be balanced on every lane. **Queue:** since `20261215.10` the AzureLinux.3.Amd64.Wombat.Perf queue also runs `r2r` and `r2r_composite` on x64; without the `RunQueue` filter their rows merge with Viper's under one lane. A lane with rows but no after values stopped running inside the window (the Viper interpreter had no builds between `20261214.3` and `20261221.1`): mode-split uses its before medians for the classes and reports no counts for it.
 
 ## 15. Wasm lane-wide change per build pair (input for `mode-split.py --pairs`)
 

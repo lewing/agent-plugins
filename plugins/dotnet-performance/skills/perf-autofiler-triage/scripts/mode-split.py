@@ -22,7 +22,8 @@ Input: KQL template 14 (per-lane before/after stats for 2-3 lab builds per side)
   kusto-query.py -f k14.kql --format tsv --max-rows 100000 > perlane.tsv
   mode-split.py perlane.tsv [--issue issues.json] [--namespaces 10] [--json]
 
-A lane that stops running inside the window (the Viper interpreter lane has no builds after 20261214.3) keeps
+A lane that stops running inside the window (the Viper interpreter lane was paused between 20261214.3 and
+20261221.1) keeps
 its before medians for the classification (KQL 14 keeps before-only rows) and gets no counts; the output names it.
 --lane-ref LANE=TSV supplies before medians from another window when the lane has none in this one.
 

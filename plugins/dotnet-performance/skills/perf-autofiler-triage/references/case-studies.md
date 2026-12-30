@@ -144,16 +144,18 @@ Use these to calibrate: each one has a different lane, shape and kind of root ca
 - **Verdict:** composite layout reshuffle; recommend closing as not actionable. Confidence: medium-high that it isn't a code regression, low on the engine mechanism. No local A/B: a placement effect won't reproduce on another host or engine.
 - **Trap hit:** KQL 9's before window included the #82841 step and inflated the movers 83 → 245. Check that both windows are flat first.
 
-## #83858: interpreter-lane step tied to one runtime layout, not to V8 (wasm)
+## #83858: one page-split store in the interpreter, switched on by data size (wasm)
 
 - **Lane:** the CoreCLR wasm interpreter on Viper. 1,678 filed regressions; 1,664 are real workload regressions over 3 runs per side, with 0 overhead-only.
-- **Step:** one step at `20261213.1 → .2` (`a925119f9b..5ebb945ffb`), interpreter-only and proportional: ×1.29 on the filed tests, ×1.17 suite-wide. `r2r` and composite stayed flat. The lane stopped running after `20261214.3`.
-- **V8 15.8.62 → 15.9 is in the same build, but it isn't attributed with confidence:**
-  - `InterpExecMethod` is byte-identical, and its TurboFan code is about the same.
-  - The `r2r` lane's mostly-interpreted tests are flat under 15.9.
-  - The Dec 8 two-build excursion, under 15.8.62, has the same per-test signature: r = 0.64 against a 0.65 ceiling.
-- **Layout correlation:** the exact initial `__stack_pointer` is 3277104 in all 6 slow builds and in none of 12 normal ones; mod 64 doesn't separate them. dotnet/runtime#132361's +16 bytes of data put `.2` on that value.
-- **Verdict:** most likely a runtime static-layout state; the mechanism is unproven, and a lab probe would settle it. Not actionable as a code regression.
+- **Step:** one step at `20261213.1 → .2` (`a925119f9b..5ebb945ffb`), interpreter-only and proportional: ×1.29 on the filed tests, ×1.17 suite-wide. `r2r` and composite stayed flat. The lane had no builds between `20261214.3` and `20261221.1`, and was back at its old level when it resumed.
+- **Not V8:** 15.8.62 → 15.9 is in the same build, but a lab probe with V8 reverted stayed slow. A two-build excursion on Dec 8, under 15.8.62, had the same per-test signature (r = 0.64 against a 0.65 ceiling).
+- **Layout correlation:** the exact initial `__stack_pointer` was 3277104 in all 6 slow builds and in none of 12 normal ones. dotnet/runtime#132361's +16 bytes of data put `.2` on that value.
+- **Padding probes** (the same runtime plus an unused static array): pads of 32 to 2,048 bytes undo the step and +4,096 stays slow. So the period is exactly 4,096 bytes, and the lane is slow only at 304 mod 4096.
+- **Cause (high):** one 8-byte shadow-stack store in `InterpExecMethod`, only 4-byte aligned. At exactly that offset it crosses a 4 KB page, and the load after it can't be forwarded from it (dotnet/runtime#139746). It isn't 4K aliasing, which an earlier comment on the issue called likely.
+- **What found it:** the lab's own BDN app, run locally on Linux x64 with `dotnet.native.wasm` swapped for a `wasm-opt --instrument-memory` copy that records every shadow-stack access. In the two benchmarks traced, 304 is the only one of the 256 possible offsets that page-splits a hot access. An earlier hand-written harness ran at a different stack depth and pointed at the wrong address.
+- **Not collected:** hardware counters on Zen 4. The cost per store (about 6–7 ns) is inferred from the lab deltas.
+- **Fix:** dotnet/runtime#139751 aligned the slot. dotnet/runtime#139551 had already taken the store off the interpreted-return path. The lane had recovered before either, through an unrelated layout change.
+- **Lesson:** "layout, not actionable" was the wrong verdict. When one exact offset separates slow from fast, padding probes and then a memory trace can turn it into a fixable bug.
 - **Friction fixed afterwards:**
   - a bare build in `--steps` is now the after build;
   - `bdn-overhead-check --before d1 d2 d3` is three runs;
@@ -187,18 +189,44 @@ Use these to calibrate: each one has a different lane, shape and kind of root ca
   - The interpreter lane had an unrelated two-build excursion inside the window; check with `mode-split.py --pairs`.
   - The default plot axis now crops the outage.
 
-## #83354: composite layout reshuffle, code shown identical (wasm)
+## #83354: composite layout reshuffle plus one glibc flip, code shown identical (wasm)
 
 - **Lane:** `r2r_composite`, Viper x64. 8 filed tests (CopyTo Span +901%, ContainsFalse\<String\>.Array, InterfaceInterfaceMethodLongHierarchy, ImmutableSortedDictionary, SortedSet, SequenceEqual, Perf_Frozen).
 - **Step:** `20261127.10 → 20261128.1` (`e0cb620797..198cfafdec`). It has two commits: dotnet/runtime#131431 (CoreLib `GetCommandLineArgsNative` plus a browser PInvoke) and #138149 (debug-only). Perf-repo hash and V8 are unchanged, and there's no outage.
 - **Shape:** composite moved both ways (110 up / 122 down; the control pair was 3/6). The filed tests have high CV and many level switches on composite only. CopyTo had toggled to the same level before. Siblings at the same step moved the other way (`r2r`: CopyTo −79%). The KQL band test shows no overhead artifact.
 - **Code identity:** the session ran the IL-only publish-shaped compile with one existing main snapshot (the step has no JIT or crossgen2 change) and the framework and CoreLib IL of both lab payloads. 136,592 of 136,593 common composite functions were identical. What remained was `GetCommandLineArgs` (−3 instructions), 3 new functions and 28 PInvoke stubs renumbered with the same sizes. The runtime diff found 9,233 of 9,235 functions identical; its data segment grew 16 bytes.
-- **Verdict:** layout reshuffle, not a product regression (high); recommend closing. The placement that decides the level wasn't established.
+- **CopyTo has its own cause (likely):** its two levels here, 231 and 2,298 ns, are the two levels of the glibc `rep movsb` problem in #84319 / #84174. The `r2r` −79% is the same flip in the other direction. The match is strong, but nobody probed this build.
+- **Verdict:** not a product regression (high); recommend closing. The other 7 tests are a layout reshuffle; the placement that decides their level wasn't established.
 - **Friction fixed afterwards:**
   - `lab-payload` now keeps CoreLib IL (`native/`);
   - `wat-diff` pairs renamed stubs and says when lists are truncated;
   - `lab-steps-plot --tests` accepts pasted names with `<>()`;
   - `fetch-bdn-reports` fails fast in a Helix outage instead of hanging.
+
+## #84319 / #84174: CopyTo flips from glibc's `rep movsb` path (wasm, Viper)
+
+- **Lanes:** `r2r` (#84319, `CopyTo<Int32>.ReadOnlySpan` 550 → 2,618 ns) and `r2r_composite` (#84174, an *improvement*, `Span` 2,316 → 243 ns). Both closed as not planned.
+- **Shape:** each test sits at one of two fixed levels and flips between builds, on Viper only. In the two R2R lanes in December, 562 of 1,097 `CopyTo<Int32>` results on Viper were over 800 ns, against 0 of 560 on Wombat (Intel).
+- **Cause (high for composite):** [glibc bug 30994](https://sourceware.org/bugzilla/show_bug.cgi?id=30994). `rep movsb` is very slow on AMD Zen 3 and Zen 4 when the two buffers line up a certain way within a page. Viper is an EPYC 9124 (Zen 4). glibc takes that path from 2,112 bytes there, and these tests copy 8 KB. It's fixed in glibc 2.40; the lab's Ubuntu 22.04 has 2.35.
+- **Proof:** a two-job composite probe on one runtime build, control vs `GLIBC_TUNABLES=glibc.cpu.x86_rep_movsb_threshold=1000000` (recipe in `perf-lab-probe`):
+  - slow level: `Span` 2,311 → 109 ns, `ReadOnlySpan` 2,298 → 109, `ReadOnlyMemory` 2,306 → 111;
+  - even the "fast" level halved: `Array` 226 → 106.
+- **Little else moves:** of 1,003 paired tests over 20 ns in four partitions, 8 were at least 20% faster than both comparison runs (6 of them `CopyTo<Int32>`) and 4 were at least 25% slower. That's one run per side.
+- **Wrong suspect:** the triage bot named dotnet/runtime#138986 (`09091c65dd8`) on #84319. The first slow build was `74f7a815084`, which doesn't contain it.
+- **Not shown:** array addresses weren't logged, so buffer placement as the reason it flips comes from the glibc bug, not from lab data. The `r2r` lane wasn't probed.
+- **Lesson:** check that the first slow build contains the suspect before anything else.
+
+## #84218: likely a runtime cache collision, costly only when interpreted (wasm, open)
+
+- **Lane:** the CoreCLR wasm interpreter. One filed test, `MemoryCacheTests.TryGetValueHit`, +15% (2.13 → 2.46 µs).
+- **Step:** `20261222.1 → .3` (`0b981f3d0cc..f5cd3f9ec49`, 7 commits), and bigger than filed: 1,658 → 2,739 ns on Viper and 833 → 1,401 on Wombat. `TryGetValueMiss` moves with it. `GetHit`, `GetMiss` and both R2R lanes are flat.
+- **Not #83858 again:** the initial `__stack_pointer` is the same on both sides (240 mod 4096), and the step is the same size on AMD and Intel.
+- **Likely cause (medium):** a hash collision in the runtime's C# virtual-dispatch cache, which is keyed on type and method addresses. `TryGetValue` and `Get` use different entries.
+  - **Shown locally:** moving only the `TryGetValue` entry cost about 240 ns per extra probe when interpreted (1,851 → 3,509 ns at 7 probes), and `GetHit` stayed flat. The cast cache behaves the same way.
+  - **Not shown:** the local app never reached the slow state unless the collision was forced, and nobody read the cache in the lab's app. At the local rate, the lab step would need about 4–5 extra probes.
+- **Trigger (low, inferred):** probably dotnet/runtime#139701. Of the range's commits, only its files changed a cache's contents in the local app. It isn't a defect there: any change in which types load can do this.
+- **Benchmark bug:** `TryGetValueHit` and `GetHit` never hit. Setup stores `int` keys and the tests look up the string `"256"`.
+- **Lesson:** interpreter-only steps on dispatch-heavy tests can come from cache collisions that depend on addresses. The stack-pointer offset won't show them; compare tests that use different cache entries, then displace the entry. Such a step can appear on both queues with no slower code on the test's path.
 
 ## #82538: engine bug on the lab machines (proportional, per-partition plateau)
 
@@ -225,6 +253,7 @@ Use these to calibrate: each one has a different lane, shape and kind of root ca
 | Flat ratio across bands, all partitions | Product codegen/runtime change, or engine version (wasm) | KQL 4 (lanes), suspects list, the profile's confounders |
 | Thousands of tiny tests +3 ns **and** hundreds of real moves both ways at one JIT change | Overhead artifact plus real codegen effects from the same change | Per-benchmark split (Step 4), then a lab probe with the suspect reverted to attribute both groups (#82851) |
 | One lane only (wasm composite, or one native OS/arch), mixed sign, multimodal history | Layout lottery | KQL 4 (lanes), up/down counts, KQL 10 (CV/levels), KQL 6 on the recovery; close as not actionable |
+| Tests that copy a few KB flip between two fixed levels from build to build, on Viper only | glibc `rep movsb` on AMD Zen 4, not .NET | Wombat for the same builds (flat), then a `GLIBC_TUNABLES` probe (`perf-lab-probe` recipes; #84319) |
 | Flat ratio, some partitions only / toggling | Machine or engine state on the lab | KQL 5 (per partition), KQL 6 (mirror), lab probe |
 | Filed tests step at different builds, or after the compare commit | Several causes under one issue | KQL 11 + `lab-steps.py`: per-test steps, grouped; attribute each group separately; mirror test between them (#83135) |
 | One test, one clean persistent step | A commit between those two builds | KQL 1 + `TestName` for the exact step, KQL 4 by commit for the lane pattern, suspects for that narrow range (#78368) |

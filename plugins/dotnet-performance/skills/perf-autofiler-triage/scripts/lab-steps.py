@@ -39,7 +39,8 @@ twin lane (same arch and config, other OS/queue) is read across that lane's own 
 builds on each side): 'both queues' when at least half of the moving tests with twin data move the same way by at
 least half as much, '<queue> only' when they don't (weak with fewer than 3 such tests), 'twin has no data' when the
 twin has under 2 builds on a side (it didn't run yet, an outage) or isn't in the input. A one-queue step for the same builds points at a layout or
-microarchitecture effect (#83858: 4K aliasing at one stack-pointer page offset on Viper), not a code change.
+microarchitecture effect (#84319: glibc's copy path on Viper's Zen 4); a code change usually moves both queues. A
+layout effect can still be a fixable bug (#83858: one store that crossed a 4 KB page at a single stack-pointer offset).
 
 Harness changes: when the perf-repo commit (PerfRepo) or the TFM in the work item (Part) changes inside a
 group's bracket and the moving tests move on most of the lanes that changed, each at its own first build on
@@ -485,7 +486,8 @@ def cross_queue_text(x, label):
         return "[{}] both queues: {}".format(label, ev)
     if x.get("weak"):
         return "[{}] {} only: {} (too few tests to read much into)".format(label, x["queue"], ev)
-    return ("[{}] {} only: {} -> one-queue step: likely layout or microarchitecture (cf. #83858), not code".format(
+    return ("[{}] {} only: {} -> one-queue step: likely layout or microarchitecture (cf. #84319); "
+            "a code change usually moves both queues".format(
         label, x["queue"], ev))
 
 

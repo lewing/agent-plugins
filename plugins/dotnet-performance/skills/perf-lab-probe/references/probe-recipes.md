@@ -23,6 +23,18 @@ On a perf branch, edit the job list for the lanes you need (wasm: `eng/pipelines
 
 Validate the YAML before pushing (`ruby -ryaml -e 'YAML.load_file("eng/pipelines/runtime-wasm-perf-jobs.yml")'`). Trimmed runs come back sooner, but they have the limits in SKILL.md pitfall 1.
 
+## Set an environment variable for one job (glibc tunables)
+
+To test whether a Viper-only flip on tests that copy a few KB is glibc's `rep movsb` path ([glibc bug 30994](https://sourceware.org/bugzilla/show_bug.cgi?id=30994), #84319), run two jobs in one probe on the same runtime build. Edit the job YAML as above:
+- **control:** `additionalSetupParameters: '--experiment-name movsbControl'`
+- **variant:** `additionalSetupParameters: '--run-env-vars GLIBC_TUNABLES=glibc.cpu.x86_rep_movsb_threshold=1000000 --experiment-name movsbOff'`
+
+Give each job its own `additionalJobIdentifier`. `scripts/run_performance_job.py` needs care here:
+- it splits each variable on every `=`, so change `arg.split("=")` to `arg.split("=", 1)` on the perf branch;
+- `--run-env-vars` can't be the last argument, or the parser runs off the end.
+
+Check that the setting took effect: add `/lib64/ld-linux-x86-64.so.2 --list-tunables | grep rep_movsb` to the work item's commands. The console shows `0x840` (2,112 bytes) in the control and `0xf4240` in the variant. If the slow level disappears only in the variant, it's glibc, not .NET.
+
 ## Bisect V8 (wasm lanes only)
 
 - **By release version:** `python3 $S/lab-probe-queue.py --v8 15.7.40 ...`, one probe per version, plus a control. Release versions must exist as official d8 builds (`get-d8.py` in wasm-r2r-local-repro checks).
